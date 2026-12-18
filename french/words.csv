@@ -1,0 +1,76 @@
+﻿word,meaning,pos,example,ja,tags,pron,level
+bonjour,こんにちは、おはようございます,表現,"Bonjour, madame.",こんにちは。,日常 旅行,/bɔ̃ʒuʁ/,A1
+merci,ありがとう,表現,Merci pour votre aide.,助けてくださってありがとうございます。,日常 旅行,/mɛʁsi/,A1
+au revoir,さようなら,表現,Au revoir et à demain !,さようなら、また明日！,日常 旅行,/o ʁəvwaʁ/,A1
+s’il vous plaît,お願いします,表現,"Un café, s’il vous plaît.",コーヒーを一杯お願いします。,日常 旅行,/sil vu plɛ/,A1
+pardon,すみません、ごめんなさい,表現,"Pardon, où est la gare ?",すみません、駅はどこですか。,日常 旅行,/paʁdɔ̃/,A1
+oui,はい,副詞,"Oui, je comprends.",はい、わかります。,日常 学校,/wi/,A1
+non,いいえ,副詞,"Non, merci.",いいえ、結構です。,日常 旅行,/nɔ̃/,A1
+comment,どのように,副詞,Comment allez-vous ?,お元気ですか。,日常 学校,/kɔmɑ̃/,A1
+où,どこに、どこで,副詞,Où est la banque ?,銀行はどこですか。,日常 旅行,/u/,A1
+pourquoi,なぜ,副詞,Pourquoi étudiez-vous le français ?,なぜフランス語を勉強しているのですか。,学校 日常,/puʁkwa/,A1
+qui,誰,代名詞,Qui est cette personne ?,この人は誰ですか。,日常 学校,/ki/,A1
+aujourd’hui,今日,副詞,Il fait beau aujourd’hui.,今日は天気がいいです。,日常,/oʒuʁdɥi/,A1
+demain,明日,副詞,À demain !,また明日！,日常 学校,/dəmɛ̃/,A1
+hier,昨日,副詞,"Hier, j’étais à Paris.",昨日はパリにいました。,日常 旅行,/jɛʁ/,A1
+être,〜である、いる,動詞,Je suis professeur.,私は教師です。,日常 学校 仕事,/ɛtʁ/,A1
+avoir,持っている、ある,動詞,J’ai un livre.,私は本を一冊持っています。,日常 学校,/avwaʁ/,A1
+aller,行く,動詞,Je vais à l’école.,私は学校へ行きます。,日常 学校 旅行,/ale/,A1
+faire,する、作る,動詞,Je fais mes devoirs.,私は宿題をします。,日常 学校,/fɛʁ/,A1
+parler,話す,動詞,Je parle un peu français.,私はフランス語を少し話します。,日常 学校,/paʁle/,A1
+aimer,好きである、愛する,動詞,J’aime le café.,私はコーヒーが好きです。,日常,/eme/,A1
+manger,食べる,動詞,Nous mangeons du pain.,私たちはパンを食べます。,日常 旅行,/mɑ̃ʒe/,A1
+boire,飲む,動詞,Je bois de l’eau.,私は水を飲みます。,日常 旅行,/bwaʁ/,A1
+apprendre,学ぶ、覚える,動詞,J’apprends le français.,私はフランス語を学んでいます。,学校 日常,/apʁɑ̃dʁ/,A1
+comprendre,理解する,動詞,Je ne comprends pas.,わかりません。,日常 学校 旅行,/kɔ̃pʁɑ̃dʁ/,A1
+le livre,本,名詞・男性,Le livre est sur la table.,本はテーブルの上にあります。,学校 日常,/lə livʁ/,A1
+la table,テーブル,名詞・女性,La table est grande.,そのテーブルは大きいです。,日常,/la tabl/,A1
+la maison,家,名詞・女性,Ma maison est près de la gare.,私の家は駅の近くです。,日常,/la mɛzɔ̃/,A1
+la gare,駅（鉄道）,名詞・女性,La gare est à gauche.,駅は左側にあります。,旅行 日常,/la ɡaʁ/,A1
+le café,コーヒー、カフェ,名詞・男性,Le café est chaud.,コーヒーは熱いです。,日常 旅行,/lə kafe/,A1
+l’eau,水,名詞・女性,L’eau est froide.,水は冷たいです。,日常 旅行,/lo/,A1
+le pain,パン,名詞・男性,J’achète du pain.,私はパンを買います。,日常 旅行,/lə pɛ̃/,A1
+la pomme,りんご,名詞・女性,Je mange une pomme.,私はりんごを一つ食べます。,日常,/la pɔm/,A1
+la famille,家族,名詞・女性,Ma famille habite au Japon.,私の家族は日本に住んでいます。,日常,/la famij/,A1
+le professeur,教師、教授,名詞・男性,Le professeur explique la règle.,先生は規則を説明します。,学校,/lə pʁɔfɛsœʁ/,A1
+l’école,学校,名詞・女性,L’école est ouverte.,学校は開いています。,学校 日常,/lekɔl/,A1
+grand,大きい、背が高い,形容詞,Il est grand.,彼は背が高いです。,日常,/ɡʁɑ̃/,A1
+petit,小さい,形容詞,C’est un petit hôtel.,それは小さなホテルです。,日常 旅行,/pəti/,A1
+bon,よい、おいしい,形容詞,Ce pain est bon.,このパンはおいしいです。,日常 旅行,/bɔ̃/,A1
+rouge,赤い,形容詞,La voiture est rouge.,その車は赤いです。,日常 学校,/ʁuʒ/,A1
+se réveiller,目を覚ます,動詞,Je me réveille à sept heures.,私は7時に目を覚まします。,日常,/sə ʁeveje/,A2
+se dépêcher,急ぐ,動詞,Nous devons nous dépêcher.,私たちは急がなければなりません。,日常 旅行,/sə depɛʃe/,A2
+choisir,選ぶ,動詞,Elle a choisi un billet aller-retour.,彼女は往復切符を選びました。,旅行 日常,/ʃwaziʁ/,A2
+réserver,予約する,動詞,Je voudrais réserver une chambre.,部屋を予約したいのですが。,旅行,/ʁezɛʁve/,A2
+oublier,忘れる,動詞,J’ai oublié mon téléphone.,携帯電話を忘れました。,日常,/ublije/,A2
+réussir,成功する、合格する,動詞,Il a réussi son examen.,彼は試験に合格しました。,学校,/ʁeysiʁ/,A2
+expliquer,説明する,動詞,Pouvez-vous expliquer ce mot ?,この単語を説明していただけますか。,学校 仕事,/ɛksplike/,A2
+le voyage,旅行,名詞・男性,Le voyage a duré trois heures.,旅行は3時間続きました。,旅行,/lə vwajaʒ/,A2
+le billet,切符、チケット,名詞・男性,J’ai acheté un billet de train.,列車の切符を買いました。,旅行,/lə bijɛ/,A2
+la valise,スーツケース,名詞・女性,Ma valise est trop lourde.,私のスーツケースは重すぎます。,旅行,/la valiz/,A2
+le rendez-vous,約束、面会の予定,名詞・男性,J’ai rendez-vous chez le médecin.,医師の診察の予約があります。,日常 仕事,/lə ʁɑ̃devu/,A2
+le devoir,義務、宿題,名詞・男性,J’ai terminé mes devoirs.,宿題を終えました。,学校,/lə dəvwaʁ/,A2
+la réunion,会議、集まり,名詞・女性,La réunion commence à neuf heures.,会議は9時に始まります。,仕事,/la ʁeynjɔ̃/,A2
+souvent,しばしば,副詞,Je lis souvent le soir.,私は夜によく本を読みます。,日常,/suvɑ̃/,A2
+bientôt,もうすぐ,副詞,À bientôt !,また近いうちに！,日常,/bjɛ̃to/,A2
+pourtant,それでも、しかし,副詞,"Il pleut, pourtant elle sort.",雨が降っていますが、それでも彼女は出かけます。,日常 学校,/puʁtɑ̃/,A2
+fatigué,疲れた,形容詞,Je suis fatigué après le travail.,仕事の後で疲れています。,日常 仕事,/fatiɡe/,A2
+prêt,準備ができた,形容詞,Nous sommes prêts à partir.,私たちは出発の準備ができています。,日常 旅行,/pʁɛ/,A2
+utile,役に立つ,形容詞,Ce dictionnaire est utile.,この辞書は役に立ちます。,学校,/ytil/,A2
+avoir besoin de,〜を必要とする,表現,J’ai besoin d’un stylo.,ペンが必要です。,日常 学校,/avwaʁ bəzwɛ̃ də/,A2
+parce que,〜なので、なぜなら,表現,Je reste ici parce que je suis malade.,病気なのでここにいます。,日常 学校,/paʁs kə/,A2
+améliorer,改善する、向上させる,動詞,Je souhaite améliorer mon français.,フランス語力を向上させたいです。,学校 仕事,/ameljɔʁe/,B1
+éviter,避ける,動詞,Il faut éviter les erreurs fréquentes.,よくある間違いは避ける必要があります。,学校 仕事,/evite/,B1
+prévoir,予測する、予定する,動詞,Nous devons prévoir les dépenses.,私たちは支出を見込む必要があります。,仕事 旅行,/pʁevwaʁ/,B1
+se rendre compte de,〜に気づく,表現,Elle s’est rendu compte de son erreur.,彼女は自分の間違いに気づきました。,日常 学校,/sə ʁɑ̃dʁ kɔ̃t də/,B1
+tenir compte de,〜を考慮する,表現,Il faut tenir compte de son avis.,彼の意見を考慮する必要があります。,仕事 学校,/təniʁ kɔ̃t də/,B1
+la démarche,手続き、取り組み,名詞・女性,Cette démarche prend du temps.,この手続きには時間がかかります。,仕事 日常,/la demaʁʃ/,B1
+l’occasion,機会,名詞・女性,C’est une bonne occasion de pratiquer.,練習するよい機会です。,学校 日常,/lɔkazjɔ̃/,B1
+le progrès,進歩、上達,名詞・男性,Tu as fait beaucoup de progrès.,ずいぶん上達しましたね。,学校,/lə pʁɔɡʁɛ/,B1
+la conséquence,結果、影響,名詞・女性,Il faut réfléchir aux conséquences.,その結果についてよく考える必要があります。,学校 仕事,/la kɔ̃sekɑ̃s/,B1
+cependant,しかしながら,副詞,"Il est occupé ; cependant, il viendra.",彼は忙しいですが、それでも来るでしょう。,学校 仕事,/səpɑ̃dɑ̃/,B1
+désormais,今後は、これからは,副詞,"Désormais, nous travaillerons ensemble.",今後は一緒に働きます。,仕事 日常,/dezɔʁmɛ/,B1
+disponible,利用できる、手が空いている,形容詞,Êtes-vous disponible vendredi ?,金曜日はご都合がつきますか。,仕事 日常,/dispɔnibl/,B1
+contribuer à,〜に貢献する,動詞,Ce projet contribue à la recherche.,この計画は研究に貢献します。,仕事 学校,/kɔ̃tʁibɥe a/,B1
+malgré,〜にもかかわらず,前置詞,"Malgré la pluie, nous sommes sortis.",雨にもかかわらず、私たちは出かけました。,日常 旅行,/malɡʁe/,B1
+avoir l’habitude de,よく〜する、〜する習慣がある,表現,J’ai l’habitude de lire le matin.,私は朝に読書をする習慣があります。,日常 学校,/avwaʁ labityd də/,B1
