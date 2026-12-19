@@ -38,6 +38,523 @@ grand,大きい、背が高い,形容詞,Il est grand.,彼は背が高いです�
 petit,小さい,形容詞,C’est un petit hôtel.,それは小さなホテルです。,日常 旅行,/pəti/,A1
 bon,よい、おいしい,形容詞,Ce pain est bon.,このパンはおいしいです。,日常 旅行,/bɔ̃/,A1
 rouge,赤い,形容詞,La voiture est rouge.,その車は赤いです。,日常 学校,/ʁuʒ/,A1
+le jour,日,名詞・男性,Il fait jour à six heures.,6時には明るくなります。,日常,,A1
+le matin,朝,名詞・男性,Je prends du café le matin.,私は朝にコーヒーを飲みます。,日常,,A1
+le soir,夕方、夜,名詞・男性,Je lis le soir.,私は夜に本を読みます。,日常,,A1
+la soirée,夕方の時間,名詞・女性,Bonne soirée !,よい夜を！,日常,,A1
+le temps,時間、天気,名詞・男性,Je n’ai pas le temps.,時間がありません。,日常,,A1
+l’an,年,名詞・男性,Il a un an.,彼は1歳です。,日常,,A1
+le mois,月,名詞・男性,Je reste ici un mois.,ここに1か月滞在します。,日常,,A1
+le lundi,月曜日,名詞・男性,"Le lundi, je travaille.",月曜日は仕事をします。,日常,,A1
+le mardi,火曜日,名詞・男性,"Le mardi, je travaille.",火曜日は仕事をします。,日常,,A1
+le mercredi,水曜日,名詞・男性,"Le mercredi, je travaille.",水曜日は仕事をします。,日常,,A1
+le jeudi,木曜日,名詞・男性,"Le jeudi, je travaille.",木曜日は仕事をします。,日常,,A1
+le vendredi,金曜日,名詞・男性,"Le vendredi, je travaille.",金曜日は仕事をします。,日常,,A1
+le samedi,土曜日,名詞・男性,"Le samedi, je travaille.",土曜日は仕事をします。,日常,,A1
+le dimanche,日曜日,名詞・男性,"Le dimanche, je travaille.",日曜日は仕事をします。,日常,,A1
+le week-end,週末,名詞・男性,Que faites-vous ce week-end ?,今週末は何をしますか。,日常,,A1
+le soleil,太陽,名詞・男性,Le soleil brille.,太陽が輝いています。,日常,,A1
+le ciel,空,名詞・男性,J’aime le ciel.,空が好きです。,日常,,A1
+le vent,風,名詞・男性,J’aime le vent.,風が好きです。,日常,,A1
+le froid,寒さ,名詞・男性,Je n’aime pas le froid.,寒さは苦手です。,日常,,A1
+l’homme,男性、人,名詞・男性,Cet homme est mon voisin.,この男性は私の隣人です。,日常,,A1
+le garçon,男の子,名詞・男性,Le garçon joue dehors.,男の子は外で遊んでいます。,日常,,A1
+le père,父,名詞・男性,Mon père habite à Tokyo.,父は東京に住んでいます。,日常,,A1
+le frère,兄、弟,名詞・男性,Mon frère est étudiant.,兄（弟）は学生です。,日常,,A1
+le mari,夫,名詞・男性,Je parle au mari.,夫と話します。,日常,,A1
+le fils,息子,名詞・男性,Je parle au fils.,息子と話します。,日常,,A1
+l’enfant,子供,名詞・男性,Je parle à l’enfant.,子供と話します。,日常,,A1
+le bébé,赤ちゃん,名詞・男性,Je parle au bébé.,赤ちゃんと話します。,日常,,A1
+l’ami,友人（男性）,名詞・男性,Je parle à l’ami.,友人と話します。,日常,,A1
+monsieur,男性への敬称,表現,"Bonjour, monsieur.",こんにちは。,日常,,A1
+le nom,名前、姓,名詞・男性,Quel est votre nom ?,お名前は何ですか。,日常,,A1
+le prénom,名前（名）,名詞・男性,Mon prénom est Marie.,私の名前はマリーです。,日常,,A1
+l’âge,年齢,名詞・男性,Quel âge avez-vous ?,おいくつですか。,日常,,A1
+le visage,顔,名詞・男性,Elle se lave le visage.,彼女は顔を洗います。,日常,,A1
+l’œil,目,名詞・男性,Il a les yeux bleus.,彼は青い目をしています。,日常,,A1
+le nez,鼻,名詞・男性,J’ai froid au nez.,鼻が冷たいです。,日常,,A1
+le dos,背中,名詞・男性,Le médecin examine le dos.,医師が背中を診察します。,日常,,A1
+le bras,腕,名詞・男性,Il lève le bras.,彼は腕を上げます。,日常,,A1
+le doigt,指,名詞・男性,Le médecin examine le doigt.,医師が指を診察します。,日常,,A1
+le pied,足,名詞・男性,Le médecin examine le pied.,医師が足を診察します。,日常,,A1
+le cheveu,髪の毛,名詞・男性,Le médecin examine le cheveu.,医師が髪の毛を診察します。,日常,,A1
+le cœur,心臓、心,名詞・男性,Le médecin examine le cœur.,医師が心臓を診察します。,日常,,A1
+le corps,体,名詞・男性,Le médecin examine le corps.,医師が体を診察します。,日常,,A1
+le vêtement,衣服,名詞・男性,Je cherche le vêtement.,衣服を探しています。,日常,,A1
+le pantalon,ズボン,名詞・男性,Je cherche le pantalon.,ズボンを探しています。,日常,,A1
+le chapeau,帽子,名詞・男性,Je cherche le chapeau.,帽子を探しています。,日常,,A1
+le manteau,コート,名詞・男性,Je cherche le manteau.,コートを探しています。,日常,,A1
+le pull,セーター,名詞・男性,Je cherche le pull.,セーターを探しています。,日常,,A1
+le sac,かばん,名詞・男性,Mon sac est lourd.,私のかばんは重いです。,日常,,A1
+le livre de français,フランス語の本,名詞・男性,Nous parlons du livre de français en classe.,授業でフランス語の本について話します。,日常,,A1
+le stylo,ペン,名詞・男性,J’écris avec un stylo.,ペンで書きます。,日常,,A1
+le crayon,鉛筆,名詞・男性,Le crayon est ici.,鉛筆はここにあります。,日常,,A1
+le papier,紙,名詞・男性,Le papier est ici.,紙はここにあります。,日常,,A1
+le cahier,ノート,名詞・男性,Ouvrez votre cahier.,ノートを開いてください。,日常,,A1
+le mot,単語,名詞・男性,Je ne connais pas ce mot.,この単語を知りません。,日常,,A1
+le nombre,数,名詞・男性,Nous parlons du nombre en classe.,授業で数について話します。,日常,,A1
+le texte,文章,名詞・男性,Nous parlons du texte en classe.,授業で文章について話します。,日常,,A1
+le tableau,黒板、絵,名詞・男性,Nous parlons du tableau en classe.,授業で黒板について話します。,日常,,A1
+le cours,授業,名詞・男性,Nous parlons du cours en classe.,授業で授業について話します。,日常,,A1
+l’élève,生徒（男性）,名詞・男性,Je parle à l’élève.,生徒と話します。,日常,,A1
+l’ordinateur,コンピューター,名詞・男性,Mon ordinateur est sur le bureau.,私のコンピューターは机の上にあります。,日常,,A1
+le téléphone,電話,名詞・男性,Le téléphone est ici.,電話はここにあります。,日常,,A1
+le téléviseur,テレビ受像機,名詞・男性,Le téléviseur est ici.,テレビ受像機はここにあります。,日常,,A1
+le mur,壁,名詞・男性,Le mur est ici.,壁はここにあります。,日常,,A1
+le sol,床、地面,名詞・男性,Le sol est ici.,床はここにあります。,日常,,A1
+le lit,ベッド,名詞・男性,Le lit est ici.,ベッドはここにあります。,日常,,A1
+le jardin,庭,名詞・男性,Les enfants jouent dans le jardin.,子供たちは庭で遊んでいます。,日常,,A1
+le plafond,天井,名詞・男性,Le plafond est ici.,天井はここにあります。,日常,,A1
+le frigo,冷蔵庫,名詞・男性,Le frigo est ici.,冷蔵庫はここにあります。,日常,,A1
+le four,オーブン,名詞・男性,Le four est ici.,オーブンはここにあります。,日常,,A1
+le verre,グラス、ガラス,名詞・男性,Le verre est ici.,グラスはここにあります。,日常,,A1
+le couteau,ナイフ,名詞・男性,Le couteau est ici.,ナイフはここにあります。,日常,,A1
+le fromage,チーズ,名詞・男性,Ce fromage est bon.,このチーズはおいしいです。,日常,,A1
+le beurre,バター,名詞・男性,J’aime le beurre.,バターが好きです。,日常,,A1
+le lait,牛乳,名詞・男性,Je bois du lait.,牛乳を飲みます。,日常,,A1
+le riz,米、ご飯,名詞・男性,J’aime le riz.,米が好きです。,日常,,A1
+le poisson,魚,名詞・男性,J’aime le poisson.,魚が好きです。,日常,,A1
+le poulet,鶏肉、鶏,名詞・男性,J’aime le poulet.,鶏肉が好きです。,日常,,A1
+l’œuf,卵,名詞・男性,Je voudrais un œuf.,卵を一つください。,日常,,A1
+le sel,塩,名詞・男性,J’aime le sel.,塩が好きです。,日常,,A1
+le sucre,砂糖,名詞・男性,J’aime le sucre.,砂糖が好きです。,日常,,A1
+le thé,茶,名詞・男性,J’aime le thé.,茶が好きです。,日常,,A1
+le jus,ジュース,名詞・男性,J’aime le jus.,ジュースが好きです。,日常,,A1
+le vin,ワイン,名詞・男性,J’aime le vin.,ワインが好きです。,日常,,A1
+le fruit,果物,名詞・男性,J’aime le fruit.,果物が好きです。,日常,,A1
+le citron,レモン,名詞・男性,J’aime le citron.,レモンが好きです。,日常,,A1
+le gâteau,ケーキ,名詞・男性,J’aime le gâteau.,ケーキが好きです。,日常,,A1
+le repas,食事,名詞・男性,J’aime le repas.,食事が好きです。,日常,,A1
+le déjeuner,昼食,名詞・男性,J’aime le déjeuner.,昼食が好きです。,日常,,A1
+le dîner,夕食,名詞・男性,J’aime le dîner.,夕食が好きです。,日常,,A1
+le restaurant,レストラン,名詞・男性,Je vais au restaurant.,レストランへ行きます。,日常,,A1
+le magasin,店,名詞・男性,Je vais au magasin.,店へ行きます。,日常,,A1
+le marché,市場,名詞・男性,Nous allons au marché.,私たちは市場へ行きます。,日常,,A1
+le prix,値段,名詞・男性,Quel est le prix de ce livre ?,この本はいくらですか。,日常,,A1
+l’euro,ユーロ,名詞・男性,Ce café coûte deux euros.,このコーヒーは2ユーロです。,日常,,A1
+le bus,バス,名詞・男性,Je prends le bus.,バスを利用します。,日常,,A1
+le train,列車,名詞・男性,Le train arrive à huit heures.,列車は8時に到着します。,日常,,A1
+le métro,地下鉄,名詞・男性,Je prends le métro.,地下鉄を利用します。,日常,,A1
+le vélo,自転車,名詞・男性,Je prends le vélo.,自転車を利用します。,日常,,A1
+l’avion,飛行機,名詞・男性,Je prends l’avion.,飛行機を利用します。,日常,,A1
+le taxi,タクシー,名詞・男性,Je prends le taxi.,タクシーを利用します。,日常,,A1
+le billet de train,列車の切符,名詞・男性,J’achète un billet de train.,列車の切符を買います。,日常,,A1
+le chemin,道,名詞・男性,Ce chemin mène à la gare.,この道は駅へ通じています。,日常,,A1
+le pont,橋,名詞・男性,Nous traversons le pont.,私たちは橋を渡ります。,日常,,A1
+le parc,公園,名詞・男性,Je vais au parc.,公園へ行きます。,日常,,A1
+le musée,博物館、美術館,名詞・男性,Le musée est fermé le lundi.,その美術館は月曜日が休館です。,日常,,A1
+le cinéma,映画館、映画,名詞・男性,Je vais au cinéma.,映画館へ行きます。,日常,,A1
+l’hôtel,ホテル,名詞・男性,Je vais à l’hôtel.,ホテルへ行きます。,日常,,A1
+le pays,国,名詞・男性,Dans quel pays habitez-vous ?,どの国に住んでいますか。,日常,,A1
+le Japon,日本,名詞・男性,J’habite au Japon.,日本に住んでいます。,日常,,A1
+le français,フランス語,名詞・男性,J’étudie le français.,フランス語を勉強しています。,日常,,A1
+l’anglais,英語,名詞・男性,J’étudie l’anglais.,英語を勉強しています。,日常,,A1
+le livre d’histoire,歴史の本,名詞・男性,Nous parlons du livre d’histoire en classe.,授業で歴史の本について話します。,日常,,A1
+la femme,女性、妻,名詞・女性,Cette femme est médecin.,この女性は医師です。,日常,,A1
+la fille,女の子、娘,名詞・女性,Je parle à la fille.,女の子と話します。,日常,,A1
+la mère,母,名詞・女性,Sa mère parle français.,彼女の母はフランス語を話します。,日常,,A1
+la sœur,姉、妹,名詞・女性,Je parle à la sœur.,姉と話します。,日常,,A1
+l’amie,友人（女性）,名詞・女性,Je parle à l’amie.,友人と話します。,日常,,A1
+madame,女性への敬称,表現,"Merci, madame.",ありがとうございます。,日常,,A1
+la tête,頭,名詞・女性,Le médecin examine la tête.,医師が頭を診察します。,日常,,A1
+la bouche,口,名詞・女性,Le médecin examine la bouche.,医師が口を診察します。,日常,,A1
+l’oreille,耳,名詞・女性,Le médecin examine l’oreille.,医師が耳を診察します。,日常,,A1
+la main,手,名詞・女性,Levez la main.,手を挙げてください。,日常,,A1
+la jambe,脚,名詞・女性,Le médecin examine la jambe.,医師が脚を診察します。,日常,,A1
+la dent,歯,名詞・女性,Le médecin examine la dent.,医師が歯を診察します。,日常,,A1
+la gorge,喉,名詞・女性,Le médecin examine la gorge.,医師が喉を診察します。,日常,,A1
+la peau,皮膚,名詞・女性,Le médecin examine la peau.,医師が皮膚を診察します。,日常,,A1
+la robe,ワンピース,名詞・女性,Je cherche la robe.,ワンピースを探しています。,日常,,A1
+la chemise,シャツ,名詞・女性,Je cherche la chemise.,シャツを探しています。,日常,,A1
+la jupe,スカート,名詞・女性,Je cherche la jupe.,スカートを探しています。,日常,,A1
+la chaussure,靴,名詞・女性,Je cherche la chaussure.,靴を探しています。,日常,,A1
+la chaussette,靴下,名詞・女性,Je cherche la chaussette.,靴下を探しています。,日常,,A1
+la veste,上着,名詞・女性,Je cherche la veste.,上着を探しています。,日常,,A1
+la couleur,色,名詞・女性,Quelle couleur préférez-vous ?,何色が一番好きですか。,日常,,A1
+la porte,ドア,名詞・女性,La porte est ouverte.,ドアは開いています。,日常,,A1
+la fenêtre,窓,名詞・女性,"Fermez la fenêtre, s’il vous plaît.",窓を閉めてください。,日常,,A1
+la chambre,部屋、寝室,名詞・女性,Ma chambre est petite.,私の部屋は小さいです。,日常,,A1
+la cuisine,台所、料理,名詞・女性,La cuisine est ici.,台所はここにあります。,日常,,A1
+la salle de bains,浴室,名詞・女性,La salle de bains est ici.,浴室はここにあります。,日常,,A1
+la chaise,椅子,名詞・女性,La chaise est ici.,椅子はここにあります。,日常,,A1
+la lampe,ランプ,名詞・女性,La lampe est ici.,ランプはここにあります。,日常,,A1
+la clé,鍵,名詞・女性,Où est la clé ?,鍵はどこですか。,日常,,A1
+l’assiette,皿,名詞・女性,L’assiette est ici.,皿はここにあります。,日常,,A1
+la tasse,カップ,名詞・女性,La tasse est ici.,カップはここにあります。,日常,,A1
+la cuillère,スプーン,名詞・女性,La cuillère est ici.,スプーンはここにあります。,日常,,A1
+la fourchette,フォーク,名詞・女性,La fourchette est ici.,フォークはここにあります。,日常,,A1
+la banane,バナナ,名詞・女性,J’aime la banane.,バナナが好きです。,日常,,A1
+l’orange,オレンジ,名詞・女性,J’aime l’orange.,オレンジが好きです。,日常,,A1
+la fraise,いちご,名詞・女性,J’aime la fraise.,いちごが好きです。,日常,,A1
+la poire,洋梨,名詞・女性,J’aime la poire.,洋梨が好きです。,日常,,A1
+la pêche,桃,名詞・女性,J’aime la pêche.,桃が好きです。,日常,,A1
+la pomme de terre,じゃがいも,名詞・女性,J’aime la pomme de terre.,じゃがいもが好きです。,日常,,A1
+la tomate,トマト,名詞・女性,J’aime la tomate.,トマトが好きです。,日常,,A1
+la carotte,にんじん,名詞・女性,J’aime la carotte.,にんじんが好きです。,日常,,A1
+la salade,サラダ,名詞・女性,J’aime la salade.,サラダが好きです。,日常,,A1
+la viande,肉,名詞・女性,J’aime la viande.,肉が好きです。,日常,,A1
+la soupe,スープ,名詞・女性,La soupe est chaude.,スープは熱いです。,日常,,A1
+la pizza,ピザ,名詞・女性,J’aime la pizza.,ピザが好きです。,日常,,A1
+la bouteille,瓶,名詞・女性,La bouteille est sur la table.,瓶はテーブルの上にあります。,日常,,A1
+la tartine,薄切りパン,名詞・女性,J’aime la tartine.,薄切りパンが好きです。,日常,,A1
+la rue,通り,名詞・女性,Cette rue est longue.,この通りは長いです。,日常,,A1
+la ville,町、都市,名詞・女性,Je vais à la ville.,町へ行きます。,日常,,A1
+la route,道路,名詞・女性,Je cherche la route.,道路を探しています。,日常,,A1
+la place,広場、場所,名詞・女性,Je cherche la place.,広場を探しています。,日常,,A1
+la voiture,車,名詞・女性,La voiture est devant la maison.,車は家の前にあります。,日常,,A1
+la bicyclette,自転車,名詞・女性,Je prends la bicyclette.,自転車を利用します。,日常,,A1
+la moto,オートバイ,名詞・女性,Je prends la moto.,オートバイを利用します。,日常,,A1
+la carte,地図、カード,名詞・女性,Pouvez-vous me montrer la carte ?,地図を見せていただけますか。,日常,,A1
+l’adresse,住所,名詞・女性,Quelle est votre adresse ?,ご住所はどこですか。,日常,,A1
+la question,質問,名詞・女性,J’ai une question.,質問があります。,日常,,A1
+la réponse,答え,名詞・女性,Je ne connais pas la réponse.,答えがわかりません。,日常,,A1
+la page,ページ,名詞・女性,Nous parlons de la page en classe.,授業でページについて話します。,日常,,A1
+la leçon,授業、課,名詞・女性,Nous parlons de la leçon en classe.,授業で授業について話します。,日常,,A1
+la classe,クラス,名詞・女性,Nous parlons de la classe en classe.,授業でクラスについて話します。,日常,,A1
+la professeure,女性の教師,名詞・女性,Je parle à la professeure.,女性の教師と話します。,日常,,A1
+l’étudiante,女子学生,名詞・女性,Je parle à l’étudiante.,女子学生と話します。,日常,,A1
+la bibliothèque,図書館,名詞・女性,Je vais à la bibliothèque.,図書館へ行きます。,日常,,A1
+l’histoire,話、歴史,名詞・女性,Nous parlons de l’histoire en classe.,授業で話について話します。,日常,,A1
+la musique,音楽,名詞・女性,J’écoute de la musique le soir.,夜に音楽を聴きます。,日常,,A1
+la chanson,歌,名詞・女性,Je connais cette chanson.,この歌を知っています。,日常,,A1
+la photo,写真,名詞・女性,Je prends une photo du jardin.,庭の写真を撮ります。,日常,,A1
+la télévision,テレビ,名詞・女性,Nous regardons la télévision.,私たちはテレビを見ます。,日常,,A1
+la radio,ラジオ,名詞・女性,J’écoute la radio le matin.,朝にラジオを聴きます。,日常,,A1
+la piscine,プール,名詞・女性,Je vais à la piscine.,プールへ行きます。,日常,,A1
+la plage,海辺,名詞・女性,J’aime la plage.,海辺が好きです。,日常,,A1
+la montagne,山,名詞・女性,J’aime la montagne.,山が好きです。,日常,,A1
+la mer,海,名詞・女性,J’aime la mer.,海が好きです。,日常,,A1
+la rivière,川,名詞・女性,J’aime la rivière.,川が好きです。,日常,,A1
+la pluie,雨,名詞・女性,La pluie commence à tomber.,雨が降り始めています。,日常,,A1
+la neige,雪,名詞・女性,J’aime la neige.,雪が好きです。,日常,,A1
+la fleur,花,名詞・女性,J’aime la fleur.,花が好きです。,日常,,A1
+la plante,植物,名詞・女性,J’aime la plante.,植物が好きです。,日常,,A1
+la forêt,森,名詞・女性,J’aime la forêt.,森が好きです。,日常,,A1
+la rue principale,大通り,名詞・女性,La banque est dans la rue principale.,銀行は大通りにあります。,日常,,A1
+la journée,一日,名詞・女性,J’ai passé une bonne journée.,よい一日を過ごしました。,日常,,A1
+la semaine,週,名詞・女性,Je travaille cinq jours par semaine.,週に5日働きます。,日常,,A1
+l’année,年,名詞・女性,"Cette année, je voyage.",今年は旅行します。,日常,,A1
+l’heure,時、時間,名詞・女性,Quelle heure est-il ?,今何時ですか。,日常,,A1
+la minute,分,名詞・女性,Attendez une minute.,1分お待ちください。,日常,,A1
+la seconde,秒,名詞・女性,Attendez une seconde.,ちょっと待ってください。,日常,,A1
+la date,日付,名詞・女性,Quelle est la date aujourd’hui ?,今日は何日ですか。,日常,,A1
+la matinée,午前中,名詞・女性,J’ai travaillé toute la matinée.,午前中ずっと働きました。,日常,,A1
+lire,読む,動詞,Elle lit un roman.,彼女は小説を読んでいます。,日常,,A1
+écrire,書く,動詞,J’écris une lettre.,手紙を書いています。,日常,,A1
+écouter,聴く,動詞,Nous écoutons la radio.,私たちはラジオを聴いています。,日常,,A1
+entendre,聞こえる,動詞,Il est important d’entendre la sonnerie.,呼び出し音を聞くことが大切です。,日常,,A1
+voir,見る,動詞,On peut voir un médecin.,医師に診てもらうことができます。,日常,,A1
+regarder,見る,動詞,Il est important de regarder la route.,道路を見ることが大切です。,日常,,A1
+dire,言う,動詞,Il est important de dire la vérité.,真実を言うことが大切です。,日常,,A1
+demander,尋ねる、頼む,動詞,On peut demander de l’aide.,助けを求めることができます。,日常,,A1
+répondre,答える,動詞,Il est important de répondre à la question.,質問に答えることが大切です。,日常,,A1
+donner,与える,動詞,Il est important de donner un exemple.,例を挙げることが大切です。,日常,,A1
+prendre,取る,動詞,Je prends le métro.,地下鉄に乗ります。,日常,,A1
+mettre,置く、着る,動詞,Il faut mettre les livres sur la table.,本を机の上に置く必要があります。,日常,,A1
+venir,来る,動詞,Il vient demain.,彼は明日来ます。,日常,,A1
+partir,出発する,動詞,Nous partons lundi.,私たちは月曜日に出発します。,日常,,A1
+arriver,到着する,動詞,Le bus arrive bientôt.,バスはもうすぐ到着します。,日常,,A1
+rester,とどまる,動詞,On peut rester à la maison.,家にいることができます。,日常,,A1
+entrer,入る,動詞,Il vaut mieux entrer dans la salle.,部屋に入るほうがよいです。,日常,,A1
+sortir,出る,動詞,Il vaut mieux sortir un peu.,少し外出するほうがよいです。,日常,,A1
+monter,上がる,動詞,Il faut monter au premier étage.,1階上の階へ上がる必要があります。,日常,,A1
+descendre,下りる,動詞,On peut descendre du bus.,バスを降りることができます。,日常,,A1
+marcher,歩く,動詞,Il faut marcher jusqu’à la gare.,駅まで歩く必要があります。,日常,,A1
+courir,走る,動詞,Il est important de courir dans le parc.,公園を走ることが大切です。,日常,,A1
+nager,泳ぐ,動詞,Il vaut mieux nager deux fois par semaine.,週に2回泳ぐほうがよいです。,日常,,A1
+dormir,眠る,動詞,Il vaut mieux dormir huit heures par nuit.,毎晩8時間眠るほうがよいです。,日常,,A1
+se lever,起きる,動詞,Il est important de se lever tôt.,早起きすることが大切です。,日常,,A1
+se coucher,寝る,動詞,On peut se coucher avant minuit.,真夜中前に寝ることができます。,日常,,A1
+travailler,働く,動詞,Il est important de travailler ensemble.,一緒に働くことが大切です。,日常,,A1
+étudier,勉強する,動詞,Il est important d’étudier la grammaire.,文法を勉強することが大切です。,日常,,A1
+jouer,遊ぶ、演奏する,動詞,Il est important de jouer du piano.,ピアノを弾くことが大切です。,日常,,A1
+chanter,歌う,動詞,Il faut chanter cette chanson.,この歌を歌う必要があります。,日常,,A1
+danser,踊る,動詞,On peut danser avec ses amis.,友人と踊ることができます。,日常,,A1
+acheter,買う,動詞,Je vais acheter du pain.,パンを買いに行きます。,日常,,A1
+payer,支払う,動詞,On peut payer l’addition.,勘定を払うことができます。,日常,,A1
+vendre,売る,動詞,Il faut vendre sa voiture.,自分の車を売る必要があります。,日常,,A1
+ouvrir,開ける,動詞,Pouvez-vous ouvrir la porte ?,ドアを開けていただけますか。,日常,,A1
+fermer,閉める,動詞,Le magasin ferme à six heures.,店は6時に閉まります。,日常,,A1
+chercher,探す,動詞,Je cherche la gare.,駅を探しています。,日常,,A1
+trouver,見つける,動詞,On peut trouver une solution.,解決策を見つけることができます。,日常,,A1
+habiter,住む,動詞,Il faut habiter près de la gare.,駅の近くに住む必要があります。,日常,,A1
+vivre,生きる、暮らす,動詞,Il faut vivre à la campagne.,田舎で暮らす必要があります。,日常,,A1
+porter,運ぶ、身につける,動詞,Il vaut mieux porter un manteau.,コートを着るほうがよいです。,日常,,A1
+attendre,待つ,動詞,J’attends mon amie.,友人を待っています。,日常,,A1
+commencer,始める,動詞,Il est important de commencer le cours à neuf heures.,9時に授業を始めることが大切です。,日常,,A1
+finir,終える,動詞,Il vaut mieux finir son travail.,仕事を終えるほうがよいです。,日常,,A1
+utiliser,使う,動詞,Il faut utiliser un dictionnaire.,辞書を使う必要があります。,日常,,A1
+donner un coup de main,手伝う,動詞,Il faut donner un coup de main à un collègue.,同僚を手伝う必要があります。,日常,,A1
+se souvenir de,覚えている,動詞,On peut se souvenir de cette histoire.,この話を覚えていることができます。,日常,,A1
+aider,助ける,動詞,Il est important d’aider un ami.,友人を助けることが大切です。,日常,,A1
+appeler,呼ぶ、電話する,動詞,On peut appeler le médecin.,医師に電話することができます。,日常,,A1
+s’appeler,〜という名前である,動詞,Comment vous appelez-vous ?,お名前は何ですか。,日常,,A1
+savoir,知っている、できる,動詞,Je sais parler un peu français.,フランス語を少し話せます。,日常,,A1
+connaître,知っている,動詞,On peut connaître ce quartier.,この地区をよく知っていることができます。,日常,,A1
+préférer,より好む,動詞,On peut préférer le thé au café.,コーヒーよりお茶を好むことができます。,日常,,A1
+vouloir,望む,動詞,Je veux apprendre le français.,フランス語を学びたいです。,日常,,A1
+pouvoir,〜できる,動詞,Je peux venir demain.,明日来られます。,日常,,A1
+devoir,〜しなければならない,動詞,Je dois partir tôt.,早く出発しなければなりません。,日常,,A1
+falloir,必要である（il faut）,動詞,Il faut partir maintenant.,今出発する必要があります。,日常,,A1
+revenir,戻って来る,動詞,Il est important de revenir la semaine prochaine.,来週戻ることが大切です。,日常,,A1
+passer,通る、過ごす,動詞,Il vaut mieux passer par le centre-ville.,街の中心部を通るほうがよいです。,日常,,A1
+laisser,残す、許す,動詞,Il faut laisser son sac ici.,かばんをここに置いておく必要があります。,日常,,A1
+apporter,持って来る,動詞,Il est important d’apporter un dessert.,デザートを持ってくることが大切です。,日常,,A1
+emporter,持って行く,動詞,Il vaut mieux emporter un parapluie.,傘を持っていくほうがよいです。,日常,,A1
+envoyer,送る,動詞,Il faut envoyer un message.,メッセージを送る必要があります。,日常,,A1
+recevoir,受け取る,動詞,On peut recevoir une lettre.,手紙を受け取ることができます。,日常,,A1
+montrer,示す,動詞,Il vaut mieux montrer le chemin.,道を教えるほうがよいです。,日常,,A1
+répéter,繰り返す,動詞,Il est important de répéter la question.,質問を繰り返すことが大切です。,日常,,A1
+prononcer,発音する,動詞,Il est important de prononcer ce mot.,この単語を発音することが大切です。,日常,,A1
+compter,数える,動詞,Il vaut mieux compter jusqu’à dix.,10まで数えるほうがよいです。,日常,,A1
+dessiner,描く,動詞,Il vaut mieux dessiner un arbre.,木を描くほうがよいです。,日常,,A1
+laver,洗う,動詞,Il faut laver les mains des enfants.,子供の手を洗う必要があります。,日常,,A1
+préparer,準備する,動詞,On peut préparer le dîner.,夕食を準備することができます。,日常,,A1
+cuisiner,料理する,動詞,Il vaut mieux cuisiner des légumes.,野菜を料理するほうがよいです。,日常,,A1
+couper,切る,動詞,Il faut couper le pain.,パンを切る必要があります。,日常,,A1
+remplir,満たす,動詞,Il faut remplir un verre d’eau.,グラスに水を満たす必要があります。,日常,,A1
+conduire,運転する,動詞,Il faut conduire une voiture.,車を運転する必要があります。,日常,,A1
+visiter,訪問する,動詞,Il est important de visiter un musée.,美術館を訪ねることが大切です。,日常,,A1
+voyager,旅行する,動詞,Il est important de voyager en train.,列車で旅行することが大切です。,日常,,A1
+pleuvoir,雨が降る,動詞,"Il va pleuvoir demain, selon les prévisions.",予報では明日雨が降るそうです。,日常,,A1
+neiger,雪が降る,動詞,Il va neiger cette nuit.,今夜は雪が降るでしょう。,日常,,A1
+mauvais,悪い,形容詞,Le résultat est mauvais.,結果は悪いです,日常,,A1
+nouveau,新しい,形容詞,Ce livre est nouveau.,この本は新しいです,日常,,A1
+vieux,古い、年を取った,形容詞,Ce livre est vieux.,この本は古いです,日常,,A1
+jeune,若い,形容詞,Il est jeune.,彼は若いです,日常,,A1
+beau,美しい,形容詞,Ce paysage est beau.,この風景は美しいです,日常,,A1
+joli,きれいな,形容詞,Ce paysage est joli.,この風景はきれいです,日常,,A1
+long,長い,形容詞,Ce texte est long.,この文章は長いです,日常,,A1
+court,短い,形容詞,Ce texte est court.,この文章は短いです,日常,,A1
+gros,太い、大きい,形容詞,Ce livre est gros.,この本は厚いです,日常,,A1
+mince,細い,形容詞,Ce livre est mince.,この本は薄いです,日常,,A1
+chaud,熱い、暑い,形容詞,Le café est chaud.,コーヒーは熱いです。,日常,,A1
+froid,冷たい、寒い,形容詞,L’eau est froide.,水は冷たいです。,日常,,A1
+facile,簡単な,形容詞,Cet exercice est facile.,この練習問題は簡単です,日常,,A1
+difficile,難しい,形容詞,Ce texte est difficile.,この文章は難しいです。,日常,,A1
+important,重要な,形容詞,Ce projet est important.,この計画は重要です,日常,,A1
+intéressant,興味深い,形容詞,Ce livre est intéressant.,この本は面白いです,日常,,A1
+cher,高価な、大切な,形容詞,Ce sac est cher.,このかばんは値段が高いです,日常,,A1
+calme,静かな,形容詞,Il est calme.,彼は落ち着いています,日常,,A1
+content,満足した,形容詞,Il est content du résultat.,彼は結果に満足しています。,日常,,A1
+heureux,幸せな,形容詞,Je suis heureux de vous voir.,お会いできてうれしいです。,日常,,A1
+triste,悲しい,形容詞,Il est triste.,彼は悲しそうです,日常,,A1
+malade,病気の,形容詞,Il est malade.,彼は病気です,日常,,A1
+ouvert,開いている,形容詞,Ce musée est ouvert.,この美術館は開いています,日常,,A1
+fermé,閉まっている,形容詞,Ce musée est fermé.,この美術館は閉まっています,日常,,A1
+plein,いっぱいの,形容詞,Ce sac est plein.,このかばんはいっぱいです,日常,,A1
+vide,空の,形容詞,Ce sac est vide.,このかばんは空です,日常,,A1
+propre,清潔な,形容詞,Ce sac est propre.,このかばんは清潔です,日常,,A1
+sale,汚れた,形容詞,Ce sac est sale.,このかばんは汚れています,日常,,A1
+bleu,青い,形容詞,Ce sac est bleu.,このかばんは青いです,日常,,A1
+vert,緑の,形容詞,Ce sac est vert.,このかばんは緑色です,日常,,A1
+jaune,黄色の,形容詞,Ce sac est jaune.,このかばんは黄色いです,日常,,A1
+noir,黒い,形容詞,Ce sac est noir.,このかばんは黒いです,日常,,A1
+blanc,白い,形容詞,Ce sac est blanc.,このかばんは白いです,日常,,A1
+gris,灰色の,形容詞,Ce sac est gris.,このかばんは灰色です,日常,,A1
+rose,ピンクの,形容詞,Ce sac est rose.,このかばんはピンク色です,日常,,A1
+marron,栗色の,形容詞,Ce sac est marron.,このかばんは茶色です,日常,,A1
+rapide,速い,形容詞,Ce système est rapide.,この仕組みは速いです,日常,,A1
+lent,遅い,形容詞,Ce système est lent.,この仕組みは遅いです,日常,,A1
+fort,強い,形容詞,Il est fort.,彼は強いです,日常,,A1
+faible,弱い,形容詞,Il est faible.,彼は弱いです,日常,,A1
+minable,みすぼらしい,形容詞,Le résultat est minable.,結果はひどい出来です,日常,,A1
+différent,異なる,形容詞,Ce résultat est différent du précédent.,この結果は前の結果と異なります。,日常,,A1
+même,同じ,形容詞,C’est le même livre.,同じ本です。,日常,,A1
+premier,最初の,形容詞,Il est premier dans sa classe.,彼はクラスで一番です。,日常,,A1
+dernier,最後の,形容詞,Il est arrivé le dernier.,彼は最後に到着しました。,日常,,A1
+seul,一人の,形容詞,Il est seul.,彼は一人です,日常,,A1
+sûr,確かな,形容詞,Il est sûr de sa réponse.,彼は自分の答えに自信があります。,日常,,A1
+possible,可能な,形容詞,C’est possible.,それは可能です,日常,,A1
+quand,いつ,表現,Quand partez-vous ?,いつ出発しますか。,日常,,A1
+combien,いくら、どのくらい,表現,Combien coûte ce livre ?,この本はいくらですか。,日常,,A1
+maintenant,今,表現,Je travaille maintenant.,今、仕事をしています。,日常,,A1
+ici,ここに,表現,Vous pouvez vous asseoir ici.,ここに座っていいですよ。,日常,,A1
+là,そこに,表現,Mon sac est là.,私のかばんはそこにあります。,日常,,A1
+toujours,いつも,表現,Il arrive toujours à l’heure.,彼はいつも時間どおりに来ます。,日常,,A1
+jamais,決して〜ない,表現,Je ne bois jamais de café le soir.,夜は決してコーヒーを飲みません。,日常,,A1
+parfois,時々,表現,Je lis parfois le journal.,時々新聞を読みます。,日常,,A1
+ensemble,一緒に,表現,Nous étudions ensemble.,私たちは一緒に勉強します。,日常,,A1
+bien,よく、上手に,表現,Elle parle bien français.,彼女はフランス語を上手に話します。,日常,,A1
+mal,悪く,表現,Je dors mal en ce moment.,最近よく眠れません。,日常,,A1
+très,とても,表現,Ce livre est très intéressant.,この本はとても面白いです。,日常,,A1
+trop,〜すぎる,表現,Ce sac est trop lourd.,このかばんは重すぎます。,日常,,A1
+assez,十分に,表現,Nous avons assez de temps.,時間は十分あります。,日常,,A1
+aussi,〜も,表現,"Moi aussi, j’aime le thé.",私もお茶が好きです。,日常,,A1
+beaucoup,たくさん,表現,Elle lit beaucoup.,彼女はたくさん本を読みます。,日常,,A1
+peu,少し,表現,Il parle peu le matin.,彼は朝はあまり話しません。,日常,,A1
+vite,速く,表現,Le train va vite.,列車は速く走ります。,日常,,A1
+lentement,ゆっくり,表現,"Parlez plus lentement, s’il vous plaît.",もう少しゆっくり話してください。,日常,,A1
+encore,まだ、もう一度,表現,Je voudrais encore un café.,コーヒーをもう一杯お願いします。,日常,,A1
+déjà,すでに,表現,J’ai déjà terminé.,もう終わりました。,日常,,A1
+puis,それから,表現,"Nous dînerons, puis nous rentrerons.",夕食を取って、それから帰ります。,日常,,A1
+mais,しかし,表現,"Il fait froid, mais il fait beau.",寒いですが、天気はいいです。,日常,,A1
+et,そして,表現,Paul et Marie arrivent demain.,ポールとマリーは明日到着します。,日常,,A1
+ou,または,表現,Voulez-vous du thé ou du café ?,お茶とコーヒー、どちらがいいですか。,日常,,A1
+avec,〜と一緒に,表現,Je voyage avec ma fille.,娘と旅行します。,日常,,A1
+sans,〜なしで,表現,Je bois mon café sans sucre.,コーヒーは砂糖なしで飲みます。,日常,,A1
+pour,〜のために,表現,Ce cadeau est pour vous.,この贈り物はあなたへのものです。,日常,,A1
+dans,〜の中に,表現,Le livre est dans le sac.,本はかばんの中にあります。,日常,,A1
+sur,〜の上に,表現,La tasse est sur la table.,カップはテーブルの上にあります。,日常,,A1
+sous,〜の下に,表現,Le chat dort sous la chaise.,猫は椅子の下で寝ています。,日常,,A1
+devant,〜の前に,表現,Je vous attends devant la gare.,駅の前でお待ちします。,日常,,A1
+derrière,〜の後ろに,表現,Le jardin est derrière la maison.,庭は家の裏にあります。,日常,,A1
+près de,〜の近くに,表現,J’habite près de l’école.,学校の近くに住んでいます。,日常,,A1
+loin de,〜から遠くに,表現,La plage est loin de la ville.,海辺は町から遠いです。,日常,,A1
+chez,〜の家に,表現,Nous dînons chez des amis.,友人の家で夕食を取ります。,日常,,A1
+à gauche,左に,表現,La banque est à gauche.,銀行は左側にあります。,日常,,A1
+à droite,右に,表現,Tournez à droite après le pont.,橋を過ぎたら右に曲がってください。,日常,,A1
+tout de suite,すぐに,表現,Je reviens tout de suite.,すぐに戻ります。,日常,,A1
+enchanté,はじめまして（男性の発話）,表現,Enchanté de vous rencontrer.,お会いできてうれしいです。（男性の発話）,日常,,A1
+je,私は,表現,Je suis professeur.,私は教師です。,日常,,A1
+tu,君は,表現,Tu as un livre ?,本を持っていますか。,日常,,A1
+il,彼は,表現,Il travaille à Paris.,彼はパリで働いています。,日常,,A1
+elle,彼女は,表現,Elle parle japonais.,彼女は日本語を話します。,日常,,A1
+nous,私たちは,表現,Nous allons à l’école.,私たちは学校へ行きます。,日常,,A1
+vous,あなたは、あなたたちは,表現,Vous comprenez ?,おわかりですか。,日常,,A1
+ils,彼らは,表現,Ils arrivent demain.,彼らは明日到着します。,日常,,A1
+elles,彼女たちは,表現,Elles lisent ensemble.,彼女たちは一緒に本を読みます。,日常,,A1
+me,私を、私に,表現,Elle me parle en français.,彼女は私にフランス語で話しかけます。,日常,,A1
+te,君を、君に,表現,Je te remercie pour ton aide.,助けてくれてありがとう。,日常,,A1
+se,自分を、自分に,表現,Il se lève tôt.,彼は早起きします。,日常,,A1
+lui,彼に、彼女に,表現,Je lui donne un livre.,私は彼（彼女）に本を渡します。,日常,,A1
+leur,彼らに,表現,Je leur écris chaque semaine.,毎週彼らに手紙を書きます。,日常,,A1
+moi,私（強勢形）,表現,Ce livre est pour moi.,この本は私のものです。,日常,,A1
+toi,君（強勢形）,表現,Je viens avec toi.,あなたと一緒に行きます。,日常,,A1
+ce,この、それ,表現,Ce livre est intéressant.,この本は面白いです。,日常,,A1
+cette,この（女性単数）,表現,Cette maison est grande.,この家は大きいです。,日常,,A1
+ces,これらの,表現,Ces mots sont nouveaux.,これらの単語は新しいです。,日常,,A1
+mon,私の（男性単数など）,表現,Mon frère habite ici.,兄（弟）はここに住んでいます。,日常,,A1
+ma,私の（女性単数）,表現,Ma fille aime lire.,娘は読書が好きです。,日常,,A1
+mes,私の（複数）,表現,Mes livres sont sur la table.,私の本はテーブルの上にあります。,日常,,A1
+ton,君の（男性単数など）,表現,Où est ton sac ?,かばんはどこにありますか。,日常,,A1
+ta,君の（女性単数）,表現,Ta voiture est devant la maison.,あなたの車は家の前にあります。,日常,,A1
+tes,君の（複数）,表現,Tes clés sont ici.,あなたの鍵はここにあります。,日常,,A1
+son,彼・彼女の（男性単数など）,表現,Son père est médecin.,彼（彼女）の父は医師です。,日常,,A1
+sa,彼・彼女の（女性単数）,表現,Sa sœur parle français.,彼（彼女）の姉（妹）はフランス語を話します。,日常,,A1
+ses,彼・彼女の（複数）,表現,Ses enfants vont à l’école.,彼（彼女）の子供たちは学校へ行きます。,日常,,A1
+notre,私たちの,表現,Notre maison est petite.,私たちの家は小さいです。,日常,,A1
+nos,私たちの（複数）,表現,Nos amis arrivent ce soir.,友人たちは今晩来ます。,日常,,A1
+votre,あなたの,表現,Quel est votre nom ?,お名前は何ですか。,日常,,A1
+vos,あなたの（複数）,表現,Où sont vos billets ?,切符はどこですか。,日常,,A1
+leurs,彼らの（複数）,表現,Leurs enfants jouent dehors.,彼らの子供たちは外で遊んでいます。,日常,,A1
+un,一つの（男性形）,表現,J’ai un frère.,私には兄（弟）が一人います。,日常,,A1
+une,一つの（女性形）,表現,J’ai une sœur.,私には姉（妹）が一人います。,日常,,A1
+des,いくつかの、複数不定冠詞,表現,Nous achetons des pommes.,りんごをいくつか買います。,日常,,A1
+le,定冠詞（男性単数）,表現,Le train arrive.,列車が到着します。,日常,,A1
+la,定冠詞（女性単数）,表現,La porte est ouverte.,ドアは開いています。,日常,,A1
+les,定冠詞（複数）,表現,Les enfants lisent.,子供たちは本を読んでいます。,日常,,A1
+de,〜の、〜から,表現,C’est le livre de Marie.,それはマリーの本です。,日常,,A1
+à,〜に、〜で,表現,Je vais à Paris.,パリへ行きます。,日常,,A1
+ne,否定を作る語,表現,Je ne comprends pas.,わかりません。,日常,,A1
+pas,〜ない（ne とともに）,表現,Il ne vient pas aujourd’hui.,彼は今日来ません。,日常,,A1
+si,もし、はい（否定疑問への応答）,表現,"Si vous voulez, nous pouvons partir.",よろしければ出発できます。,日常,,A1
+car,というのも,表現,"Je reste chez moi, car il pleut.",雨が降っているので家にいます。,日常,,A1
+alors,それなら、そのとき,表現,"Il pleut, alors je prends un parapluie.",雨が降っているので傘を持っていきます。,日常,,A1
+donc,だから,表現,"Il est tard, donc nous partons.",遅いので出発します。,日常,,A1
+ni,〜もまた〜ない,表現,Je n’aime ni le thé ni le café.,お茶もコーヒーも好きではありません。,日常,,A1
+trente,30,表現,Il y a trente livres sur la table.,テーブルの上に本が30冊あります。,日常,,A1
+quarante,40,表現,Il y a quarante livres sur la table.,テーブルの上に本が40冊あります。,日常,,A1
+cinquante,50,表現,Il y a cinquante livres sur la table.,テーブルの上に本が50冊あります。,日常,,A1
+soixante,60,表現,Il y a soixante livres sur la table.,テーブルの上に本が60冊あります。,日常,,A1
+cent,100,表現,Il y a cent livres sur la table.,テーブルの上に本が100冊あります。,日常,,A1
+mille,1000,表現,Il y a mille livres sur la table.,テーブルの上に本が1000冊あります。,日常,,A1
+deux,2,表現,Il y a deux livres sur la table.,テーブルの上に本が2冊あります。,日常,,A1
+trois,3,表現,Il y a trois livres sur la table.,テーブルの上に本が3冊あります。,日常,,A1
+quatre,4,表現,Il y a quatre livres sur la table.,テーブルの上に本が4冊あります。,日常,,A1
+cinq,5,表現,Il y a cinq livres sur la table.,テーブルの上に本が5冊あります。,日常,,A1
+six,6,表現,Il y a six livres sur la table.,テーブルの上に本が6冊あります。,日常,,A1
+sept,7,表現,Il y a sept livres sur la table.,テーブルの上に本が7冊あります。,日常,,A1
+huit,8,表現,Il y a huit livres sur la table.,テーブルの上に本が8冊あります。,日常,,A1
+neuf,9,表現,Il y a neuf livres sur la table.,テーブルの上に本が9冊あります。,日常,,A1
+dix,10,表現,Il y a dix livres sur la table.,テーブルの上に本が10冊あります。,日常,,A1
+zéro,0,表現,Il y a zéro livre sur la table.,テーブルの上に本が0冊あります。,日常,,A1
+le janvier,1月,名詞・男性,Nous sommes en janvier.,今は1月です。,日常,,A1
+le février,2月,名詞・男性,Nous sommes en février.,今は2月です。,日常,,A1
+le mars,3月,名詞・男性,Nous sommes en mars.,今は3月です。,日常,,A1
+l’avril,4月,名詞・男性,Nous sommes en avril.,今は4月です。,日常,,A1
+le mai,5月,名詞・男性,Nous sommes en mai.,今は5月です。,日常,,A1
+le juin,6月,名詞・男性,Nous sommes en juin.,今は6月です。,日常,,A1
+le juillet,7月,名詞・男性,Nous sommes en juillet.,今は7月です。,日常,,A1
+l’août,8月,名詞・男性,Nous sommes en août.,今は8月です。,日常,,A1
+le septembre,9月,名詞・男性,Nous sommes en septembre.,今は9月です。,日常,,A1
+l’octobre,10月,名詞・男性,Nous sommes en octobre.,今は10月です。,日常,,A1
+le novembre,11月,名詞・男性,Nous sommes en novembre.,今は11月です。,日常,,A1
+le décembre,12月,名詞・男性,Nous sommes en décembre.,今は12月です。,日常,,A1
+le crayon de couleur,色鉛筆,名詞・男性,Il dessine avec un crayon de couleur.,彼は色鉛筆で絵を描きます。,日常,,A1
+le ballon de football,サッカーボール,名詞・男性,Le ballon de football est sous la table.,サッカーボールはテーブルの下にあります。,日常,,A1
+le fromage blanc,フロマージュ・ブラン,名詞・男性,J’aime le fromage blanc.,フロマージュ・ブランが好きです。,日常,,A1
+le journal télévisé,テレビのニュース,名詞・男性,Je regarde le journal télévisé à huit heures.,8時にテレビのニュースを見ます。,日常,,A1
+le feuilleton,連続ドラマ,名詞・男性,Il faut mieux comprendre le feuilleton.,連続ドラマをもっとよく理解する必要があります。,日常,,A1
+le drapeau,旗,名詞・男性,Le drapeau est rouge et blanc.,その旗は赤と白です。,日常,,A1
+le drapeau japonais,日本国旗,名詞・男性,Le drapeau japonais est blanc et rouge.,日本国旗は白と赤です。,日常,,A1
+le membre,手足、構成員,名詞・男性,Il est membre du club.,彼はクラブの一員です。,日常,,A1
+le docteur,医師,名詞・男性,Le docteur arrive à neuf heures.,医師は9時に来ます。,日常,,A1
+le dentier,入れ歯,名詞・男性,Je voudrais en savoir plus sur le dentier.,入れ歯についてもっと知りたいです。,日常,,A1
+le goût du thé,お茶の味,名詞・男性,Elle s’intéresse au goût du thé.,彼女はお茶の味に関心があります。,日常,,A1
+le petit déjeuner,朝食,名詞・男性,J’aime le petit déjeuner.,朝食が好きです。,日常,,A1
+le sel de mer,海塩,名詞・男性,Il faut mieux comprendre le sel de mer.,海塩をもっとよく理解する必要があります。,日常,,A1
+le sac à dos,リュックサック,名詞・男性,Mon sac à dos est lourd.,私のリュックは重いです。,日常,,A1
+le papier toilette,トイレットペーパー,名詞・男性,Nous avons discuté du papier toilette.,トイレットペーパーについて話し合いました。,日常,,A1
+la faim,空腹,名詞・女性,J’ai faim.,おなかがすいています。,日常,,A1
+la soif,喉の渇き,名詞・女性,J’ai soif.,喉が渇いています。,日常,,A1
+la soif de savoir,知識欲,名詞・女性,Les enfants ont soif de savoir.,子供たちは知識を求めています。,日常,,A1
+la tête de lit,ヘッドボード,名詞・女性,La tête de lit est en bois.,ベッドの頭側は木製です。,日常,,A1
+la balle,ボール,名詞・女性,La balle est ici.,ボールはここにあります。,日常,,A1
+la montre,腕時計,名詞・女性,La montre est ici.,腕時計はここにあります。,日常,,A1
+la pendule,置き時計,名詞・女性,La pendule est ici.,置き時計はここにあります。,日常,,A1
+la télécommande,リモコン,名詞・女性,La télécommande est ici.,リモコンはここにあります。,日常,,A1
+la prise,差し込み口,名詞・女性,La prise est ici.,差し込み口はここにあります。,日常,,A1
+la prise électrique,コンセント,名詞・女性,La prise électrique est ici.,コンセントはここにあります。,日常,,A1
+la brosse,ブラシ,名詞・女性,La brosse est ici.,ブラシはここにあります。,日常,,A1
+la brosse à dents,歯ブラシ,名詞・女性,La brosse à dents est ici.,歯ブラシはここにあります。,日常,,A1
+la douche,シャワー,名詞・女性,La douche est ici.,シャワーはここにあります。,日常,,A1
+la baignoire,浴槽,名詞・女性,La baignoire est ici.,浴槽はここにあります。,日常,,A1
+la serviette,タオル、ナプキン,名詞・女性,La serviette est ici.,タオルはここにあります。,日常,,A1
+la couverture,毛布,名詞・女性,La couverture est ici.,毛布はここにあります。,日常,,A1
+la cuisine japonaise,日本料理,名詞・女性,J’aime la cuisine japonaise.,日本料理が好きです。,日常,,A1
+l’eau chaude,お湯,名詞・女性,L’eau chaude est disponible ici.,ここではお湯が使えます。,日常,,A1
+l’eau froide,冷水,名詞・女性,Il boit un verre d’eau froide.,彼は冷水を一杯飲みます。,日常,,A1
+la télévision française,フランスのテレビ放送,名詞・女性,Elle s’intéresse à la télévision française.,彼女はフランスのテレビ放送に関心があります。,日常,,A1
+l’équipe de football,サッカーチーム,名詞・女性,L’équipe de football joue demain.,サッカーチームは明日試合をします。,日常,,A1
+on,人は、私たちは,表現,On se voit demain.,また明日会いましょう。,日常,,A1
+ce n’est pas,それは〜ではない,表現,Ce n’est pas mon sac.,それは私のかばんではありません。,日常,,A1
+il y a,〜がある、いる,表現,Il y a une banque près d’ici.,この近くに銀行があります。,日常,,A1
+est-ce que,〜ですか（疑問を作る）,表現,Est-ce que vous parlez français ?,フランス語を話しますか。,日常,,A1
+qu’est-ce que,何を、何が,表現,Qu’est-ce que vous cherchez ?,何を探していますか。,日常,,A1
+qu’est-ce qui,何が,表現,Qu’est-ce qui se passe ?,何が起きているのですか。,日常,,A1
+quel,どの（男性単数）,表現,Quel livre préférez-vous ?,どの本が一番好きですか。,日常,,A1
+quelle,どの（女性単数）,表現,Quelle heure est-il ?,今何時ですか。,日常,,A1
+quels,どの（男性複数）,表現,Quels fruits aimez-vous ?,どんな果物が好きですか。,日常,,A1
+quelles,どの（女性複数）,表現,Quelles langues parlez-vous ?,何語を話しますか。,日常,,A1
+tout,すべて,表現,Tout va bien.,すべて順調です。,日常,,A1
+tous,すべての（男性複数）,表現,Il vient tous les jours.,彼は毎日来ます。,日常,,A1
+toute,すべての（女性単数）,表現,J’ai lu toute la journée.,一日中読書をしました。,日常,,A1
+toutes,すべての（女性複数）,表現,Toutes les fenêtres sont ouvertes.,窓はすべて開いています。,日常,,A1
+autre,ほかの,表現,Je voudrais un autre livre.,別の本が欲しいです。,日常,,A1
+quelques,いくつかの,表現,J’ai quelques questions.,質問がいくつかあります。,日常,,A1
+chaque,それぞれの,表現,Je marche chaque matin.,毎朝歩きます。,日常,,A1
+rien,何も〜ない,表現,Je ne vois rien.,何も見えません。,日常,,A1
+personne ne vient,誰も来ない,表現,Personne ne vient ce soir.,今晩は誰も来ません。,日常,,A1
+onze,11,表現,Il y a onze livres sur la table.,テーブルの上に本が11冊あります。,日常,,A1
+douze,12,表現,Il y a douze livres sur la table.,テーブルの上に本が12冊あります。,日常,,A1
+treize,13,表現,Il y a treize livres sur la table.,テーブルの上に本が13冊あります。,日常,,A1
+quatorze,14,表現,Il y a quatorze livres sur la table.,テーブルの上に本が14冊あります。,日常,,A1
+quinze,15,表現,Il y a quinze livres sur la table.,テーブルの上に本が15冊あります。,日常,,A1
+seize,16,表現,Il y a seize livres sur la table.,テーブルの上に本が16冊あります。,日常,,A1
+vingt,20,表現,Il y a vingt livres sur la table.,テーブルの上に本が20冊あります。,日常,,A1
+vingt et un,21,表現,Il y a vingt et un livres sur la table.,テーブルの上に本が21冊あります。,日常,,A1
+soixante-dix,70,表現,Il y a soixante-dix livres sur la table.,テーブルの上に本が70冊あります。,日常,,A1
+quatre-vingts,80,表現,Il y a quatre-vingts livres sur la table.,テーブルの上に本が80冊あります。,日常,,A1
+quatre-vingt-dix,90,表現,Il y a quatre-vingt-dix livres sur la table.,テーブルの上に本が90冊あります。,日常,,A1
+s’il te plaît,お願い（親しい相手に）,表現,"Un peu d’eau, s’il te plaît.",お水を少しください。,日常,,A1
+excusez-moi,すみません,表現,"Excusez-moi, où est la gare ?",すみません、駅はどこですか。,日常,,A1
+de rien,どういたしまして,表現,« Merci ! » « De rien ! »,「ありがとう！」「どういたしまして！」,日常,,A1
+ça va,元気です、大丈夫です,表現,Comment ça va aujourd’hui ?,今日は元気ですか。,日常,,A1
+bonne nuit,おやすみなさい,表現,"Bonne nuit, à demain !",おやすみ、また明日！,日常,,A1
+bonsoir,こんばんは,表現,"Bonsoir, madame.",こんばんは。,日常,,A1
+bonne journée,よい一日を,表現,Bonne journée à vous !,よい一日を！,日常,,A1
+à bientôt,また近いうちに,表現,"À bientôt, j’espère !",また近いうちにお会いできるといいですね。,日常,,A1
 se réveiller,目を覚ます,動詞,Je me réveille à sept heures.,私は7時に目を覚まします。,日常,/sə ʁeveje/,A2
 se dépêcher,急ぐ,動詞,Nous devons nous dépêcher.,私たちは急がなければなりません。,日常 旅行,/sə depɛʃe/,A2
 choisir,選ぶ,動詞,Elle a choisi un billet aller-retour.,彼女は往復切符を選びました。,旅行 日常,/ʃwaziʁ/,A2
@@ -59,6 +576,540 @@ prêt,準備ができた,形容詞,Nous sommes prêts à partir.,私たちは出
 utile,役に立つ,形容詞,Ce dictionnaire est utile.,この辞書は役に立ちます。,学校,/ytil/,A2
 avoir besoin de,〜を必要とする,表現,J’ai besoin d’un stylo.,ペンが必要です。,日常 学校,/avwaʁ bəzwɛ̃ də/,A2
 parce que,〜なので、なぜなら,表現,Je reste ici parce que je suis malade.,病気なのでここにいます。,日常 学校,/paʁs kə/,A2
+le travail,仕事,名詞・男性,Je commence le travail à neuf heures.,9時に仕事を始めます。,日常,,A2
+le métier,職業,名詞・男性,Quel métier voulez-vous faire ?,どんな職業に就きたいですか。,日常,,A2
+le bureau,事務所、机,名詞・男性,Je vais au bureau.,事務所へ行きます。,日常,,A2
+le collègue,同僚,名詞・男性,Je parle au collègue.,同僚と話します。,日常,,A2
+le patron,雇い主,名詞・男性,Je parle au patron.,雇い主と話します。,日常,,A2
+le salaire,給料,名詞・男性,Son salaire a augmenté.,彼の給料は上がりました。,日常,,A2
+le contrat,契約,名詞・男性,Le contrat doit être signé demain.,契約書は明日署名する必要があります。,日常,,A2
+le projet,計画,名詞・男性,Nous discutons du projet.,計画について話し合っています。,日常,,A2
+le dossier,書類、案件,名詞・男性,Le dossier est sur mon bureau.,書類は机の上にあります。,日常,,A2
+le document,書類,名詞・男性,Pouvez-vous envoyer ce document ?,この書類を送っていただけますか。,日常,,A2
+le message,伝言,名詞・男性,J’ai reçu votre message.,伝言を受け取りました。,日常,,A2
+le courriel,電子メール,名詞・男性,Je vous envoie un courriel demain.,明日メールを送ります。,日常,,A2
+l’appel,電話、呼び出し,名詞・男性,J’attends votre appel.,お電話をお待ちしています。,日常,,A2
+l’horaire,時間割,名詞・男性,Je vérifie l’horaire du train.,列車の時刻を確認します。,日常,,A2
+le retard,遅れ,名詞・男性,Le train a dix minutes de retard.,列車は10分遅れています。,日常,,A2
+le départ,出発,名詞・男性,Le départ est prévu à huit heures.,出発は8時の予定です。,日常,,A2
+l’arrivée,到着,名詞・女性,L’arrivée du train est prévue à midi.,列車は正午到着予定です。,日常,,A2
+le séjour,滞在,名詞・男性,Notre séjour à Paris dure une semaine.,パリでの滞在は1週間です。,日常,,A2
+le trajet,道のり,名詞・男性,Le trajet dure trente minutes.,道のりは30分かかります。,日常,,A2
+le vol,飛行便,名詞・男性,Je prends le vol.,飛行便を利用します。,日常,,A2
+l’aéroport,空港,名詞・男性,Je vais à l’aéroport.,空港へ行きます。,日常,,A2
+le passeport,旅券,名詞・男性,N’oubliez pas votre passeport.,旅券を忘れないでください。,日常,,A2
+le visa,査証,名詞・男性,Il a obtenu son visa.,彼は査証を取得しました。,日常,,A2
+le touriste,観光客,名詞・男性,Je parle au touriste.,観光客と話します。,日常,,A2
+le guide,案内人、手引き,名詞・男性,Je parle au guide.,案内人と話します。,日常,,A2
+le plan,地図、計画,名詞・男性,Regardons le plan de la ville.,街の地図を見ましょう。,日常,,A2
+le quartier,地区,名詞・男性,J’habite dans un quartier calme.,静かな地区に住んでいます。,日常,,A2
+le carrefour,交差点,名詞・男性,Tournez au prochain carrefour.,次の交差点で曲がってください。,日常,,A2
+le feu,信号、火,名詞・男性,Le feu est rouge.,信号は赤です。,日常,,A2
+le trottoir,歩道,名詞・男性,Marchez sur le trottoir.,歩道を歩いてください。,日常,,A2
+le sentier,小道,名詞・男性,Ce sentier monte vers la montagne.,この小道は山へ上っています。,日常,,A2
+le paysage,風景,名詞・男性,Le paysage est magnifique.,風景はすばらしいです。,日常,,A2
+le lac,湖,名詞・男性,J’aime le lac.,湖が好きです。,日常,,A2
+le fleuve,大河,名詞・男性,J’aime le fleuve.,大河が好きです。,日常,,A2
+le ruisseau,小川,名詞・男性,J’aime le ruisseau.,小川が好きです。,日常,,A2
+l’océan,大洋,名詞・男性,J’aime l’océan.,大洋が好きです。,日常,,A2
+le sommet,山頂,名詞・男性,J’aime le sommet.,山頂が好きです。,日常,,A2
+le bois,森、木材,名詞・男性,J’aime le bois.,森が好きです。,日常,,A2
+le champ,畑,名詞・男性,J’aime le champ.,畑が好きです。,日常,,A2
+l’arbre,木,名詞・男性,J’aime l’arbre.,木が好きです。,日常,,A2
+l’oiseau,鳥,名詞・男性,J’aime l’oiseau.,鳥が好きです。,日常,,A2
+le chien,犬,名詞・男性,J’aime le chien.,犬が好きです。,日常,,A2
+le chat,猫,名詞・男性,J’aime le chat.,猫が好きです。,日常,,A2
+le cheval,馬,名詞・男性,J’aime le cheval.,馬が好きです。,日常,,A2
+le lapin,ウサギ,名詞・男性,J’aime le lapin.,ウサギが好きです。,日常,,A2
+le canard,カモ,名詞・男性,J’aime le canard.,カモが好きです。,日常,,A2
+le mouton,羊,名詞・男性,J’aime le mouton.,羊が好きです。,日常,,A2
+le porc,豚,名詞・男性,J’aime le porc.,豚が好きです。,日常,,A2
+l’insecte,昆虫,名詞・男性,J’aime l’insecte.,昆虫が好きです。,日常,,A2
+le nuage,雲,名詞・男性,J’aime le nuage.,雲が好きです。,日常,,A2
+l’orage,雷雨,名詞・男性,J’aime l’orage.,雷雨が好きです。,日常,,A2
+le brouillard,霧,名詞・男性,J’aime le brouillard.,霧が好きです。,日常,,A2
+le climat,気候,名詞・男性,J’aime le climat.,気候が好きです。,日常,,A2
+le degré,度,名詞・男性,Il fait vingt degrés dehors.,外は20度です。,日常,,A2
+le printemps,春,名詞・男性,J’aime le printemps.,春が好きです。,日常,,A2
+l’été,夏,名詞・男性,J’aime l’été.,夏が好きです。,日常,,A2
+l’automne,秋,名詞・男性,J’aime l’automne.,秋が好きです。,日常,,A2
+l’hiver,冬,名詞・男性,J’aime l’hiver.,冬が好きです。,日常,,A2
+l’espace,空間,名詞・男性,Il n’y a pas assez d’espace.,十分な空間がありません。,日常,,A2
+le coin,隅,名詞・男性,Il y a une petite table dans le coin.,隅に小さなテーブルがあります。,日常,,A2
+l’entrée,入口,名詞・女性,L’entrée du musée est à gauche.,美術館の入口は左です。,日常,,A2
+l’escalier,階段,名詞・男性,L’escalier est ici.,階段はここにあります。,日常,,A2
+l’ascenseur,エレベーター,名詞・男性,L’ascenseur est ici.,エレベーターはここにあります。,日常,,A2
+le couloir,廊下,名詞・男性,Le couloir est ici.,廊下はここにあります。,日常,,A2
+le balcon,バルコニー,名詞・男性,Le balcon est ici.,バルコニーはここにあります。,日常,,A2
+le toit,屋根,名詞・男性,Le toit est ici.,屋根はここにあります。,日常,,A2
+le meuble,家具,名詞・男性,Le meuble est ici.,家具はここにあります。,日常,,A2
+le canapé,ソファ,名詞・男性,Le canapé est ici.,ソファはここにあります。,日常,,A2
+le placard,戸棚,名詞・男性,Le placard est ici.,戸棚はここにあります。,日常,,A2
+le miroir,鏡,名詞・男性,Le miroir est ici.,鏡はここにあります。,日常,,A2
+le rideau,カーテン,名詞・男性,Le rideau est ici.,カーテンはここにあります。,日常,,A2
+le tapis,じゅうたん,名詞・男性,Le tapis est ici.,じゅうたんはここにあります。,日常,,A2
+l’oreiller,枕,名詞・男性,L’oreiller est ici.,枕はここにあります。,日常,,A2
+le drap,シーツ,名詞・男性,Le drap est ici.,シーツはここにあります。,日常,,A2
+le savon,石けん,名詞・男性,Le savon est ici.,石けんはここにあります。,日常,,A2
+le peigne,くし,名詞・男性,Le peigne est ici.,くしはここにあります。,日常,,A2
+le rasoir,かみそり,名詞・男性,Le rasoir est ici.,かみそりはここにあります。,日常,,A2
+le réveil,目覚まし時計,名詞・男性,Le réveil est ici.,目覚まし時計はここにあります。,日常,,A2
+le portefeuille,財布,名詞・男性,Le portefeuille est ici.,財布はここにあります。,日常,,A2
+le parapluie,傘,名詞・男性,Le parapluie est ici.,傘はここにあります。,日常,,A2
+le mouchoir,ハンカチ,名詞・男性,Le mouchoir est ici.,ハンカチはここにあります。,日常,,A2
+le cadeau,贈り物,名詞・男性,J’ai un cadeau pour toi.,あなたに贈り物があります。,日常,,A2
+l’anniversaire,誕生日,名詞・男性,C’est mon anniversaire demain.,明日は私の誕生日です。,日常,,A2
+le souvenir,思い出、土産,名詞・男性,J’ai acheté un souvenir à Paris.,パリでお土産を買いました。,日常,,A2
+le loisir,余暇,名詞・男性,La lecture est mon loisir préféré.,読書は私の好きな余暇の過ごし方です。,日常,,A2
+le sport,スポーツ,名詞・男性,Je fais du sport le dimanche.,日曜日に運動します。,日常,,A2
+le jeu,遊び、ゲーム,名詞・男性,Ce jeu est amusant.,このゲームは面白いです。,日常,,A2
+le concert,演奏会,名詞・男性,Nous allons au concert ce soir.,今晩、演奏会に行きます。,日常,,A2
+le spectacle,公演,名詞・男性,Le spectacle commence à huit heures.,公演は8時に始まります。,日常,,A2
+le roman,小説,名詞・男性,Je lis un roman français.,フランス語の小説を読んでいます。,日常,,A2
+le journal,新聞、日記,名詞・男性,Il lit le journal le matin.,彼は朝に新聞を読みます。,日常,,A2
+le magazine,雑誌,名詞・男性,J’achète un magazine à la gare.,駅で雑誌を買います。,日常,,A2
+le dessin,絵,名詞・男性,Elle fait un dessin d’un arbre.,彼女は木の絵を描いています。,日常,,A2
+le film,映画,名詞・男性,Le film commence bientôt.,映画はもうすぐ始まります。,日常,,A2
+l’acteur,俳優,名詞・男性,Je parle à l’acteur.,俳優と話します。,日常,,A2
+le chanteur,歌手,名詞・男性,Je parle au chanteur.,歌手と話します。,日常,,A2
+l’instrument,楽器,名詞・男性,Il apprend à jouer de cet instrument.,彼はこの楽器の演奏を習っています。,日常,,A2
+le ballon,ボール,名詞・男性,Les enfants jouent avec un ballon.,子供たちはボールで遊んでいます。,日常,,A2
+le match,試合,名詞・男性,Notre équipe a gagné le match.,私たちのチームは試合に勝ちました。,日常,,A2
+le club,クラブ,名詞・男性,Je fais partie de ce club.,このクラブに所属しています。,日常,,A2
+l’entraînement,練習,名詞・男性,L’entraînement commence à six heures.,練習は6時に始まります。,日常,,A2
+le médecin,医師,名詞・男性,Je parle au médecin.,医師と話します。,日常,,A2
+l’hôpital,病院,名詞・男性,Je vais à l’hôpital.,病院へ行きます。,日常,,A2
+le médicament,薬,名詞・男性,Prenez ce médicament après le repas.,食後にこの薬を飲んでください。,日常,,A2
+le mal,痛み、悪,名詞・男性,Il faut mieux comprendre le mal.,痛みをもっとよく理解する必要があります。,日常,,A2
+le repos,休息,名詞・男性,Le médecin conseille du repos.,医師は休息を勧めています。,日常,,A2
+le sommeil,睡眠,名詞・男性,Le manque de sommeil fatigue.,睡眠不足は疲れをもたらします。,日常,,A2
+le régime,食事療法,名詞・男性,Il suit un régime équilibré.,彼はバランスの取れた食事を心がけています。,日常,,A2
+le poids,体重,名詞・男性,Le poids de ce sac est de cinq kilos.,このかばんの重さは5キロです。,日常,,A2
+le genou,膝,名詞・男性,Le médecin examine le genou.,医師が膝を診察します。,日常,,A2
+le ventre,腹,名詞・男性,Le médecin examine le ventre.,医師が腹を診察します。,日常,,A2
+le sang,血,名詞・男性,Le médecin examine le sang.,医師が血を診察します。,日常,,A2
+le cerveau,脳,名詞・男性,Le médecin examine le cerveau.,医師が脳を診察します。,日常,,A2
+l’estomac,胃,名詞・男性,Le médecin examine l’estomac.,医師が胃を診察します。,日常,,A2
+le dentiste,歯科医,名詞・男性,Je parle au dentiste.,歯科医と話します。,日常,,A2
+le rendez-vous médical,診察予約,名詞・男性,J’ai un rendez-vous médical demain.,明日は診察の予約があります。,日常,,A2
+le dessert,デザート,名詞・男性,J’aime le dessert.,デザートが好きです。,日常,,A2
+le goût,味、好み,名詞・男性,J’aime le goût de ce thé.,このお茶の味が好きです。,日常,,A2
+le plat,料理、皿,名詞・男性,J’aime le plat.,料理が好きです。,日常,,A2
+le menu,献立,名詞・男性,Puis-je voir le menu ?,メニューを見せていただけますか。,日常,,A2
+le serveur,給仕,名詞・男性,Je parle au serveur.,給仕と話します。,日常,,A2
+le repas léger,軽食,名詞・男性,J’aime le repas léger.,軽食が好きです。,日常,,A2
+le sandwich,サンドイッチ,名詞・男性,J’aime le sandwich.,サンドイッチが好きです。,日常,,A2
+le chocolat,チョコレート,名詞・男性,J’aime le chocolat.,チョコレートが好きです。,日常,,A2
+l’yaourt,ヨーグルト,名詞・男性,J’aime l’yaourt.,ヨーグルトが好きです。,日常,,A2
+le légume,野菜,名詞・男性,J’aime le légume.,野菜が好きです。,日常,,A2
+l’oignon,玉ねぎ,名詞・男性,J’aime l’oignon.,玉ねぎが好きです。,日常,,A2
+le poireau,長ねぎ,名詞・男性,J’aime le poireau.,長ねぎが好きです。,日常,,A2
+le concombre,きゅうり,名詞・男性,J’aime le concombre.,きゅうりが好きです。,日常,,A2
+le champignon,きのこ,名詞・男性,J’aime le champignon.,きのこが好きです。,日常,,A2
+le beefsteak,ビーフステーキ,名詞・男性,J’aime le beefsteak.,ビーフステーキが好きです。,日常,,A2
+le jambon,ハム,名詞・男性,J’aime le jambon.,ハムが好きです。,日常,,A2
+le saumon,サケ,名詞・男性,J’aime le saumon.,サケが好きです。,日常,,A2
+le thon,マグロ,名詞・男性,J’aime le thon.,マグロが好きです。,日常,,A2
+le homard,ロブスター,名詞・男性,J’aime le homard.,ロブスターが好きです。,日常,,A2
+le poivre,こしょう,名詞・男性,J’aime le poivre.,こしょうが好きです。,日常,,A2
+l’huile d’olive,オリーブ油,名詞・女性,J’aime l’huile d’olive.,オリーブ油が好きです。,日常,,A2
+le vinaigre,酢,名詞・男性,J’aime le vinaigre.,酢が好きです。,日常,,A2
+le biscuit,ビスケット,名詞・男性,J’aime le biscuit.,ビスケットが好きです。,日常,,A2
+le miel,はちみつ,名詞・男性,J’aime le miel.,はちみつが好きです。,日常,,A2
+le sirop,シロップ,名詞・男性,J’aime le sirop.,シロップが好きです。,日常,,A2
+le repas du soir,夕食,名詞・男性,J’aime le repas du soir.,夕食が好きです。,日常,,A2
+l’équipe,チーム,名詞・女性,Elle s’intéresse à l’équipe.,彼女はチームに関心があります。,日常,,A2
+l’entreprise,企業,名詞・女性,Elle travaille dans une entreprise française.,彼女はフランス企業で働いています。,日常,,A2
+l’usine,工場,名詞・女性,Je vais à l’usine.,工場へ行きます。,日常,,A2
+la profession,職業,名詞・女性,Je voudrais en savoir plus sur la profession.,職業についてもっと知りたいです。,日常,,A2
+la carrière,職歴,名詞・女性,Elle s’intéresse à la carrière.,彼女は職歴に関心があります。,日常,,A2
+la formation,研修、教育,名詞・女性,La formation dure deux semaines.,研修は2週間続きます。,日常,,A2
+la tâche,作業,名詞・女性,Elle s’intéresse à la tâche.,彼女は作業に関心があります。,日常,,A2
+la mission,任務,名詞・女性,Je voudrais en savoir plus sur la mission.,任務についてもっと知りたいです。,日常,,A2
+la décision,決定,名詞・女性,Nous prendrons une décision demain.,明日、決定します。,日常,,A2
+l’idée,考え,名詞・女性,Elle s’intéresse à l’idée.,彼女は考えに関心があります。,日常,,A2
+la solution,解決策,名詞・女性,Nous avons parlé de la solution hier.,昨日、解決策について話しました。,日常,,A2
+la raison,理由,名詞・女性,Il faut mieux comprendre la raison.,理由をもっとよく理解する必要があります。,日常,,A2
+l’erreur,誤り,名詞・女性,Ce livre parle de l’erreur.,この本は誤りについて述べています。,日常,,A2
+la réussite,成功,名詞・女性,Elle s’intéresse à la réussite.,彼女は成功に関心があります。,日常,,A2
+l’expérience,経験,名詞・女性,Ce livre parle de l’expérience.,この本は経験について述べています。,日常,,A2
+la chance,幸運、可能性,名詞・女性,Nous avons parlé de la chance hier.,昨日、幸運について話しました。,日常,,A2
+la demande,依頼,名詞・女性,Nous avons discuté de la demande.,依頼について話し合いました。,日常,,A2
+la réservation,予約,名詞・女性,Ce livre parle de la réservation.,この本は予約について述べています。,日常,,A2
+la commande,注文,名詞・女性,Elle s’intéresse à la commande.,彼女は注文に関心があります。,日常,,A2
+la facture,請求書,名詞・女性,Elle s’intéresse à la facture.,彼女は請求書に関心があります。,日常,,A2
+la carte bancaire,銀行カード,名詞・女性,Puis-je payer par carte bancaire ?,カードで支払えますか。,日常,,A2
+la monnaie,貨幣、お釣り,名詞・女性,Je n’ai pas de monnaie.,小銭がありません。,日常,,A2
+la pièce,硬貨、部屋,名詞・女性,J’ai trouvé une pièce de deux euros.,2ユーロ硬貨を見つけました。,日常,,A2
+la caisse,レジ,名詞・女性,Vous pouvez payer à la caisse.,レジで支払えます。,日常,,A2
+la réduction,割引,名詞・女性,Il y a une réduction de dix pour cent.,10パーセントの割引があります。,日常,,A2
+la vente,販売,名詞・女性,Je voudrais en savoir plus sur la vente.,販売についてもっと知りたいです。,日常,,A2
+la qualité,品質,名詞・女性,Je voudrais en savoir plus sur la qualité.,品質についてもっと知りたいです。,日常,,A2
+la quantité,数量,名詞・女性,Nous avons parlé de la quantité hier.,昨日、数量について話しました。,日常,,A2
+la taille,大きさ、サイズ,名詞・女性,Avez-vous ce pull dans une autre taille ?,このセーターの別のサイズはありますか。,日常,,A2
+la pointure,靴のサイズ,名詞・女性,Quelle est votre pointure ?,靴のサイズはいくつですか。,日常,,A2
+la boutique,小売店,名詞・女性,Cette boutique ferme à sept heures.,この店は7時に閉まります。,日常,,A2
+la vitrine,ショーウィンドー,名詞・女性,Elle regarde les chaussures dans la vitrine.,彼女はショーウィンドーの靴を見ています。,日常,,A2
+la boulangerie,パン屋,名詞・女性,Je vais à la boulangerie.,パン屋へ行きます。,日常,,A2
+la pharmacie,薬局,名詞・女性,Je vais à la pharmacie.,薬局へ行きます。,日常,,A2
+la poste,郵便局,名詞・女性,Je vais à la poste.,郵便局へ行きます。,日常,,A2
+la banque,銀行,名詞・女性,Je vais à la banque.,銀行へ行きます。,日常,,A2
+la mairie,市役所,名詞・女性,Je vais à la mairie.,市役所へ行きます。,日常,,A2
+la commune,自治体,名詞・女性,Nous avons discuté de la commune.,自治体について話し合いました。,日常,,A2
+l’église,教会,名詞・女性,Je vais à l’église.,教会へ行きます。,日常,,A2
+la place publique,公共広場,名詞・女性,Nous avons parlé de la place publique hier.,昨日、公共広場について話しました。,日常,,A2
+la frontière,国境,名詞・女性,Nous avons passé la frontière hier.,昨日、国境を越えました。,日常,,A2
+la capitale,首都,名詞・女性,Paris est la capitale de la France.,パリはフランスの首都です。,日常,,A2
+la région,地方,名詞・女性,Cette région est connue pour son vin.,この地方はワインで有名です。,日常,,A2
+la campagne,田舎,名詞・女性,Nous passons l’été à la campagne.,夏を田舎で過ごします。,日常,,A2
+la colline,丘,名詞・女性,J’aime la colline.,丘が好きです。,日常,,A2
+la vallée,谷,名詞・女性,J’aime la vallée.,谷が好きです。,日常,,A2
+l’île,島,名詞・女性,J’aime l’île.,島が好きです。,日常,,A2
+la côte,海岸,名詞・女性,J’aime la côte.,海岸が好きです。,日常,,A2
+la vague,波,名詞・女性,J’aime la vague.,波が好きです。,日常,,A2
+la tempête,嵐,名詞・女性,J’aime la tempête.,嵐が好きです。,日常,,A2
+la saison,季節,名詞・女性,Ce livre parle de la saison.,この本は季節について述べています。,日常,,A2
+la prévision,予報、予測,名詞・女性,J’ai lu un article sur la prévision.,予報についての記事を読みました。,日常,,A2
+la température,気温、温度,名詞・女性,La température baisse ce soir.,今晩は気温が下がります。,日常,,A2
+la foudre,落雷,名詞・女性,J’aime la foudre.,落雷が好きです。,日常,,A2
+la sécheresse,干ばつ,名詞・女性,J’aime la sécheresse.,干ばつが好きです。,日常,,A2
+l’habitude,習慣,名詞・女性,Nous avons parlé de l’habitude hier.,昨日、習慣について話しました。,日常,,A2
+la fête,祭り、祝い,名詞・女性,J’ai lu un article sur la fête.,祭りについての記事を読みました。,日常,,A2
+les vacances,休暇,名詞・複数,Je voudrais en savoir plus sur les vacances.,休暇についてもっと知りたいです。,日常,,A2
+l’activité,活動,名詞・女性,Elle s’intéresse à l’activité.,彼女は活動に関心があります。,日常,,A2
+la promenade,散歩,名詞・女性,Nous faisons une promenade après le dîner.,夕食後に散歩します。,日常,,A2
+la randonnée,ハイキング,名詞・女性,La randonnée dure trois heures.,ハイキングは3時間かかります。,日常,,A2
+la course,競走、買い物,名詞・女性,Nous avons parlé de la course hier.,昨日、競走について話しました。,日常,,A2
+la lecture,読書,名詞・女性,J’aime la lecture avant de dormir.,寝る前の読書が好きです。,日常,,A2
+l’écriture,書くこと,名詞・女性,Elle travaille sur son écriture.,彼女は書き方を練習しています。,日常,,A2
+la conversation,会話,名詞・女性,Elle s’intéresse à la conversation.,彼女は会話に関心があります。,日常,,A2
+la traduction,翻訳,名詞・女性,Nous avons discuté de la traduction.,翻訳について話し合いました。,日常,,A2
+la prononciation,発音,名詞・女性,Votre prononciation est claire.,発音が明瞭です。,日常,,A2
+la grammaire,文法,名詞・女性,Nous parlons de la grammaire en classe.,授業で文法について話します。,日常,,A2
+la phrase,文,名詞・女性,Nous parlons de la phrase en classe.,授業で文について話します。,日常,,A2
+la lettre,手紙、文字,名詞・女性,Nous parlons de la lettre en classe.,授業で手紙について話します。,日常,,A2
+la note,点数、メモ,名詞・女性,Nous parlons de la note en classe.,授業で点数について話します。,日常,,A2
+l’épreuve,試験,名詞・女性,Nous parlons de l’épreuve en classe.,授業で試験について話します。,日常,,A2
+l’école primaire,小学校,名詞・女性,Elle s’intéresse à l’école primaire.,彼女は小学校に関心があります。,日常,,A2
+l’université,大学,名詞・女性,Je vais à l’université.,大学へ行きます。,日常,,A2
+la faculté,学部,名詞・女性,Je vais à la faculté.,学部へ行きます。,日常,,A2
+la matière,教科、物質,名詞・女性,Nous parlons de la matière en classe.,授業で教科について話します。,日常,,A2
+la discipline,科目、規律,名詞・女性,Nous parlons de la discipline en classe.,授業で科目について話します。,日常,,A2
+la connaissance,知識、知人,名詞・女性,Nous avons discuté de la connaissance.,知識について話し合いました。,日常,,A2
+la mémoire,記憶,名詞・女性,J’ai lu un article sur la mémoire.,記憶についての記事を読みました。,日常,,A2
+l’attention,注意,名詞・女性,Elle s’intéresse à l’attention.,彼女は注意に関心があります。,日常,,A2
+la confiance,信頼,名詞・女性,La confiance se construit avec le temps.,信頼は時間をかけて築かれます。,日常,,A2
+la santé,健康,名詞・女性,La santé est importante.,健康は大切です。,日常,,A2
+la douleur,痛み,名詞・女性,La douleur a disparu.,痛みが消えました。,日常,,A2
+la fièvre,発熱,名詞・女性,Il a de la fièvre.,彼は熱があります。,日常,,A2
+la toux,せき,名詞・女性,Cette toux dure depuis trois jours.,このせきは3日続いています。,日常,,A2
+la blessure,けが,名詞・女性,La blessure guérit lentement.,けがはゆっくり治っています。,日常,,A2
+la maladie,病気,名詞・女性,J’ai lu un article sur la maladie.,病気についての記事を読みました。,日常,,A2
+l’ordonnance,処方箋,名詞・女性,Voici votre ordonnance.,こちらが処方箋です。,日常,,A2
+la consultation,診察、相談,名詞・女性,La consultation commence à dix heures.,診察は10時に始まります。,日常,,A2
+l’épaule,肩,名詞・女性,Le médecin examine l’épaule.,医師が肩を診察します。,日常,,A2
+la cheville,足首,名詞・女性,Le médecin examine la cheville.,医師が足首を診察します。,日常,,A2
+la poitrine,胸,名詞・女性,Le médecin examine la poitrine.,医師が胸を診察します。,日常,,A2
+la taille de pantalon,ズボンのサイズ,名詞・女性,Il faut mieux comprendre la taille de pantalon.,ズボンのサイズをもっとよく理解する必要があります。,日常,,A2
+la respiration,呼吸,名詞・女性,La respiration devient plus calme.,呼吸が落ち着いてきます。,日常,,A2
+arrêter,止める,動詞,Il faut arrêter la voiture.,車を止める必要があります。,日常,,A2
+s’arrêter,止まる,動詞,Il faut s’arrêter devant la gare.,駅の前で止まる必要があります。,日常,,A2
+continuer,続ける,動詞,Il vaut mieux continuer le travail.,仕事を続けるほうがよいです。,日常,,A2
+terminer,終える,動詞,On peut terminer un exercice.,練習問題を終えることができます。,日常,,A2
+décider,決める,動詞,Il est important de décider de rester.,とどまることに決めることが大切です。,日常,,A2
+essayer,試す,動詞,Il faut essayer une nouvelle méthode.,新しい方法を試す必要があります。,日常,,A2
+gagner,勝つ、稼ぐ,動詞,On peut gagner un match.,試合に勝つことができます。,日常,,A2
+perdre,失う、負ける,動詞,Il faut perdre son portefeuille.,財布をなくす必要があります。,日常,,A2
+changer,変える,動詞,Il vaut mieux changer de train.,列車を乗り換えるほうがよいです。,日常,,A2
+devenir,〜になる,動詞,Il est important de devenir médecin.,医師になることが大切です。,日常,,A2
+sembler,〜のように思われる,動詞,Il semble être prêt.,彼は準備ができているようです。,日常,,A2
+paraître,〜に見える,動詞,Il paraît fatigué.,彼は疲れているようです。,日常,,A2
+retourner,戻る,動詞,Il vaut mieux retourner au Japon.,日本に戻るほうがよいです。,日常,,A2
+rentrer,帰る,動詞,Il est important de rentrer à la maison.,帰宅することが大切です。,日常,,A2
+sortir de,〜から出る,動詞,Il est important de sortir de la maison.,家から出ることが大切です。,日常,,A2
+suivre,ついて行く、従う,動詞,On peut suivre un cours.,授業を受けることができます。,日常,,A2
+traverser,横切る,動詞,On peut traverser la rue.,通りを横切ることができます。,日常,,A2
+tourner,曲がる、回す,動詞,Il vaut mieux tourner à droite.,右に曲がるほうがよいです。,日常,,A2
+indiquer,指し示す,動詞,Il vaut mieux indiquer la sortie.,出口を示すほうがよいです。,日常,,A2
+guider,案内する,動詞,On peut guider les visiteurs.,訪問者を案内することができます。,日常,,A2
+conseiller,助言する,動詞,Il est important de conseiller un ami.,友人に助言することが大切です。,日常,,A2
+proposer,提案する,動詞,On peut proposer une solution.,解決策を提案することができます。,日常,,A2
+accepter,受け入れる,動詞,On peut accepter une invitation.,招待を受けることができます。,日常,,A2
+refuser,断る,動詞,Il faut refuser une offre.,申し出を断る必要があります。,日常,,A2
+permettre,許す,動詞,On peut permettre une visite.,訪問を許可することができます。,日常,,A2
+interdire,禁止する,動詞,Il vaut mieux interdire le stationnement.,駐車を禁止するほうがよいです。,日常,,A2
+obtenir,得る,動詞,Elle a obtenu un visa.,彼女は査証を取得しました。,日常,,A2
+offrir,贈る、提供する,動詞,Il faut offrir des fleurs.,花を贈る必要があります。,日常,,A2
+traduire,翻訳する,動詞,Il faut traduire un article.,記事を翻訳する必要があります。,日常,,A2
+raconter,話して聞かせる,動詞,On peut raconter une histoire.,物語を話すことができます。,日常,,A2
+décrire,描写する,動詞,Il vaut mieux décrire un paysage.,風景を描写するほうがよいです。,日常,,A2
+discuter,話し合う,動詞,Il faut discuter du projet.,計画について話し合う必要があります。,日常,,A2
+vérifier,確認する,動詞,Il est important de vérifier les résultats.,結果を確認することが大切です。,日常,,A2
+corriger,訂正する,動詞,Il faut corriger une erreur.,誤りを訂正する必要があります。,日常,,A2
+comparer,比べる,動詞,Il est important de comparer deux textes.,二つの文章を比べることが大切です。,日常,,A2
+ajouter,加える,動詞,Il est important d’ajouter du sucre.,砂糖を加えることが大切です。,日常,,A2
+enlever,取り除く,動詞,On peut enlever son manteau.,コートを脱ぐことができます。,日常,,A2
+remplacer,取り替える,動詞,On peut remplacer la lampe.,ランプを取り替えることができます。,日常,,A2
+vider,空にする,動詞,Il faut vider la bouteille.,瓶を空にする必要があります。,日常,,A2
+ranger,片づける,動詞,Il faut ranger sa chambre.,自分の部屋を片づける必要があります。,日常,,A2
+nettoyer,掃除する,動詞,Il faut nettoyer la table.,テーブルを掃除する必要があります。,日常,,A2
+réparer,修理する,動詞,Il faut réparer un vélo.,自転車を修理する必要があります。,日常,,A2
+construire,建てる,動詞,Il vaut mieux construire une maison.,家を建てるほうがよいです。,日常,,A2
+démolir,取り壊す,動詞,Il vaut mieux démolir un vieux bâtiment.,古い建物を取り壊すほうがよいです。,日常,,A2
+se promener,散歩する,動詞,Il faut se promener dans le parc.,公園を散歩する必要があります。,日常,,A2
+se reposer,休む,動詞,Il vaut mieux se reposer après le travail.,仕事の後に休むほうがよいです。,日常,,A2
+se tromper,間違える,動詞,Je me suis trompé de numéro.,番号を間違えました。,日常,,A2
+s’inquiéter,心配する,動詞,Ne vous inquiétez pas.,心配しないでください。,日常,,A2
+espérer,希望する,動詞,Il est important d’espérer une réponse rapide.,早い返事を望むことが大切です。,日常,,A2
+souhaiter,願う,動詞,Il vaut mieux souhaiter un bon voyage à un ami.,友人の旅の無事を願うほうがよいです。,日常,,A2
+craindre,恐れる,動詞,Il est important de craindre le froid.,寒さを恐れることが大切です。,日常,,A2
+sourire,ほほ笑む,動詞,Il vaut mieux sourire à un enfant.,子供にほほ笑むほうがよいです。,日常,,A2
+rire,笑う,動詞,Il vaut mieux rire d’une plaisanterie.,冗談に笑うほうがよいです。,日常,,A2
+pleurer,泣く,動詞,Elle pleure de joie.,彼女はうれし泣きしています。,日常,,A2
+se fâcher,腹を立てる,動詞,Il faut se fâcher pour un rien.,些細なことで怒る必要があります。,日常,,A2
+s’entendre,気が合う、聞こえる,動詞,Ils s’entendent bien.,彼らは気が合います。,日常,,A2
+rencontrer,出会う,動詞,Il est important de rencontrer un ami.,友人に会うことが大切です。,日常,,A2
+inviter,招く,動詞,Il vaut mieux inviter ses voisins.,近所の人を招くほうがよいです。,日常,,A2
+participer à,〜に参加する,動詞,On peut participer à une réunion.,会議に参加することができます。,日常,,A2
+profiter de,〜を楽しむ、利用する,動詞,Il faut profiter de son séjour.,滞在を楽しむ必要があります。,日常,,A2
+s’occuper de,〜の世話をする,動詞,On peut s’occuper de ses enfants.,子供の世話をすることができます。,日常,,A2
+avoir envie de,〜したい,動詞,Il faut avoir envie de voyager.,旅行したいと思う必要があります。,日常,,A2
+avoir peur de,〜を怖がる,動詞,Il faut avoir peur de l’avion.,飛行機を怖がる必要があります。,日常,,A2
+avoir raison,正しい,動詞,Tu as raison.,あなたの言うとおりです。,日常,,A2
+avoir tort,間違っている,動詞,Il a tort sur ce point.,この点では彼が間違っています。,日常,,A2
+faire attention à,〜に注意する,動詞,Faites attention à la marche.,足元に注意してください。,日常,,A2
+prendre une décision,決定する,動詞,Il est important de prendre une décision importante.,重要な決定をすることが大切です。,日常,,A2
+se rendre à,〜へ向かう,動詞,Il est important de se rendre à la bibliothèque.,図書館へ向かうことが大切です。,日常,,A2
+emprunter,借りる、通る,動詞,Il est important d’emprunter un livre.,本を借りることが大切です。,日常,,A2
+prêter,貸す,動詞,On peut prêter un stylo.,ペンを貸すことができます。,日常,,A2
+rendre,返す,動詞,Il faut rendre un livre à la bibliothèque.,本を図書館に返す必要があります。,日常,,A2
+coûter,値段がする,動詞,Ce billet coûte dix euros.,この切符は10ユーロです。,日常,,A2
+commander,注文する,動詞,On peut commander un café.,コーヒーを注文することができます。,日常,,A2
+livrer,配達する,動詞,Il est important de livrer un colis.,小包を届けることが大切です。,日常,,A2
+servir,出す、役立つ,動詞,Il est important de servir le dîner.,夕食を出すことが大切です。,日常,,A2
+goûter,味見する,動詞,Il vaut mieux goûter la soupe.,スープを味見するほうがよいです。,日常,,A2
+sentir,感じる、においをかぐ,動詞,On peut sentir l’odeur du café.,コーヒーの香りを感じることができます。,日常,,A2
+toucher,触る,動詞,On peut toucher la surface.,表面に触れることができます。,日常,,A2
+apercevoir,ちらっと見る,動詞,On peut apercevoir la mer.,海をちらっと見ることができます。,日常,,A2
+reconnaître,見分ける,動詞,Il vaut mieux reconnaître un visage.,顔を見分けるほうがよいです。,日常,,A2
+découvrir,発見する,動詞,On peut découvrir une ville.,町を発見することができます。,日常,,A2
+inventer,発明する,動詞,Il est important d’inventer une histoire.,物語を創作することが大切です。,日常,,A2
+peindre,絵を描く、塗る,動詞,Il faut peindre un mur.,壁を塗る必要があります。,日常,,A2
+photographier,写真を撮る,動詞,Il est important de photographier un paysage.,風景を撮影することが大切です。,日常,,A2
+s’habiller,服を着る,動詞,Il s’habille rapidement.,彼はすばやく着替えます。,日常,,A2
+se laver,体を洗う,動詞,Il faut se laver les mains.,手を洗う必要があります。,日常,,A2
+se brosser,自分の〜を磨く,動詞,Il vaut mieux se brosser les dents.,歯を磨くほうがよいです。,日常,,A2
+se mettre à,〜し始める,動詞,On peut se mettre à lire.,読み始めることができます。,日常,,A2
+s’en aller,立ち去る,動詞,Il est important de s’en aller sans bruit.,静かに立ち去ることが大切です。,日常,,A2
+se marier,結婚する,動詞,Il vaut mieux se marier en juin.,6月に結婚するほうがよいです。,日常,,A2
+naître,生まれる,動詞,Il est né au printemps.,彼は春に生まれました。,日常,,A2
+grandir,成長する,動詞,Les enfants grandissent vite.,子供たちはすぐに成長します。,日常,,A2
+vieillir,年を取る,動詞,Nous vieillissons ensemble.,私たちは一緒に年を重ねています。,日常,,A2
+déménager,引っ越す,動詞,Il vaut mieux déménager à Paris.,パリに引っ越すほうがよいです。,日常,,A2
+emménager,入居する,動詞,On peut emménager dans un appartement.,アパートに入居することができます。,日常,,A2
+stationner,駐車する,動詞,Il faut stationner ici.,ここに駐車する必要があります。,日常,,A2
+se perdre,道に迷う,動詞,Il est important de se perdre dans une grande ville.,大都市で道に迷うことが大切です。,日常,,A2
+tourner à gauche,左に曲がる,動詞,Il vaut mieux tourner à gauche.,左に曲がるほうがよいです。,日常,,A2
+faire la queue,列に並ぶ,動詞,Il faut faire la queue devant le musée.,美術館の前で列に並ぶ必要があります。,日常,,A2
+prendre un rendez-vous,予約を取る,動詞,On peut prendre un rendez-vous chez le médecin.,医師の診察を予約することができます。,日常,,A2
+annuler,取り消す,動詞,Il faut annuler une réservation.,予約を取り消す必要があります。,日常,,A2
+reporter,延期する,動詞,Il est important de reporter la réunion.,会議を延期することが大切です。,日常,,A2
+prévenir,前もって知らせる,動詞,Il faut prévenir son collègue.,同僚に前もって知らせる必要があります。,日常,,A2
+rejoindre,合流する,動詞,Il vaut mieux rejoindre un groupe.,グループに合流するほうがよいです。,日常,,A2
+accompagner,付き添う,動詞,Il vaut mieux accompagner un ami à la gare.,友人に付き添って駅へ行くほうがよいです。,日常,,A2
+hésiter,ためらう,動詞,Il faut hésiter avant de répondre.,答える前にためらう必要があります。,日常,,A2
+oser,思い切って〜する,動詞,On peut oser poser une question.,思い切って質問することができます。,日常,,A2
+essuyer,拭く,動詞,On peut essuyer la table.,テーブルを拭くことができます。,日常,,A2
+éteindre,消す,動詞,On peut éteindre la lumière.,明かりを消すことができます。,日常,,A2
+allumer,つける,動詞,Il vaut mieux allumer la lampe.,ランプをつけるほうがよいです。,日常,,A2
+brancher,接続する,動詞,Il est important de brancher l’ordinateur.,コンピューターを接続することが大切です。,日常,,A2
+débrancher,接続を外す,動詞,On peut débrancher le câble.,ケーブルを抜くことができます。,日常,,A2
+agréable,心地よい,形容詞,Ce paysage est agréable.,この風景は快適です,日常,,A2
+désagréable,不愉快な,形容詞,Ce paysage est désagréable.,この風景は不快です,日常,,A2
+inutile,役に立たない,形容詞,Ce sac est inutile.,このかばんは役に立ちません,日常,,A2
+nécessaire,必要な,形容詞,C’est nécessaire.,それは必要です,日常,,A2
+suffisant,十分な,形容詞,Ce résultat est suffisant.,この結果で十分です。,日常,,A2
+complet,完全な,形容詞,Le résultat est complet.,結果は完全です,日常,,A2
+incomplet,不完全な,形容詞,Le résultat est incomplet.,結果は不完全です,日常,,A2
+simple,簡単な,形容詞,Ce texte est simple.,この文章は単純です,日常,,A2
+compliqué,複雑な,形容詞,Ce texte est compliqué.,この文章は複雑です,日常,,A2
+clair,明るい、明確な,形容詞,Ce texte est clair.,この文章は明確です,日常,,A2
+sombre,暗い,形容詞,Ce paysage est sombre.,この風景は暗いです,日常,,A2
+lourd,重い,形容詞,Ce sac est lourd.,このかばんは重いです,日常,,A2
+léger,軽い,形容詞,Ce sac est léger.,このかばんは軽いです,日常,,A2
+dur,硬い、厳しい,形容詞,Le pain est dur.,パンは硬いです。,日常,,A2
+doux,柔らかい、穏やかな,形容詞,Ce tissu est doux.,この生地は柔らかいです。,日常,,A2
+sec,乾いた,形容詞,Le pain est sec.,パンは乾燥しています。,日常,,A2
+humide,湿った,形容詞,Le sac est humide.,かばんは湿っています。,日常,,A2
+mouillé,ぬれた,形容詞,Le sac est mouillé.,かばんはぬれています。,日常,,A2
+frais,涼しい、新鮮な,形容詞,Le café est frais.,コーヒーは新鮮です,日常,,A2
+fameux,有名な,形容詞,Il est fameux.,彼は有名です,日常,,A2
+célèbre,有名な,形容詞,Il est célèbre.,彼は有名です,日常,,A2
+inconnu,未知の,形容詞,Il est inconnu.,彼は知られていません,日常,,A2
+connu,知られている,形容詞,Il est connu.,彼はよく知られています,日常,,A2
+étranger,外国の、見知らぬ,形容詞,Il est étranger et vit à Paris.,彼は外国人で、パリに住んでいます。,日常,,A2
+national,国の,形容詞,Ce système est national.,この仕組みは国のものです,日常,,A2
+local,地元の,形容詞,Ce texte est local.,この文章は地元のものです,日常,,A2
+public,公共の,形容詞,Ce musée est public.,この美術館は公立です。,日常,,A2
+privé,私的な,形容詞,Ce musée est privé.,この美術館は私立です。,日常,,A2
+gratuit,無料の,形容詞,Ce musée est gratuit.,この美術館は無料です。,日常,,A2
+payant,有料の,形容詞,Ce service est payant.,このサービスは有料です。,日常,,A2
+occupé,忙しい、使用中の,形容詞,Il est occupé.,彼は忙しいです,日常,,A2
+libre,自由な、空いている,形容詞,Il est libre.,彼は時間が空いています,日常,,A2
+pressé,急いでいる,形容詞,Il est pressé.,彼は急いでいます,日常,,A2
+patient,辛抱強い,形容詞,Il est patient.,彼は辛抱強いです,日常,,A2
+impatient,待ちきれない,形容詞,Il est impatient.,彼は待ちきれない様子です,日常,,A2
+poli,礼儀正しい,形容詞,Il est poli.,彼は礼儀正しいです,日常,,A2
+impoli,無礼な,形容詞,Il est impoli.,彼は無礼です,日常,,A2
+gentil,親切な,形容詞,Il est gentil.,彼は親切です,日常,,A2
+méchant,意地悪な,形容詞,Il est méchant.,彼は意地悪です,日常,,A2
+sérieux,真剣な,形容詞,Il est sérieux.,彼は真面目です,日常,,A2
+drôle,おかしい、奇妙な,形容詞,Ce texte est drôle.,この文章はおかしいです,日常,,A2
+amusant,面白い,形容詞,Ce texte est amusant.,この文章は面白いです,日常,,A2
+ennuyeux,退屈な,形容詞,Ce texte est ennuyeux.,この文章は退屈です,日常,,A2
+surpris,驚いた,形容詞,Il est surpris.,彼は驚いています,日常,,A2
+inquiet,心配した,形容詞,Il est inquiet.,彼は心配しています,日常,,A2
+fier,誇りに思う,形容詞,Il est fier de son travail.,彼は自分の仕事を誇りに思っています。,日常,,A2
+timide,内気な,形容詞,Il est timide.,彼は内気です,日常,,A2
+sociable,社交的な,形容詞,Il est sociable.,彼は社交的です,日常,,A2
+égal,等しい,形容詞,Deux et trois sont égaux à cinq.,2と3を足すと5になります。,日常,,A2
+pareil,同様の,形容詞,C’est pareil pour moi.,私も同じです。,日常,,A2
+entier,全部の,形容詞,Elle a lu le livre entier.,彼女はその本を全部読みました。,日常,,A2
+particulier,特別な,形容詞,Ce projet est particulier.,この計画は特別です,日常,,A2
+général,一般的な,形容詞,C’est général.,それは一般的です,日常,,A2
+principal,主な,形容詞,C’est le problème principal.,それが主な問題です。,日常,,A2
+prochain,次の,形容詞,Le prochain train arrive bientôt.,次の列車はもうすぐ到着します。,日常,,A2
+précédent,前の,形容詞,Le chapitre précédent est plus court.,前の章のほうが短いです。,日常,,A2
+quotidien,毎日の,形容詞,C’est un journal quotidien.,それは日刊新聞です。,日常,,A2
+hebdomadaire,毎週の,形容詞,C’est un journal hebdomadaire.,それは週刊新聞です。,日常,,A2
+mensuel,毎月の,形容詞,C’est un rapport mensuel.,それは月次報告書です。,日常,,A2
+annuel,年に一度の,形容詞,Le rapport annuel est prêt.,年次報告書ができました。,日常,,A2
+rare,珍しい,形容詞,Le résultat est rare.,結果は珍しいです,日常,,A2
+normal,普通の,形容詞,C’est normal.,それは普通です,日常,,A2
+spécial,特別な,形容詞,Ce projet est spécial.,この計画は特別です,日常,,A2
+localisé,局所的な,形容詞,Le problème est localisé.,問題は一部の場所に限られています。,日常,,A2
+prudent,用心深い,形容詞,Il est prudent.,彼は用心深いです,日常,,A2
+dangereux,危険な,形容詞,C’est dangereux.,それは危険です,日常,,A2
+sain,健康によい,形容詞,Ce repas est sain.,この食事は健康によいです。,日常,,A2
+sucré,甘い,形容詞,Le café est sucré.,コーヒーは甘いです,日常,,A2
+salé,塩辛い,形容詞,Le café est salé.,コーヒーは塩辛いです,日常,,A2
+amer,苦い,形容詞,Le café est amer.,コーヒーは苦いです,日常,,A2
+acide,酸っぱい,形容詞,Le café est acide.,コーヒーは酸っぱいです,日常,,A2
+délicieux,おいしい,形容詞,Le café est délicieux.,コーヒーはおいしいです,日常,,A2
+bon marché,安価な,形容詞,Ce sac est bon marché.,このかばんは安いです。,日常,,A2
+en retard,遅れている,形容詞,Il est en retard.,彼は遅刻しています。,日常,,A2
+à l’heure,時間どおりに,形容詞,Il est à l’heure.,彼は時間どおりに来ています。,日常,,A2
+ailleurs,別の場所に,表現,Cherchons ailleurs.,別の場所を探しましょう。,日常,,A2
+partout,どこでも,表現,Il y a des fleurs partout.,どこにでも花があります。,日常,,A2
+nulle part,どこにも〜ない,表現,Je ne trouve ce livre nulle part.,この本はどこにも見つかりません。,日常,,A2
+dessus,その上に,表現,Le livre est dessus.,本はその上にあります。,日常,,A2
+dessous,その下に,表現,Regarde dessous !,その下を見て！,日常,,A2
+dedans,その中に,表現,Les clés sont dedans.,鍵はその中にあります。,日常,,A2
+dehors,外に,表現,Les enfants jouent dehors.,子供たちは外で遊んでいます。,日常,,A2
+autour de,〜の周りに,表現,Nous marchons autour du lac.,湖の周りを歩きます。,日常,,A2
+au milieu de,〜の中央に,表現,Il y a une fontaine au milieu de la place.,広場の中央に噴水があります。,日常,,A2
+en face de,〜の向かいに,表現,La banque est en face de la gare.,銀行は駅の向かいです。,日常,,A2
+à côté de,〜の隣に,表現,Je suis assis à côté de Marie.,マリーの隣に座っています。,日常,,A2
+au-dessus de,〜の上方に,表現,Le tableau est au-dessus du lit.,絵はベッドの上方にあります。,日常,,A2
+au-dessous de,〜の下方に,表現,Le garage est au-dessous de l’appartement.,車庫はアパートの下にあります。,日常,,A2
+pendant,〜の間,表現,Il a plu pendant la nuit.,夜の間、雨が降りました。,日常,,A2
+depuis,〜以来,表現,J’habite ici depuis trois ans.,ここに住んで3年になります。,日常,,A2
+jusqu’à,〜まで,表現,Nous travaillons jusqu’à six heures.,6時まで働きます。,日常,,A2
+avant de,〜する前に,表現,Lavez-vous les mains avant de manger.,食べる前に手を洗ってください。,日常,,A2
+après avoir,〜した後で,表現,"Après avoir mangé, nous sommes sortis.",食事の後、私たちは外出しました。,日常,,A2
+selon,〜によれば,表現,"Selon le journal, il va pleuvoir.",新聞によると雨が降るそうです。,日常,,A2
+grâce à,〜のおかげで,表現,"Grâce à votre aide, j’ai réussi.",助けていただいたおかげで成功しました。,日常,,A2
+à cause de,〜が原因で,表現,Le train est en retard à cause de la neige.,雪のため列車が遅れています。,日常,,A2
+environ,およそ,表現,Il y a environ vingt élèves.,生徒は約20人います。,日常,,A2
+presque,ほとんど,表現,Il est presque midi.,もうすぐ正午です。,日常,,A2
+surtout,特に,表現,J’aime surtout les romans.,特に小説が好きです。,日常,,A2
+plutôt,むしろ,表現,Prenons plutôt le train.,むしろ列車で行きましょう。,日常,,A2
+exactement,正確に,表現,Il est exactement huit heures.,ちょうど8時です。,日常,,A2
+simplement,単に,表現,Je voulais simplement vous remercier.,ただお礼を申し上げたかったのです。,日常,,A2
+facilement,簡単に,表現,Je peux lire ce texte facilement.,この文章は簡単に読めます。,日常,,A2
+d’abord,まず,表現,"D’abord, lisez la question.",まず問題を読んでください。,日常,,A2
+ensuite,次に,表現,"Nous avons déjeuné, puis nous sommes sortis ensuite.",昼食を取ってから外出しました。,日常,,A2
+finalement,結局,表現,"Finalement, elle a accepté.",結局、彼女は承諾しました。,日常,,A2
+tout à fait,まったく,表現,Vous avez tout à fait raison.,まったくおっしゃるとおりです。,日常,,A2
+peut-être,おそらく,表現,Il viendra peut-être demain.,彼は明日来るかもしれません。,日常,,A2
+bien sûr,もちろん,表現,"Bien sûr, je peux vous aider.",もちろん、お手伝いできます。,日常,,A2
+en général,一般に,表現,"En général, je prends le bus.",たいていバスに乗ります。,日常,,A2
+en fait,実際は,表現,"En fait, je ne le connais pas.",実は彼を知りません。,日常,,A2
+tout à coup,突然,表現,"Tout à coup, la lumière s’est éteinte.",突然、明かりが消えました。,日常,,A2
+de temps en temps,時々,表現,Je vais au musée de temps en temps.,時々美術館に行きます。,日常,,A2
+en même temps,同時に,表現,Nous sommes arrivés en même temps.,私たちは同時に到着しました。,日常,,A2
+tout le monde,皆,表現,Tout le monde est prêt.,皆、準備ができています。,日常,,A2
+quelqu’un,誰か,表現,Quelqu’un frappe à la porte.,誰かがドアをたたいています。,日常,,A2
+quelque chose,何か,表現,Je voudrais manger quelque chose.,何か食べたいです。,日常,,A2
+personne ne,誰も〜ない,表現,Personne ne connaît la réponse.,誰も答えを知りません。,日常,,A2
+rien ne,何も〜ない,表現,Rien ne change ici.,ここでは何も変わりません。,日常,,A2
+l’hébergement,宿泊施設,名詞・男性,Nous cherchons un hébergement pour deux nuits.,2泊できる宿を探しています。,旅行,,A2
+le réceptionniste,受付係,名詞・男性,Je parle au réceptionniste.,受付係と話します。,旅行,,A2
+le séjour touristique,観光滞在,名詞・男性,J’ai lu un article sur le séjour touristique.,観光滞在についての記事を読みました。,旅行,,A2
+le transport,輸送、交通,名詞・男性,Le transport est compris dans le prix.,交通費は料金に含まれています。,旅行,,A2
+le contrôle,検査,名詞・男性,Il faut passer le contrôle des passeports.,旅券の検査を受ける必要があります。,旅行,,A2
+le douanier,税関職員,名詞・男性,Je parle au douanier.,税関職員と話します。,旅行,,A2
+la douane,税関,名詞・女性,Nous devons passer la douane.,税関を通らなければなりません。,旅行,,A2
+le guichet,窓口,名詞・男性,Je vais au guichet.,窓口へ行きます。,旅行,,A2
+le distributeur,現金自動預払機、販売機,名詞・男性,Où est le distributeur de billets ?,現金自動預払機はどこですか。,旅行,,A2
+le change,両替,名詞・男性,Où puis-je faire du change ?,どこで両替できますか。,旅行,,A2
+le taux de change,為替レート,名詞・男性,Quel est le taux de change aujourd’hui ?,今日の為替レートはいくらですか。,旅行,,A2
+le ticket,券,名詞・男性,Gardez votre ticket.,切符を保管してください。,旅行,,A2
+l’abonnement,定期契約,名詞・男性,Mon abonnement expire demain.,私の定期券は明日で期限切れです。,旅行,,A2
+le plan de métro,地下鉄路線図,名詞・男性,J’ai besoin d’un plan de métro.,地下鉄の路線図が必要です。,旅行,,A2
+le terminus,終点,名詞・男性,Descendez au terminus.,終点で降りてください。,旅行,,A2
+le port,港,名詞・男性,Je vais au port.,港へ行きます。,旅行,,A2
+le bateau,船,名詞・男性,Je prends le bateau.,船を利用します。,旅行,,A2
+le navire,大型船,名詞・男性,Je prends le navire.,大型船を利用します。,旅行,,A2
+le phare,灯台,名詞・男性,Le phare éclaire la côte.,灯台が海岸を照らしています。,旅行,,A2
+le vol direct,直行便,名詞・男性,Je prends le vol direct.,直行便を利用します。,旅行,,A2
+le vol de nuit,夜間便,名詞・男性,Je prends le vol de nuit.,夜間便を利用します。,旅行,,A2
+l’embarquement,搭乗,名詞・男性,L’embarquement commence à midi.,搭乗は正午に始まります。,旅行,,A2
+l’atterrissage,着陸,名詞・男性,L’atterrissage est prévu à quinze heures.,着陸は15時の予定です。,旅行,,A2
+le décollage,離陸,名詞・男性,Le décollage a été retardé.,離陸が遅れました。,旅行,,A2
+le siège,座席,名詞・男性,Mon siège est près de la fenêtre.,私の席は窓側です。,旅行,,A2
+le couloir d’avion,機内の通路,名詞・男性,Le couloir d’avion est étroit.,飛行機の通路は狭いです。,旅行,,A2
+le bagage,手荷物,名詞・男性,Mon bagage est lourd.,私の荷物は重いです。,旅行,,A2
+le bagage à main,機内持込手荷物,名詞・男性,Gardez votre bagage à main avec vous.,手荷物はお手元に置いてください。,旅行,,A2
+le château,城,名詞・男性,Je vais au château.,城へ行きます。,旅行,,A2
+le monument,記念建造物,名詞・男性,Ce monument est ancien.,この記念建造物は古いです。,旅行,,A2
+le palais,宮殿,名詞・男性,Je vais au palais.,宮殿へ行きます。,旅行,,A2
+le temple,寺院,名詞・男性,Je vais au temple.,寺院へ行きます。,旅行,,A2
+le pont suspendu,つり橋,名詞・男性,Nous traversons le pont suspendu.,つり橋を渡ります。,旅行,,A2
+l’itinéraire,行程,名詞・男性,Je vérifie l’itinéraire sur mon téléphone.,携帯電話で経路を確認します。,旅行,,A2
+le détour,回り道,名詞・男性,Nous faisons un détour à cause des travaux.,工事のため遠回りします。,旅行,,A2
+le car,長距離バス,名詞・男性,Je prends le car.,長距離バスを利用します。,旅行,,A2
+le péage,通行料金,名詞・男性,Le péage coûte dix euros.,通行料金は10ユーロです。,旅行,,A2
+la réservation d’hôtel,ホテル予約,名詞・女性,J’ai confirmé ma réservation d’hôtel.,ホテルの予約を確認しました。,旅行,,A2
+l’auberge,宿屋,名詞・女性,Je vais à l’auberge.,宿屋へ行きます。,旅行,,A2
+la chambre simple,シングルルーム,名詞・女性,Je voudrais une chambre simple.,シングルルームをお願いします。,旅行,,A2
+la chambre double,ダブルルーム,名詞・女性,Avez-vous une chambre double ?,ダブルルームはありますか。,旅行,,A2
+la réception,受付,名詞・女性,Demandez à la réception.,受付で尋ねてください。,旅行,,A2
+la frontière maritime,海上国境,名詞・女性,Nous avons parlé de la frontière maritime hier.,昨日、海上国境について話しました。,旅行,,A2
+l’escale,寄港、乗り継ぎ,名詞・女性,Nous faisons escale à Lyon.,リヨンに立ち寄ります。,旅行,,A2
+la correspondance,乗り継ぎ、書簡,名詞・女性,J’ai raté ma correspondance.,乗り継ぎに間に合いませんでした。,旅行,,A2
+la destination,目的地,名詞・女性,Quelle est votre destination ?,目的地はどこですか。,旅行,,A2
+la direction,方向,名詞・女性,Il faut mieux comprendre la direction.,方向をもっとよく理解する必要があります。,旅行,,A2
+la station,駅、停留所,名詞・女性,Je vais à la station.,駅へ行きます。,旅行,,A2
+la gare routière,バスターミナル,名詞・女性,Je vais à la gare routière.,バスターミナルへ行きます。,旅行,,A2
+la ligne,路線、線,名詞・女性,Cette ligne va à la gare.,この路線は駅まで行きます。,旅行,,A2
+la voie,線路、道,名詞・女性,Le train part de la voie trois.,列車は3番線から出ます。,旅行,,A2
+la sortie,出口,名詞・女性,Où est la sortie ?,出口はどこですか。,旅行,,A2
+l’entrée principale,正面入口,名詞・女性,Rendez-vous à l’entrée principale.,正面入口で待ち合わせましょう。,旅行,,A2
+la visite,見学、訪問,名詞・女性,Elle s’intéresse à la visite.,彼女は見学に関心があります。,旅行,,A2
+l’excursion,小旅行,名詞・女性,Nous avons discuté de l’excursion.,小旅行について話し合いました。,旅行,,A2
+l’assurance,保険,名詞・女性,Ce livre parle de l’assurance.,この本は保険について述べています。,旅行,,A2
+la plage privée,私有ビーチ,名詞・女性,Cette plage privée est fermée aujourd’hui.,この私有ビーチは今日は閉まっています。,旅行,,A2
+la carte postale,絵はがき,名詞・女性,J’envoie une carte postale à ma fille.,娘に絵はがきを送ります。,旅行,,A2
+l’agence de voyages,旅行代理店,名詞・女性,Je vais à l’agence de voyages.,旅行代理店へ行きます。,旅行,,A2
+l’agence,代理店,名詞・女性,Je vais à l’agence.,代理店へ行きます。,旅行,,A2
+la billetterie,切符売り場,名詞・女性,Je vais à la billetterie.,切符売り場へ行きます。,旅行,,A2
+la circulation,交通,名詞・女性,La circulation est dense ce matin.,今朝は交通量が多いです。,旅行,,A2
+la panne,故障,名詞・女性,La voiture est en panne.,車が故障しています。,旅行,,A2
+l’essence,ガソリン,名詞・女性,Il faut mettre de l’essence dans la voiture.,車にガソリンを入れる必要があります。,旅行,,A2
+la location,賃貸,名詞・女性,Nous cherchons une voiture en location.,借りられる車を探しています。,旅行,,A2
+la caution,保証金,名詞・女性,Il faut payer une caution.,保証金を払う必要があります。,旅行,,A2
+l’amende,罰金,名詞・女性,Il a payé une amende.,彼は罰金を払いました。,旅行,,A2
 améliorer,改善する、向上させる,動詞,Je souhaite améliorer mon français.,フランス語力を向上させたいです。,学校 仕事,/ameljɔʁe/,B1
 éviter,避ける,動詞,Il faut éviter les erreurs fréquentes.,よくある間違いは避ける必要があります。,学校 仕事,/evite/,B1
 prévoir,予測する、予定する,動詞,Nous devons prévoir les dépenses.,私たちは支出を見込む必要があります。,仕事 旅行,/pʁevwaʁ/,B1
@@ -74,3 +1125,985 @@ disponible,利用できる、手が空いている,形容詞,Êtes-vous disponib
 contribuer à,〜に貢献する,動詞,Ce projet contribue à la recherche.,この計画は研究に貢献します。,仕事 学校,/kɔ̃tʁibɥe a/,B1
 malgré,〜にもかかわらず,前置詞,"Malgré la pluie, nous sommes sortis.",雨にもかかわらず、私たちは出かけました。,日常 旅行,/malɡʁe/,B1
 avoir l’habitude de,よく〜する、〜する習慣がある,表現,J’ai l’habitude de lire le matin.,私は朝に読書をする習慣があります。,日常 学校,/avwaʁ labityd də/,B1
+l’enjeu,争点、重要な課題,名詞・男性,L’enjeu est important pour tous.,この問題は皆にとって重要です。,日常,,B1
+le défi,挑戦、難題,名詞・男性,J’ai lu un article sur le défi.,挑戦についての記事を読みました。,日常,,B1
+l’objectif,目標,名詞・男性,Notre objectif est clair.,私たちの目標は明確です。,日常,,B1
+le résultat,結果,名詞・男性,Nous attendons les résultats de l’enquête.,調査結果を待っています。,日常,,B1
+l’effort,努力,名詞・男性,Elle s’intéresse à l’effort.,彼女は努力に関心があります。,日常,,B1
+le succès,成功,名詞・男性,Ce livre parle du succès.,この本は成功について述べています。,日常,,B1
+l’échec,失敗,名詞・男性,J’ai lu un article sur l’échec.,失敗についての記事を読みました。,日常,,B1
+l’avantage,利点,名詞・男性,Ce système présente un avantage important.,この仕組みには大きな利点があります。,日常,,B1
+l’inconvénient,不利な点,名詞・男性,Le principal inconvénient est le coût.,主な欠点は費用です。,日常,,B1
+le risque,危険,名詞・男性,Il faut évaluer le risque.,危険性を評価する必要があります。,日常,,B1
+le choix,選択,名詞・男性,Nous avons discuté du choix.,選択について話し合いました。,日常,,B1
+le besoin,必要,名詞・男性,Nous avons discuté du besoin.,必要について話し合いました。,日常,,B1
+le désir,欲求,名詞・男性,Elle s’intéresse au désir.,彼女は欲求に関心があります。,日常,,B1
+l’espoir,希望,名詞・男性,Je voudrais en savoir plus sur l’espoir.,希望についてもっと知りたいです。,日常,,B1
+le doute,疑い,名詞・男性,Nous avons discuté du doute.,疑いについて話し合いました。,日常,,B1
+l’avis,意見,名詞・男性,Nous avons parlé de l’avis hier.,昨日、意見について話しました。,日常,,B1
+le point de vue,見方,名詞・男性,Elle s’intéresse au point de vue.,彼女は見方に関心があります。,日常,,B1
+l’argument,論拠,名詞・男性,Cet argument est convaincant.,この論拠には説得力があります。,日常,,B1
+le débat,討論,名詞・男性,Le débat commence à dix heures.,討論は10時に始まります。,日常,,B1
+le sujet,話題、主題,名詞・男性,J’ai lu un article sur le sujet.,話題についての記事を読みました。,日常,,B1
+le thème,テーマ,名詞・男性,Nous avons discuté du thème.,テーマについて話し合いました。,日常,,B1
+le problème,問題,名詞・男性,Nous avons parlé du problème hier.,昨日、問題について話しました。,日常,,B1
+le motif,理由、動機,名詞・男性,Nous avons discuté du motif.,理由について話し合いました。,日常,,B1
+le but,目的,名詞・男性,Il faut mieux comprendre le but.,目的をもっとよく理解する必要があります。,日常,,B1
+le moyen,手段,名詞・男性,Il faut mieux comprendre le moyen.,手段をもっとよく理解する必要があります。,日常,,B1
+l’effet,効果,名詞・男性,J’ai lu un article sur l’effet.,効果についての記事を読みました。,日常,,B1
+l’impact,影響,名詞・男性,Ce livre parle de l’impact.,この本は影響について述べています。,日常,,B1
+le changement,変化,名詞・男性,Ce livre parle du changement.,この本は変化について述べています。,日常,,B1
+le développement,発展,名詞・男性,Ce livre parle du développement.,この本は発展について述べています。,日常,,B1
+l’aménagement,整備,名詞・男性,Il faut mieux comprendre l’aménagement.,整備をもっとよく理解する必要があります。,日常,,B1
+l’environnement,環境,名詞・男性,Je voudrais en savoir plus sur l’environnement.,環境についてもっと知りたいです。,日常,,B1
+le réchauffement,温暖化,名詞・男性,Ce livre parle du réchauffement.,この本は温暖化について述べています。,日常,,B1
+le déchet,廃棄物,名詞・男性,Il faut mieux comprendre le déchet.,廃棄物をもっとよく理解する必要があります。,日常,,B1
+le recyclage,リサイクル,名詞・男性,Ce livre parle du recyclage.,この本はリサイクルについて述べています。,日常,,B1
+le gaspillage,浪費,名詞・男性,Nous avons discuté du gaspillage.,浪費について話し合いました。,日常,,B1
+l’énergie renouvelable,再生可能エネルギー,名詞・男性,Elle s’intéresse à l’énergie renouvelable.,彼女は再生可能エネルギーに関心があります。,日常,,B1
+le carburant,燃料,名詞・男性,Il faut mieux comprendre le carburant.,燃料をもっとよく理解する必要があります。,日常,,B1
+le bénéfice,利益、恩恵,名詞・男性,Nous avons discuté du bénéfice.,利益について話し合いました。,日常,,B1
+le débit,流量、通信速度,名詞・男性,Ce livre parle du débit.,この本は流量について述べています。,日常,,B1
+le ressort,ばね、管轄,名詞・男性,Elle s’intéresse au ressort.,彼女はばねに関心があります。,日常,,B1
+le territoire,領土,名詞・男性,Ce livre parle du territoire.,この本は領土について述べています。,日常,,B1
+le continent,大陸,名詞・男性,Elle s’intéresse au continent.,彼女は大陸に関心があります。,日常,,B1
+le clocher,教会の鐘楼,名詞・男性,Elle s’intéresse au clocher.,彼女は教会の鐘楼に関心があります。,日常,,B1
+le patrimoine,遺産,名詞・男性,La ville protège son patrimoine.,その都市は文化遺産を守っています。,日常,,B1
+le bâtiment,建物,名詞・男性,Nous avons discuté du bâtiment.,建物について話し合いました。,日常,,B1
+le chantier,工事現場,名詞・男性,Ce livre parle du chantier.,この本は工事現場について述べています。,日常,,B1
+le logement,住居,名詞・男性,Il cherche un logement près de son travail.,彼は職場の近くで住まいを探しています。,日常,,B1
+le loyer,家賃,名詞・男性,Le loyer est trop élevé.,家賃が高すぎます。,日常,,B1
+le locataire,借家人,名詞・男性,Je parle au locataire.,借家人と話します。,日常,,B1
+le propriétaire,所有者,名詞・男性,Je parle au propriétaire.,所有者と話します。,日常,,B1
+le bail,賃貸借契約,名詞・男性,Nous avons signé le bail hier.,昨日、賃貸借契約に署名しました。,日常,,B1
+le déménagement,引っ越し,名詞・男性,Il faut mieux comprendre le déménagement.,引っ越しをもっとよく理解する必要があります。,日常,,B1
+le voisinage,近所,名詞・男性,Ce livre parle du voisinage.,この本は近所について述べています。,日常,,B1
+le quartier résidentiel,住宅地区,名詞・男性,Elle s’intéresse au quartier résidentiel.,彼女は住宅地区に関心があります。,日常,,B1
+le service,サービス、部署,名詞・男性,Il faut mieux comprendre le service.,サービスをもっとよく理解する必要があります。,日常,,B1
+le secteur,部門,名詞・男性,Je voudrais en savoir plus sur le secteur.,部門についてもっと知りたいです。,日常,,B1
+le poste de travail,職場、職務,名詞・男性,Il faut mieux comprendre le poste de travail.,職場をもっとよく理解する必要があります。,日常,,B1
+l’emploi,雇用、職,名詞・男性,Elle cherche un emploi à temps partiel.,彼女はパートの仕事を探しています。,日常,,B1
+le chômage,失業,名詞・男性,Le chômage a baissé dans la région.,その地域の失業は減りました。,日常,,B1
+le candidat,候補者、応募者,名詞・男性,Je parle au candidat.,候補者と話します。,日常,,B1
+l’entretien,面接、保守,名詞・男性,J’ai un entretien demain matin.,明日の朝、面接があります。,日常,,B1
+le recrutement,採用,名詞・男性,Il faut mieux comprendre le recrutement.,採用をもっとよく理解する必要があります。,日常,,B1
+le salarié,賃金労働者,名詞・男性,Je parle au salarié.,賃金労働者と話します。,日常,,B1
+l’employeur,雇用主,名詞・男性,Je parle à l’employeur.,雇用主と話します。,日常,,B1
+le syndicat,労働組合,名詞・男性,Ce livre parle du syndicat.,この本は労働組合について述べています。,日常,,B1
+le congé,休暇,名詞・男性,Ce livre parle du congé.,この本は休暇について述べています。,日常,,B1
+le déroulement,進行,名詞・男性,Il faut mieux comprendre le déroulement.,進行をもっとよく理解する必要があります。,日常,,B1
+le délai,期限、猶予,名詞・男性,Le délai est trop court.,期限が短すぎます。,日常,,B1
+le budget,予算,名詞・男性,Nous devons respecter le budget.,予算を守らなければなりません。,日常,,B1
+le revenu,収入,名詞・男性,Son revenu a augmenté cette année.,彼の収入は今年増えました。,日常,,B1
+le profit,利益,名詞・男性,J’ai lu un article sur le profit.,利益についての記事を読みました。,日常,,B1
+le coût,費用,名詞・男性,Le coût du projet a augmenté.,計画の費用が増えました。,日常,,B1
+le tarif,料金,名詞・男性,Il faut mieux comprendre le tarif.,料金をもっとよく理解する必要があります。,日常,,B1
+l’impôt,税金,名詞・男性,Cet impôt augmente cette année.,この税金は今年上がります。,日常,,B1
+le revenu annuel,年収,名詞・男性,Nous avons discuté du revenu annuel.,年収について話し合いました。,日常,,B1
+le consommateur,消費者,名詞・男性,Nous avons parlé du consommateur hier.,昨日、消費者について話しました。,日常,,B1
+le fournisseur,供給業者,名詞・男性,Je parle au fournisseur.,供給業者と話します。,日常,,B1
+le commerce,商業,名詞・男性,Je voudrais en savoir plus sur le commerce.,商業についてもっと知りたいです。,日常,,B1
+le commerce en ligne,電子商取引,名詞・男性,Nous avons discuté du commerce en ligne.,電子商取引について話し合いました。,日常,,B1
+le produit,製品,名詞・男性,Elle s’intéresse au produit.,彼女は製品に関心があります。,日常,,B1
+l’achat,購入,名詞・男性,Ce livre parle de l’achat.,この本は購入について述べています。,日常,,B1
+le développement durable,持続可能な発展,名詞・男性,Il faut mieux comprendre le développement durable.,持続可能な発展をもっとよく理解する必要があります。,日常,,B1
+l’accord,合意,名詞・男性,Nous avons parlé de l’accord hier.,昨日、合意について話しました。,日常,,B1
+le désaccord,不一致,名詞・男性,Elle s’intéresse au désaccord.,彼女は不一致に関心があります。,日常,,B1
+l’engagement,約束、関与,名詞・男性,J’ai lu un article sur l’engagement.,約束についての記事を読みました。,日常,,B1
+le comportement,行動,名詞・男性,Je voudrais en savoir plus sur le comportement.,行動についてもっと知りたいです。,日常,,B1
+le respect,尊重,名詞・男性,Ce livre parle du respect.,この本は尊重について述べています。,日常,,B1
+le conflit,対立,名詞・男性,Nous avons parlé du conflit hier.,昨日、対立について話しました。,日常,,B1
+le soutien,支援,名詞・男性,Je voudrais en savoir plus sur le soutien.,支援についてもっと知りたいです。,日常,,B1
+le progrès technique,技術的進歩,名詞・男性,Le progrès technique transforme notre vie.,技術的進歩は生活を変えます。,日常,,B1
+l’enseignement,教育,名詞・男性,J’ai lu un article sur l’enseignement.,教育についての記事を読みました。,日常,,B1
+le diplôme,学位、卒業証書,名詞・男性,Nous avons discuté du diplôme.,学位について話し合いました。,日常,,B1
+le concours,競争、選抜試験,名詞・男性,Elle s’intéresse au concours.,彼女は競争に関心があります。,日常,,B1
+l’examen,試験,名詞・男性,Nous avons discuté de l’examen.,試験について話し合いました。,日常,,B1
+l’exercice,練習、運動,名詞・男性,Nous avons parlé de l’exercice hier.,昨日、練習について話しました。,日常,,B1
+le devoir écrit,筆記課題,名詞・男性,Il faut mieux comprendre le devoir écrit.,筆記課題をもっとよく理解する必要があります。,日常,,B1
+le raisonnement,推論,名詞・男性,Je voudrais en savoir plus sur le raisonnement.,推論についてもっと知りたいです。,日常,,B1
+le savoir,知識,名詞・男性,Je voudrais en savoir plus sur le savoir.,知識についてもっと知りたいです。,日常,,B1
+le dictionnaire,辞書,名詞・男性,Nous parlons du dictionnaire en classe.,授業で辞書について話します。,日常,,B1
+le vocabulaire,語彙,名詞・男性,Nous parlons du vocabulaire en classe.,授業で語彙について話します。,日常,,B1
+l’accent,アクセント、なまり,名詞・男性,Nous parlons de l’accent en classe.,授業でアクセントについて話します。,日常,,B1
+le sens,意味、方向,名詞・男性,Il faut mieux comprendre le sens.,意味をもっとよく理解する必要があります。,日常,,B1
+le terme,用語,名詞・男性,Nous parlons du terme en classe.,授業で用語について話します。,日常,,B1
+le contexte,文脈,名詞・男性,Elle s’intéresse au contexte.,彼女は文脈に関心があります。,日常,,B1
+le discours,演説、談話,名詞・男性,Elle s’intéresse au discours.,彼女は演説に関心があります。,日常,,B1
+le récit,物語,名詞・男性,Ce livre parle du récit.,この本は物語について述べています。,日常,,B1
+l’auteur,著者,名詞・男性,Ce livre parle de l’auteur.,この本は著者について述べています。,日常,,B1
+l’ouvrage,著作,名詞・男性,Il faut mieux comprendre l’ouvrage.,著作をもっとよく理解する必要があります。,日常,,B1
+l’article,記事,名詞・男性,J’ai lu un article sur l’article.,記事についての記事を読みました。,日常,,B1
+le résumé,要約,名詞・男性,Nous avons parlé du résumé hier.,昨日、要約について話しました。,日常,,B1
+le chapitre,章,名詞・男性,Nous parlons du chapitre en classe.,授業で章について話します。,日常,,B1
+le passage,一節,名詞・男性,Nous parlons du passage en classe.,授業で一節について話します。,日常,,B1
+le témoignage,証言,名詞・男性,Il faut mieux comprendre le témoignage.,証言をもっとよく理解する必要があります。,日常,,B1
+l’événement,出来事,名詞・男性,Nous avons discuté de l’événement.,出来事について話し合いました。,日常,,B1
+le phénomène,現象,名詞・男性,Les chercheurs étudient ce phénomène.,研究者たちはこの現象を研究しています。,日常,,B1
+le siècle,世紀,名詞・男性,Nous avons discuté du siècle.,世紀について話し合いました。,日常,,B1
+l’époque moderne,近代,名詞・女性,Il faut mieux comprendre l’époque moderne.,近代をもっとよく理解する必要があります。,日常,,B1
+le siècle dernier,前世紀,名詞・男性,Il faut mieux comprendre le siècle dernier.,前世紀をもっとよく理解する必要があります。,日常,,B1
+le gouvernement,政府,名詞・男性,Ce livre parle du gouvernement.,この本は政府について述べています。,日常,,B1
+le parlement,議会,名詞・男性,Elle s’intéresse au parlement.,彼女は議会に関心があります。,日常,,B1
+le citoyen,市民,名詞・男性,Je parle au citoyen.,市民と話します。,日常,,B1
+l’électeur,有権者,名詞・男性,Je parle à l’électeur.,有権者と話します。,日常,,B1
+le vote,投票,名詞・男性,Ce livre parle du vote.,この本は投票について述べています。,日常,,B1
+le député,議員,名詞・男性,Je parle au député.,議員と話します。,日常,,B1
+le ministre,大臣,名詞・男性,Je parle au ministre.,大臣と話します。,日常,,B1
+le maire,市長,名詞・男性,Je parle au maire.,市長と話します。,日常,,B1
+le conseil municipal,市議会,名詞・男性,Ce livre parle du conseil municipal.,この本は市議会について述べています。,日常,,B1
+le règlement,規則,名詞・男性,Je voudrais en savoir plus sur le règlement.,規則についてもっと知りたいです。,日常,,B1
+le droit,権利、法律,名詞・男性,Chacun a le droit de s’exprimer.,誰にでも意見を述べる権利があります。,日常,,B1
+le tribunal,裁判所,名詞・男性,Ce livre parle du tribunal.,この本は裁判所について述べています。,日常,,B1
+le juge,裁判官,名詞・男性,Je parle au juge.,裁判官と話します。,日常,,B1
+l’avocat,弁護士,名詞・男性,Je parle à l’avocat.,弁護士と話します。,日常,,B1
+le délit,犯罪、軽罪,名詞・男性,Nous avons parlé du délit hier.,昨日、犯罪について話しました。,日常,,B1
+le témoin,証人,名詞・男性,Je parle au témoin.,証人と話します。,日常,,B1
+l’accident,事故,名詞・男性,Ce livre parle de l’accident.,この本は事故について述べています。,日常,,B1
+le secours,救助,名詞・男性,Il faut mieux comprendre le secours.,救助をもっとよく理解する必要があります。,日常,,B1
+le danger,危険,名詞・男性,Il faut mieux comprendre le danger.,危険をもっとよく理解する必要があります。,日常,,B1
+le préjudice,損害,名詞・男性,J’ai lu un article sur le préjudice.,損害についての記事を読みました。,日常,,B1
+le remède,治療法、解決策,名詞・男性,J’ai lu un article sur le remède.,治療法についての記事を読みました。,日常,,B1
+le traitement,治療,名詞・男性,Le traitement dure deux semaines.,治療は2週間続きます。,日常,,B1
+le symptôme,症状,名詞・男性,Ce symptôme a disparu.,この症状は消えました。,日常,,B1
+le diagnostic,診断,名詞・男性,Le médecin a confirmé le diagnostic.,医師は診断を確認しました。,日常,,B1
+le rétablissement,回復,名詞・男性,Il faut mieux comprendre le rétablissement.,回復をもっとよく理解する必要があります。,日常,,B1
+le comportement social,社会的行動,名詞・男性,Nous avons parlé du comportement social hier.,昨日、社会的行動について話しました。,日常,,B1
+l’équilibre,均衡,名詞・男性,Elle s’intéresse à l’équilibre.,彼女は均衡に関心があります。,日常,,B1
+le stress,ストレス,名詞・男性,J’ai lu un article sur le stress.,ストレスについての記事を読みました。,日常,,B1
+le sommeil profond,深い睡眠,名詞・男性,J’ai lu un article sur le sommeil profond.,深い睡眠についての記事を読みました。,日常,,B1
+le bien-être,幸福、健康,名詞・男性,Ce livre parle du bien-être.,この本は幸福について述べています。,日常,,B1
+l’alimentation,食生活,名詞・女性,J’ai lu un article sur l’alimentation.,食生活についての記事を読みました。,日常,,B1
+l’organisme,生物、組織,名詞・男性,Elle s’intéresse à l’organisme.,彼女は生物に関心があります。,日常,,B1
+le muscle,筋肉,名詞・男性,Le médecin examine le muscle.,医師が筋肉を診察します。,日常,,B1
+l’articulation,関節,名詞・女性,Le médecin examine l’articulation.,医師が関節を診察します。,日常,,B1
+le cerveau humain,人間の脳,名詞・男性,Je voudrais en savoir plus sur le cerveau humain.,人間の脳についてもっと知りたいです。,日常,,B1
+le médicament générique,後発医薬品,名詞・男性,Il faut mieux comprendre le médicament générique.,後発医薬品をもっとよく理解する必要があります。,日常,,B1
+le rayon,売り場、光線,名詞・男性,Ce livre parle du rayon.,この本は売り場について述べています。,日常,,B1
+l’écran,画面,名詞・男性,L’écran de mon ordinateur est noir.,私のコンピューターの画面は真っ暗です。,日常,,B1
+le fichier,ファイル,名詞・男性,J’ai envoyé le fichier par courriel.,ファイルをメールで送りました。,日常,,B1
+le dossier numérique,デジタルフォルダー,名詞・男性,Il faut mieux comprendre le dossier numérique.,デジタルフォルダーをもっとよく理解する必要があります。,日常,,B1
+le réseau,ネットワーク,名詞・男性,Le réseau ne fonctionne pas ce matin.,今朝はネットワークが動いていません。,日常,,B1
+le logiciel,ソフトウェア,名詞・男性,Ce logiciel est facile à utiliser.,このソフトは使いやすいです。,日常,,B1
+le matériel,機材,名詞・男性,Elle s’intéresse au matériel.,彼女は機材に関心があります。,日常,,B1
+le mot de passe,パスワード,名詞・男性,N’oubliez pas votre mot de passe.,パスワードを忘れないでください。,日常,,B1
+le site web,ウェブサイト,名詞・男性,Le site web est disponible en français.,そのウェブサイトはフランス語で利用できます。,日常,,B1
+le lien,つながり、リンク,名詞・男性,Il faut mieux comprendre le lien.,つながりをもっとよく理解する必要があります。,日常,,B1
+le contenu,内容,名詞・男性,Il faut mieux comprendre le contenu.,内容をもっとよく理解する必要があります。,日常,,B1
+l’accès,アクセス,名詞・男性,L’accès au musée est gratuit.,美術館への入場は無料です。,日常,,B1
+le déplacement,移動,名詞・男性,Ce livre parle du déplacement.,この本は移動について述べています。,日常,,B1
+le renseignement,情報、案内,名詞・男性,Je voudrais en savoir plus sur le renseignement.,情報についてもっと知りたいです。,日常,,B1
+le service public,公共サービス,名詞・男性,Nous avons parlé du service public hier.,昨日、公共サービスについて話しました。,日常,,B1
+le débat public,公開討論,名詞・男性,Nous avons parlé du débat public hier.,昨日、公開討論について話しました。,日常,,B1
+le sondage,世論調査,名詞・男性,Je voudrais en savoir plus sur le sondage.,世論調査についてもっと知りたいです。,日常,,B1
+le chiffre,数字,名詞・男性,Nous avons parlé du chiffre hier.,昨日、数字について話しました。,日常,,B1
+le taux,率,名詞・男性,Je voudrais en savoir plus sur le taux.,率についてもっと知りたいです。,日常,,B1
+le pourcentage,百分率,名詞・男性,Je voudrais en savoir plus sur le pourcentage.,百分率についてもっと知りたいです。,日常,,B1
+le total,合計,名詞・男性,J’ai lu un article sur le total.,合計についての記事を読みました。,日常,,B1
+le milliard,十億,名詞・男性,Ce livre parle du milliard.,この本は十億について述べています。,日常,,B1
+le demi,半分,名詞・男性,Elle s’intéresse au demi.,彼女は半分に関心があります。,日常,,B1
+le tiers,三分の一,名詞・男性,Nous avons parlé du tiers hier.,昨日、三分の一について話しました。,日常,,B1
+le quart,四分の一,名詞・男性,Nous avons discuté du quart.,四分の一について話し合いました。,日常,,B1
+la mesure provisoire,暫定措置,名詞・女性,J’ai lu un article sur la mesure provisoire.,暫定措置についての記事を読みました。,日常,,B1
+l’emploi du temps,時間割,名詞・男性,Je voudrais en savoir plus sur l’emploi du temps.,時間割についてもっと知りたいです。,日常,,B1
+le rythme,リズム,名詞・男性,Nous avons parlé du rythme hier.,昨日、リズムについて話しました。,日常,,B1
+la décennie,十年間,名詞・女性,J’ai lu un article sur la décennie.,十年間についての記事を読みました。,日常,,B1
+l’avenir,未来,名詞・男性,Il faut mieux comprendre l’avenir.,未来をもっとよく理解する必要があります。,日常,,B1
+le passé,過去,名詞・男性,Il faut mieux comprendre le passé.,過去をもっとよく理解する必要があります。,日常,,B1
+le présent,現在,名詞・男性,Je voudrais en savoir plus sur le présent.,現在についてもっと知りたいです。,日常,,B1
+le lendemain,翌日,名詞・男性,Nous avons parlé du lendemain hier.,昨日、翌日について話しました。,日常,,B1
+le surlendemain,翌々日,名詞・男性,Ce livre parle du surlendemain.,この本は翌々日について述べています。,日常,,B1
+la situation,状況,名詞・女性,J’ai lu un article sur la situation.,状況についての記事を読みました。,日常,,B1
+la condition,条件,名詞・女性,Ce livre parle de la condition.,この本は条件について述べています。,日常,,B1
+la cause,原因,名詞・女性,Nous avons parlé de la cause hier.,昨日、原因について話しました。,日常,,B1
+la raison d’être,存在理由,名詞・女性,Nous avons discuté de la raison d’être.,存在理由について話し合いました。,日常,,B1
+la relation,関係,名詞・女性,Elle s’intéresse à la relation.,彼女は関係に関心があります。,日常,,B1
+la discussion,話し合い,名詞・女性,Il faut mieux comprendre la discussion.,話し合いをもっとよく理解する必要があります。,日常,,B1
+l’opinion,意見,名詞・女性,Ce livre parle de l’opinion.,この本は意見について述べています。,日常,,B1
+la proposition,提案,名詞・女性,Elle s’intéresse à la proposition.,彼女は提案に関心があります。,日常,,B1
+la réaction,反応,名詞・女性,Ce livre parle de la réaction.,この本は反応について述べています。,日常,,B1
+la comparaison,比較,名詞・女性,Il faut mieux comprendre la comparaison.,比較をもっとよく理解する必要があります。,日常,,B1
+la différence,違い,名詞・女性,Ce livre parle de la différence.,この本は違いについて述べています。,日常,,B1
+la ressemblance,類似,名詞・女性,Nous avons discuté de la ressemblance.,類似について話し合いました。,日常,,B1
+l’amélioration,改善,名詞・女性,Nous avons parlé de l’amélioration hier.,昨日、改善について話しました。,日常,,B1
+l’augmentation,増加,名詞・女性,Nous avons discuté de l’augmentation.,増加について話し合いました。,日常,,B1
+la diminution,減少,名詞・女性,Nous avons parlé de la diminution hier.,昨日、減少について話しました。,日常,,B1
+la baisse,低下,名詞・女性,Nous avons parlé de la baisse hier.,昨日、低下について話しました。,日常,,B1
+la hausse,上昇,名詞・女性,Je voudrais en savoir plus sur la hausse.,上昇についてもっと知りたいです。,日常,,B1
+l’évolution,変化、発展,名詞・女性,J’ai lu un article sur l’évolution.,変化についての記事を読みました。,日常,,B1
+la croissance,成長,名詞・女性,Nous avons parlé de la croissance hier.,昨日、成長について話しました。,日常,,B1
+la découverte,発見,名詞・女性,J’ai lu un article sur la découverte.,発見についての記事を読みました。,日常,,B1
+l’invention,発明,名詞・女性,Nous avons parlé de l’invention hier.,昨日、発明について話しました。,日常,,B1
+la recherche,研究、調査,名詞・女性,Cette recherche porte sur les langues.,この研究は言語を対象としています。,日常,,B1
+l’analyse,分析,名詞・女性,Nous avons discuté de l’analyse.,分析について話し合いました。,日常,,B1
+l’étude,研究、勉強,名詞・女性,J’ai lu un article sur l’étude.,研究についての記事を読みました。,日常,,B1
+l’enquête,調査,名詞・女性,Ce livre parle de l’enquête.,この本は調査について述べています。,日常,,B1
+l’hypothèse,仮説,名詞・女性,Les chercheurs ont testé cette hypothèse.,研究者たちはこの仮説を検証しました。,日常,,B1
+la théorie,理論,名詞・女性,Cette théorie explique le phénomène.,この理論はその現象を説明します。,日常,,B1
+la preuve,証拠,名詞・女性,Nous n’avons pas de preuve suffisante.,十分な証拠がありません。,日常,,B1
+l’observation,観察,名詞・女性,Il faut mieux comprendre l’observation.,観察をもっとよく理解する必要があります。,日常,,B1
+la conclusion,結論,名詞・女性,Je voudrais en savoir plus sur la conclusion.,結論についてもっと知りたいです。,日常,,B1
+l’introduction,導入,名詞・女性,Elle s’intéresse à l’introduction.,彼女は導入に関心があります。,日常,,B1
+l’explication,説明,名詞・女性,Nous avons parlé de l’explication hier.,昨日、説明について話しました。,日常,,B1
+l’interprétation,解釈,名詞・女性,Nous avons discuté de l’interprétation.,解釈について話し合いました。,日常,,B1
+la définition,定義,名詞・女性,Nous avons parlé de la définition hier.,昨日、定義について話しました。,日常,,B1
+l’expression,表現,名詞・女性,Je voudrais en savoir plus sur l’expression.,表現についてもっと知りたいです。,日常,,B1
+la signification,意味,名詞・女性,Nous avons discuté de la signification.,意味について話し合いました。,日常,,B1
+la traduction littérale,直訳,名詞・女性,Il faut mieux comprendre la traduction littérale.,直訳をもっとよく理解する必要があります。,日常,,B1
+la formulation,言い回し,名詞・女性,Je voudrais en savoir plus sur la formulation.,言い回しについてもっと知りたいです。,日常,,B1
+la communication,意思疎通,名詞・女性,J’ai lu un article sur la communication.,意思疎通についての記事を読みました。,日常,,B1
+la discussion libre,自由討論,名詞・女性,Elle s’intéresse à la discussion libre.,彼女は自由討論に関心があります。,日常,,B1
+la participation,参加,名詞・女性,Je voudrais en savoir plus sur la participation.,参加についてもっと知りたいです。,日常,,B1
+la présentation,発表,名詞・女性,Je voudrais en savoir plus sur la présentation.,発表についてもっと知りたいです。,日常,,B1
+la révision,復習,名詞・女性,Je voudrais en savoir plus sur la révision.,復習についてもっと知りたいです。,日常,,B1
+l’évaluation,評価,名詞・女性,Il faut mieux comprendre l’évaluation.,評価をもっとよく理解する必要があります。,日常,,B1
+la notation,採点,名詞・女性,Nous avons discuté de la notation.,採点について話し合いました。,日常,,B1
+l’éducation,教育,名詞・女性,Elle s’intéresse à l’éducation.,彼女は教育に関心があります。,日常,,B1
+l’inégalité,不平等,名詞・女性,Nous avons parlé de l’inégalité hier.,昨日、不平等について話しました。,日常,,B1
+l’égalité,平等,名詞・女性,Je voudrais en savoir plus sur l’égalité.,平等についてもっと知りたいです。,日常,,B1
+la liberté,自由,名詞・女性,Il faut mieux comprendre la liberté.,自由をもっとよく理解する必要があります。,日常,,B1
+la justice,正義、司法,名詞・女性,Nous avons parlé de la justice hier.,昨日、正義について話しました。,日常,,B1
+la société,社会、会社,名詞・女性,Je voudrais en savoir plus sur la société.,社会についてもっと知りたいです。,日常,,B1
+la communauté,共同体,名詞・女性,Il faut mieux comprendre la communauté.,共同体をもっとよく理解する必要があります。,日常,,B1
+la population,人口,名詞・女性,Elle s’intéresse à la population.,彼女は人口に関心があります。,日常,,B1
+la génération,世代,名詞・女性,Je voudrais en savoir plus sur la génération.,世代についてもっと知りたいです。,日常,,B1
+la minorité,少数派,名詞・女性,Nous avons discuté de la minorité.,少数派について話し合いました。,日常,,B1
+la majorité,多数派,名詞・女性,Elle s’intéresse à la majorité.,彼女は多数派に関心があります。,日常,,B1
+la culture,文化,名詞・女性,Ce livre parle de la culture.,この本は文化について述べています。,日常,,B1
+la tradition,伝統,名詞・女性,Je voudrais en savoir plus sur la tradition.,伝統についてもっと知りたいです。,日常,,B1
+la religion,宗教,名詞・女性,Nous avons discuté de la religion.,宗教について話し合いました。,日常,,B1
+la politique,政治、方針,名詞・女性,Il faut mieux comprendre la politique.,政治をもっとよく理解する必要があります。,日常,,B1
+l’économie,経済、節約,名詞・女性,Nous avons parlé de l’économie hier.,昨日、経済について話しました。,日常,,B1
+l’industrie,産業,名詞・女性,Ce livre parle de l’industrie.,この本は産業について述べています。,日常,,B1
+l’agriculture,農業,名詞・女性,Je voudrais en savoir plus sur l’agriculture.,農業についてもっと知りたいです。,日常,,B1
+la consommation,消費,名詞・女性,Il faut mieux comprendre la consommation.,消費をもっとよく理解する必要があります。,日常,,B1
+la production,生産,名詞・女性,Nous avons discuté de la production.,生産について話し合いました。,日常,,B1
+la distribution,流通,名詞・女性,Nous avons discuté de la distribution.,流通について話し合いました。,日常,,B1
+l’exportation,輸出,名詞・女性,J’ai lu un article sur l’exportation.,輸出についての記事を読みました。,日常,,B1
+l’importation,輸入,名詞・女性,J’ai lu un article sur l’importation.,輸入についての記事を読みました。,日常,,B1
+la concurrence,競争,名詞・女性,J’ai lu un article sur la concurrence.,競争についての記事を読みました。,日常,,B1
+la croissance économique,経済成長,名詞・女性,Nous avons parlé de la croissance économique hier.,昨日、経済成長について話しました。,日常,,B1
+la crise,危機,名詞・女性,Nous avons parlé de la crise hier.,昨日、危機について話しました。,日常,,B1
+la dette,負債,名詞・女性,L’entreprise doit réduire sa dette.,企業は負債を減らす必要があります。,日常,,B1
+l’épargne,貯蓄,名詞・女性,Elle utilise son épargne pour voyager.,彼女は旅行に貯蓄を使います。,日常,,B1
+la dépense,支出,名詞・女性,Cette dépense est nécessaire.,この支出は必要です。,日常,,B1
+la recette,収入、料理法,名詞・女性,Cette recette est facile à préparer.,この料理は簡単に作れます。,日常,,B1
+la taxe,税,名詞・女性,Je voudrais en savoir plus sur la taxe.,税についてもっと知りたいです。,日常,,B1
+l’assurance maladie,医療保険,名詞・女性,Nous avons discuté de l’assurance maladie.,医療保険について話し合いました。,日常,,B1
+la protection,保護,名詞・女性,Nous avons discuté de la protection.,保護について話し合いました。,日常,,B1
+la sécurité,安全,名詞・女性,La sécurité des élèves est prioritaire.,生徒の安全が最優先です。,日常,,B1
+la menace,脅威,名詞・女性,Elle s’intéresse à la menace.,彼女は脅威に関心があります。,日常,,B1
+la violence,暴力,名詞・女性,Nous avons parlé de la violence hier.,昨日、暴力について話しました。,日常,,B1
+la criminalité,犯罪,名詞・女性,Il faut mieux comprendre la criminalité.,犯罪をもっとよく理解する必要があります。,日常,,B1
+la victime,被害者,名詞・女性,J’ai lu un article sur la victime.,被害者についての記事を読みました。,日常,,B1
+la plainte,苦情、告訴,名詞・女性,Je voudrais en savoir plus sur la plainte.,苦情についてもっと知りたいです。,日常,,B1
+l’enfance,子供時代,名詞・女性,Il faut mieux comprendre l’enfance.,子供時代をもっとよく理解する必要があります。,日常,,B1
+la jeunesse,若さ、青年期,名詞・女性,J’ai lu un article sur la jeunesse.,若さについての記事を読みました。,日常,,B1
+la vieillesse,老年期,名詞・女性,Il faut mieux comprendre la vieillesse.,老年期をもっとよく理解する必要があります。,日常,,B1
+la naissance,誕生,名詞・女性,Nous avons discuté de la naissance.,誕生について話し合いました。,日常,,B1
+la mort,死,名詞・女性,Je voudrais en savoir plus sur la mort.,死についてもっと知りたいです。,日常,,B1
+l’espérance de vie,平均余命,名詞・女性,Il faut mieux comprendre l’espérance de vie.,平均余命をもっとよく理解する必要があります。,日常,,B1
+la douleur chronique,慢性痛,名詞・女性,Ce livre parle de la douleur chronique.,この本は慢性痛について述べています。,日常,,B1
+la prévention,予防,名詞・女性,La prévention des maladies est importante.,病気の予防は重要です。,日常,,B1
+la guérison,治癒,名詞・女性,Nous avons discuté de la guérison.,治癒について話し合いました。,日常,,B1
+la maladie chronique,慢性疾患,名詞・女性,Elle s’intéresse à la maladie chronique.,彼女は慢性疾患に関心があります。,日常,,B1
+l’habitude alimentaire,食習慣,名詞・女性,Elle s’intéresse à l’habitude alimentaire.,彼女は食習慣に関心があります。,日常,,B1
+la fatigue,疲労,名詞・女性,Ce livre parle de la fatigue.,この本は疲労について述べています。,日常,,B1
+la souffrance,苦痛,名詞・女性,Je voudrais en savoir plus sur la souffrance.,苦痛についてもっと知りたいです。,日常,,B1
+l’humeur,気分,名詞・女性,Ce livre parle de l’humeur.,この本は気分について述べています。,日常,,B1
+l’émotion,感情,名詞・女性,J’ai lu un article sur l’émotion.,感情についての記事を読みました。,日常,,B1
+la peur,恐怖,名詞・女性,Elle s’intéresse à la peur.,彼女は恐怖に関心があります。,日常,,B1
+la colère,怒り,名詞・女性,Nous avons parlé de la colère hier.,昨日、怒りについて話しました。,日常,,B1
+la joie,喜び,名詞・女性,Ce livre parle de la joie.,この本は喜びについて述べています。,日常,,B1
+la tristesse,悲しみ,名詞・女性,Nous avons parlé de la tristesse hier.,昨日、悲しみについて話しました。,日常,,B1
+la surprise,驚き,名詞・女性,Ce livre parle de la surprise.,この本は驚きについて述べています。,日常,,B1
+la honte,恥,名詞・女性,Je voudrais en savoir plus sur la honte.,恥についてもっと知りたいです。,日常,,B1
+la fierté,誇り,名詞・女性,Je voudrais en savoir plus sur la fierté.,誇りについてもっと知りたいです。,日常,,B1
+l’inquiétude,心配,名詞・女性,Je voudrais en savoir plus sur l’inquiétude.,心配についてもっと知りたいです。,日常,,B1
+la satisfaction,満足,名詞・女性,Nous avons discuté de la satisfaction.,満足について話し合いました。,日常,,B1
+la déception,失望,名詞・女性,Ce livre parle de la déception.,この本は失望について述べています。,日常,,B1
+la jalousie,嫉妬,名詞・女性,Je voudrais en savoir plus sur la jalousie.,嫉妬についてもっと知りたいです。,日常,,B1
+la gentillesse,親切さ,名詞・女性,J’ai lu un article sur la gentillesse.,親切さについての記事を読みました。,日常,,B1
+la patience,忍耐,名詞・女性,Nous avons parlé de la patience hier.,昨日、忍耐について話しました。,日常,,B1
+la prudence,用心,名詞・女性,Nous avons discuté de la prudence.,用心について話し合いました。,日常,,B1
+la curiosité,好奇心,名詞・女性,Sa curiosité l’aide à apprendre.,好奇心が学習の助けになっています。,日常,,B1
+la créativité,創造性,名詞・女性,Nous avons parlé de la créativité hier.,昨日、創造性について話しました。,日常,,B1
+l’imagination,想像力,名詞・女性,Je voudrais en savoir plus sur l’imagination.,想像力についてもっと知りたいです。,日常,,B1
+la volonté,意志,名詞・女性,Je voudrais en savoir plus sur la volonté.,意志についてもっと知りたいです。,日常,,B1
+la liberté de choix,選択の自由,名詞・女性,Nous avons parlé de la liberté de choix hier.,昨日、選択の自由について話しました。,日常,,B1
+la responsabilité,責任,名詞・女性,Chacun a sa part de responsabilité.,誰にもそれぞれの責任があります。,日常,,B1
+l’indépendance,独立,名詞・女性,Il faut mieux comprendre l’indépendance.,独立をもっとよく理解する必要があります。,日常,,B1
+l’autonomie,自立,名詞・女性,Nous avons discuté de l’autonomie.,自立について話し合いました。,日常,,B1
+la solidarité,連帯,名詞・女性,Nous avons parlé de la solidarité hier.,昨日、連帯について話しました。,日常,,B1
+la coopération,協力,名詞・女性,La coopération entre les équipes est essentielle.,チーム間の協力は不可欠です。,日常,,B1
+la collaboration,共同作業,名詞・女性,J’ai lu un article sur la collaboration.,共同作業についての記事を読みました。,日常,,B1
+la négociation,交渉,名詞・女性,Il faut mieux comprendre la négociation.,交渉をもっとよく理解する必要があります。,日常,,B1
+la discussion politique,政治討論,名詞・女性,Je voudrais en savoir plus sur la discussion politique.,政治討論についてもっと知りたいです。,日常,,B1
+la réforme,改革,名詞・女性,Je voudrais en savoir plus sur la réforme.,改革についてもっと知りたいです。,日常,,B1
+la loi,法律,名詞・女性,Cette loi entrera en vigueur demain.,この法律は明日施行されます。,日常,,B1
+la règle,規則,名詞・女性,Il faut respecter la règle.,規則を守る必要があります。,日常,,B1
+la mesure,措置,名詞・女性,Je voudrais en savoir plus sur la mesure.,措置についてもっと知りたいです。,日常,,B1
+l’interdiction,禁止,名詞・女性,Elle s’intéresse à l’interdiction.,彼女は禁止に関心があります。,日常,,B1
+l’autorisation,許可,名詞・女性,Nous avons parlé de l’autorisation hier.,昨日、許可について話しました。,日常,,B1
+l’obligation,義務,名詞・女性,Ce livre parle de l’obligation.,この本は義務について述べています。,日常,,B1
+la procédure,手順,名詞・女性,Suivez la procédure indiquée.,示された手順に従ってください。,日常,,B1
+la demande officielle,正式な申請,名詞・女性,Nous avons reçu une demande officielle.,正式な申請を受け取りました。,日常,,B1
+la signature,署名,名詞・女性,Votre signature est nécessaire ici.,ここに署名が必要です。,日常,,B1
+la preuve écrite,書面の証拠,名詞・女性,Je voudrais en savoir plus sur la preuve écrite.,書面の証拠についてもっと知りたいです。,日常,,B1
+la saisie,入力、差し押さえ,名詞・女性,Il faut mieux comprendre la saisie.,入力をもっとよく理解する必要があります。,日常,,B1
+l’erreur de calcul,計算間違い,名詞・女性,Il faut mieux comprendre l’erreur de calcul.,計算間違いをもっとよく理解する必要があります。,日常,,B1
+l’invention technique,技術的発明,名詞・女性,Il faut mieux comprendre l’invention technique.,技術的発明をもっとよく理解する必要があります。,日常,,B1
+la conséquence immédiate,直接の結果,名詞・女性,Je voudrais en savoir plus sur la conséquence immédiate.,直接の結果についてもっと知りたいです。,日常,,B1
+la pollution,汚染,名詞・女性,La pollution de l’air affecte la santé.,大気汚染は健康に影響します。,日常,,B1
+la biodiversité,生物多様性,名詞・女性,Ce parc protège la biodiversité.,この公園は生物多様性を守っています。,日常,,B1
+la ressource,資源,名詞・女性,Elle s’intéresse à la ressource.,彼女は資源に関心があります。,日常,,B1
+l’espèce,種,名詞・女性,Elle s’intéresse à l’espèce.,彼女は種に関心があります。,日常,,B1
+la disparition,消滅,名詞・女性,Il faut mieux comprendre la disparition.,消滅をもっとよく理解する必要があります。,日常,,B1
+la déforestation,森林破壊,名詞・女性,Je voudrais en savoir plus sur la déforestation.,森林破壊についてもっと知りたいです。,日常,,B1
+l’inondation,洪水,名詞・女性,Ce livre parle de l’inondation.,この本は洪水について述べています。,日常,,B1
+la sécheresse prolongée,長期の干ばつ,名詞・女性,Il faut mieux comprendre la sécheresse prolongée.,長期の干ばつをもっとよく理解する必要があります。,日常,,B1
+la canicule,猛暑,名詞・女性,La canicule dure depuis trois jours.,猛暑が3日続いています。,日常,,B1
+la préservation,保全,名詞・女性,La préservation des forêts est importante.,森林の保全は重要です。,日常,,B1
+la transition,移行,名詞・女性,La transition vers un nouveau système prendra du temps.,新しい仕組みへの移行には時間がかかります。,日常,,B1
+la consommation d’énergie,エネルギー消費,名詞・女性,Elle s’intéresse à la consommation d’énergie.,彼女はエネルギー消費に関心があります。,日常,,B1
+la source d’énergie,エネルギー源,名詞・女性,Le soleil est une source d’énergie.,太陽はエネルギー源です。,日常,,B1
+la prise de conscience,意識の自覚,名詞・女性,La prise de conscience du problème est récente.,問題への認識が生まれたのは最近です。,日常,,B1
+la publication,出版,名詞・女性,Ce livre parle de la publication.,この本は出版について述べています。,日常,,B1
+l’édition,版、出版,名詞・女性,Je voudrais en savoir plus sur l’édition.,版についてもっと知りたいです。,日常,,B1
+l’écriture créative,創作執筆,名詞・女性,Ce livre parle de l’écriture créative.,この本は創作執筆について述べています。,日常,,B1
+la fiction,虚構,名詞・女性,Nous avons parlé de la fiction hier.,昨日、虚構について話しました。,日常,,B1
+l’intrigue,筋書き,名詞・女性,Il faut mieux comprendre l’intrigue.,筋書きをもっとよく理解する必要があります。,日常,,B1
+la personnalité,個性,名詞・女性,Il faut mieux comprendre la personnalité.,個性をもっとよく理解する必要があります。,日常,,B1
+la personne,人,名詞・女性,Il faut mieux comprendre la personne.,人をもっとよく理解する必要があります。,日常,,B1
+l’identité,身元、個性,名詞・女性,Ce livre parle de l’identité.,この本は身元について述べています。,日常,,B1
+l’appartenance,所属,名詞・女性,J’ai lu un article sur l’appartenance.,所属についての記事を読みました。,日常,,B1
+l’influence,影響,名詞・女性,J’ai lu un article sur l’influence.,影響についての記事を読みました。,日常,,B1
+la réputation,評判,名詞・女性,Nous avons parlé de la réputation hier.,昨日、評判について話しました。,日常,,B1
+l’apparence,外見,名詞・女性,Nous avons parlé de l’apparence hier.,昨日、外見について話しました。,日常,,B1
+la possibilité,可能性,名詞・女性,Il faut mieux comprendre la possibilité.,可能性をもっとよく理解する必要があります。,日常,,B1
+la nécessité,必要性,名詞・女性,Nous avons parlé de la nécessité hier.,昨日、必要性について話しました。,日常,,B1
+la priorité,優先事項,名詞・女性,Nous avons parlé de la priorité hier.,昨日、優先事項について話しました。,日常,,B1
+la difficulté,困難,名詞・女性,J’ai lu un article sur la difficulté.,困難についての記事を読みました。,日常,,B1
+la capacité,能力,名詞・女性,J’ai lu un article sur la capacité.,能力についての記事を読みました。,日常,,B1
+la compétence,技能,名詞・女性,Cette compétence est utile au travail.,この技能は仕事で役立ちます。,日常,,B1
+l’aptitude,適性,名詞・女性,Elle s’intéresse à l’aptitude.,彼女は適性に関心があります。,日常,,B1
+la méthode,方法,名詞・女性,Cette méthode fonctionne bien.,この方法はうまくいきます。,日常,,B1
+la stratégie,戦略,名詞・女性,Notre stratégie a changé.,私たちの戦略が変わりました。,日常,,B1
+l’approche,取り組み方,名詞・女性,Nous avons discuté de l’approche.,取り組み方について話し合いました。,日常,,B1
+l’étape,段階,名詞・女性,Je voudrais en savoir plus sur l’étape.,段階についてもっと知りたいです。,日常,,B1
+l’étape suivante,次の段階,名詞・女性,Je voudrais en savoir plus sur l’étape suivante.,次の段階についてもっと知りたいです。,日常,,B1
+l’organisation,組織、運営,名詞・女性,Nous avons discuté de l’organisation.,組織について話し合いました。,日常,,B1
+la gestion,管理,名詞・女性,Il faut mieux comprendre la gestion.,管理をもっとよく理解する必要があります。,日常,,B1
+la planification,計画立案,名詞・女性,Nous avons discuté de la planification.,計画立案について話し合いました。,日常,,B1
+la coordination,調整,名詞・女性,Il faut mieux comprendre la coordination.,調整をもっとよく理解する必要があります。,日常,,B1
+la décision finale,最終決定,名詞・女性,La décision finale sera prise demain.,最終決定は明日なされます。,日常,,B1
+la réunion publique,公開集会,名詞・女性,Nous avons parlé de la réunion publique hier.,昨日、公開集会について話しました。,日常,,B1
+la conférence,講演、会議,名詞・女性,Elle s’intéresse à la conférence.,彼女は講演に関心があります。,日常,,B1
+la séance,会合,名詞・女性,J’ai lu un article sur la séance.,会合についての記事を読みました。,日常,,B1
+la présence,出席,名詞・女性,J’ai lu un article sur la présence.,出席についての記事を読みました。,日常,,B1
+l’absence,欠席,名詞・女性,Nous avons discuté de l’absence.,欠席について話し合いました。,日常,,B1
+la durée,継続時間,名詞・女性,Nous avons discuté de la durée.,継続時間について話し合いました。,日常,,B1
+la fréquence,頻度,名詞・女性,Elle s’intéresse à la fréquence.,彼女は頻度に関心があります。,日常,,B1
+la période,期間,名詞・女性,Elle s’intéresse à la période.,彼女は期間に関心があります。,日常,,B1
+la date limite,締切日,名詞・女性,Il faut mieux comprendre la date limite.,締切日をもっとよく理解する必要があります。,日常,,B1
+l’échéance,期限,名詞・女性,J’ai lu un article sur l’échéance.,期限についての記事を読みました。,日常,,B1
+la pause,休憩,名詞・女性,Il faut mieux comprendre la pause.,休憩をもっとよく理解する必要があります。,日常,,B1
+la journée de travail,勤務日,名詞・女性,Il faut mieux comprendre la journée de travail.,勤務日をもっとよく理解する必要があります。,日常,,B1
+s’améliorer,向上する,動詞,On peut s’améliorer avec le temps.,時間とともに向上することができます。,学校,,B1
+analyser,分析する,動詞,Il faut analyser les résultats.,結果を分析する必要があります。,学校,,B1
+observer,観察する,動詞,Il vaut mieux observer les changements.,変化を観察するほうがよいです。,学校,,B1
+constater,確認する、認める,動詞,On peut constater une différence.,違いを認めることができます。,学校,,B1
+démontrer,立証する,動詞,Il vaut mieux démontrer son hypothèse.,仮説を立証するほうがよいです。,学校,,B1
+prouver,証明する,動詞,Il faut prouver son innocence.,無実を証明する必要があります。,学校,,B1
+supposer,仮定する,動詞,Il faut supposer que tout est prêt.,すべて準備できていると仮定する必要があります。,学校,,B1
+estimer,見積もる、評価する,動詞,Il faut estimer le coût du projet.,計画の費用を見積もる必要があります。,学校,,B1
+évaluer,評価する,動詞,Il vaut mieux évaluer les risques.,危険性を評価するほうがよいです。,学校,,B1
+mesurer,測定する,動詞,Il faut mesurer la distance.,距離を測る必要があります。,学校,,B1
+déterminer,決定する,動詞,On peut déterminer la cause du problème.,問題の原因を特定することができます。,学校,,B1
+distinguer,区別する,動詞,Il faut distinguer les deux termes.,二つの用語を区別する必要があります。,学校,,B1
+identifier,特定する,動詞,Il faut identifier les erreurs.,誤りを特定する必要があります。,学校,,B1
+définir,定義する,動詞,Il vaut mieux définir les objectifs.,目標を定義するほうがよいです。,学校,,B1
+interpréter,解釈する,動詞,Il faut interpréter les résultats.,結果を解釈する必要があります。,学校,,B1
+résumer,要約する,動詞,On peut résumer un article.,記事を要約することができます。,学校,,B1
+formuler,言葉に表す,動詞,Il vaut mieux formuler une question.,質問を言葉にするほうがよいです。,学校,,B1
+argumenter,論じる,動詞,Il faut argumenter clairement.,明確に論じる必要があります。,学校,,B1
+justifier,正当化する,動詞,Il est important de justifier sa décision.,自分の決定を正当化することが大切です。,学校,,B1
+illustrer,例示する,動詞,On peut illustrer une idée par un exemple.,考えを例で説明することができます。,学校,,B1
+souligner,強調する,動詞,Il faut souligner un point important.,重要な点を強調する必要があります。,学校,,B1
+approfondir,掘り下げる,動詞,Il faut approfondir la réflexion.,考察を深める必要があります。,学校,,B1
+aborder,取り上げる,動詞,Il faut aborder un sujet difficile.,難しい話題を取り上げる必要があります。,学校,,B1
+mentionner,言及する,動詞,Il est important de mentionner un détail.,細部に言及することが大切です。,学校,,B1
+exprimer,表現する,動詞,Il est important d’exprimer son opinion.,自分の意見を表すことが大切です。,学校,,B1
+s’exprimer,自分の考えを述べる,動詞,Il vaut mieux s’exprimer en français.,フランス語で自分の考えを述べるほうがよいです。,学校,,B1
+préciser,明確にする,動詞,Il est important de préciser la date.,日付を明確にすることが大切です。,学校,,B1
+reformuler,言い換える,動詞,Il vaut mieux reformuler la question.,質問を言い換えるほうがよいです。,学校,,B1
+réfléchir à,〜について考える,動詞,On peut réfléchir à la proposition.,提案について考えることができます。,学校,,B1
+tenir à,〜を大切にする,動詞,Il est important de tenir à sa famille.,家族を大切に思うことが大切です。,学校,,B1
+se concentrer sur,〜に集中する,動詞,Il vaut mieux se concentrer sur le texte.,文章に集中するほうがよいです。,学校,,B1
+se préparer à,〜に備える,動詞,Il vaut mieux se préparer à l’examen.,試験に備えるほうがよいです。,学校,,B1
+s’adapter à,〜に適応する,動詞,Il vaut mieux s’adapter à une nouvelle situation.,新しい状況に適応するほうがよいです。,学校,,B1
+s’habituer à,〜に慣れる,動詞,Il vaut mieux s’habituer à ce rythme.,このペースに慣れるほうがよいです。,学校,,B1
+se servir de,〜を使う,動詞,Il faut se servir de ce dictionnaire.,この辞書を使う必要があります。,学校,,B1
+se tromper de,〜を間違える,動詞,Je me suis trompé de train.,列車を乗り間違えました。,学校,,B1
+dépendre de,〜に依存する,動詞,Le voyage dépend de la météo.,旅行は天候に左右されます。,学校,,B1
+s’intéresser à,〜に関心を持つ,動詞,Il vaut mieux s’intéresser à la musique française.,フランス音楽に関心を持つほうがよいです。,学校,,B1
+s’inspirer de,〜に着想を得る,動詞,Il est important de s’inspirer de cette histoire.,この話に着想を得ることが大切です。,学校,,B1
+s’appuyer sur,〜に基づく,動詞,On peut s’appuyer sur des faits.,事実に基づくことができます。,学校,,B1
+se référer à,〜を参照する,動詞,Il vaut mieux se référer à la page suivante.,次のページを参照するほうがよいです。,学校,,B1
+se limiter à,〜に限る,動詞,Il faut se limiter à un exemple.,例を一つに限る必要があります。,学校,,B1
+s’opposer à,〜に反対する,動詞,Il s’oppose à cette décision.,彼はこの決定に反対しています。,学校,,B1
+s’engager à,〜すると約束する,動詞,Elle s’engage à respecter les règles.,彼女は規則を守ると約束します。,学校,,B1
+s’attendre à,〜を予期する,動詞,Nous nous attendons à des difficultés.,困難を予期しています。,学校,,B1
+se souvenir,覚えている,動詞,Je me souviens de cette histoire.,この話を覚えています。,学校,,B1
+se demander,自問する,動詞,Je me demande pourquoi il est absent.,彼がなぜ欠席なのか不思議です。,学校,,B1
+se plaindre de,〜に不満を言う,動詞,Il se plaint de la chaleur.,彼は暑さに文句を言っています。,学校,,B1
+se méfier de,〜を警戒する,動詞,Je me méfie de cette offre.,この申し出には用心しています。,学校,,B1
+se rendre,赴く,動詞,Elle se rend à la réunion.,彼女は会議へ向かいます。,学校,,B1
+se faire entendre,自分の声を届ける,動詞,Il est important de se faire entendre dans le débat.,討論で自分の声を届けることが大切です。,学校,,B1
+mettre en évidence,明らかにする,動詞,Il vaut mieux mettre en évidence une différence.,違いを明らかにするほうがよいです。,学校,,B1
+mettre en pratique,実践する,動詞,On peut mettre en pratique une idée.,考えを実践することができます。,学校,,B1
+mettre en place,導入する,動詞,Nous allons mettre en place un nouveau système.,新しい仕組みを導入する予定です。,学校,,B1
+remettre en question,疑問視する,動詞,Il vaut mieux remettre en question une décision.,決定を疑問視するほうがよいです。,学校,,B1
+tenir à jour,最新の状態に保つ,動詞,Il vaut mieux tenir à jour la liste.,一覧を最新の状態に保つほうがよいです。,学校,,B1
+faire face à,〜に対処する,動詞,Nous devons faire face à ce problème.,私たちはこの問題に対処しなければなりません。,学校,,B1
+faire preuve de,〜を示す,動詞,Il vaut mieux faire preuve de patience.,忍耐を示すほうがよいです。,学校,,B1
+prendre en compte,〜を考慮する,動詞,Il vaut mieux prendre en compte les besoins des élèves.,生徒の必要を考慮するほうがよいです。,学校,,B1
+prendre conscience de,〜を認識する,動詞,Il faut prendre conscience de l’importance du problème.,問題の重要性を認識する必要があります。,学校,,B1
+prendre en charge,〜を引き受ける,動詞,Il vaut mieux prendre en charge les frais.,費用を負担するほうがよいです。,学校,,B1
+tirer parti de,〜を活用する,動詞,On peut tirer parti de cette expérience.,この経験を活用することができます。,学校,,B1
+tirer une conclusion,結論を引き出す,動詞,Il est important de tirer une conclusion de ces observations.,これらの観察から結論を引き出すことが大切です。,学校,,B1
+donner lieu à,〜を引き起こす,動詞,Cette décision a donné lieu à un débat.,この決定は討論を引き起こしました。,学校,,B1
+avoir lieu,行われる,動詞,La réunion aura lieu demain matin.,会議は明日の朝行われます。,学校,,B1
+avoir recours à,〜に頼る,動詞,Il est important d’avoir recours à un spécialiste.,専門家に頼ることが大切です。,学校,,B1
+gérer,管理する,動詞,Il faut gérer une équipe.,チームを管理する必要があります。,仕事,,B1
+organiser,組織する,動詞,On peut organiser une réunion.,会議を企画することができます。,仕事,,B1
+coordonner,調整する,動詞,Il est important de coordonner les activités.,活動を調整することが大切です。,仕事,,B1
+planifier,計画する,動詞,Il vaut mieux planifier les travaux.,作業を計画するほうがよいです。,仕事,,B1
+diriger,指揮する,動詞,On peut diriger une entreprise.,企業を経営することができます。,仕事,,B1
+collaborer,協力する,動詞,On peut collaborer avec une autre équipe.,別のチームと協力することができます。,仕事,,B1
+négocier,交渉する,動詞,On peut négocier un contrat.,契約を交渉することができます。,仕事,,B1
+recruter,採用する,動詞,Il faut recruter de nouveaux employés.,新しい従業員を採用する必要があります。,仕事,,B1
+embaucher,雇う,動詞,Il faut embaucher un ingénieur.,技術者を雇う必要があります。,仕事,,B1
+démissionner,辞職する,動詞,On peut démissionner de son poste.,自分の職を辞することができます。,仕事,,B1
+licencier,解雇する,動詞,Il est important de licencier des employés.,従業員を解雇することが大切です。,仕事,,B1
+postuler,応募する,動詞,On peut postuler à ce poste.,この職に応募することができます。,仕事,,B1
+candidater,応募する,動詞,Il vaut mieux candidater à cette formation.,この研修に応募するほうがよいです。,仕事,,B1
+employer,雇用する、用いる,動詞,On peut employer cette méthode.,この方法を用いることができます。,仕事,,B1
+former,教育する、形成する,動詞,Il est important de former de nouveaux employés.,新しい従業員を教育することが大切です。,仕事,,B1
+encadrer,指導する,動詞,Il vaut mieux encadrer les stagiaires.,研修生を指導するほうがよいです。,仕事,,B1
+superviser,監督する,動詞,Il est important de superviser les travaux.,作業を監督することが大切です。,仕事,,B1
+assurer,保証する、担当する,動詞,Il est important d’assurer le service.,サービスを担当することが大切です。,仕事,,B1
+accomplir,成し遂げる,動詞,Il vaut mieux accomplir une tâche.,作業を成し遂げるほうがよいです。,仕事,,B1
+effectuer,実行する,動詞,Il faut effectuer une vérification.,確認を行う必要があります。,仕事,,B1
+réaliser,実現する、気づく,動詞,Je réalise un projet important.,重要な計画を実現します。,仕事,,B1
+atteindre,到達する,動詞,Il faut atteindre un objectif.,目標に到達する必要があります。,仕事,,B1
+mener,導く、行う,動詞,Il vaut mieux mener une enquête.,調査を行うほうがよいです。,仕事,,B1
+conduire à,〜につながる,動詞,Cette décision peut conduire à une amélioration.,この決定は改善につながる可能性があります。,仕事,,B1
+aboutir à,〜という結果になる,動詞,La discussion a abouti à un accord.,話し合いは合意に至りました。,仕事,,B1
+aboutir,成功する、行き着く,動詞,La recherche a abouti à une solution.,研究は解決策に行き着きました。,仕事,,B1
+mettre à jour,更新する,動詞,Il est important de mettre à jour les données.,データを更新することが大切です。,仕事,,B1
+mettre en œuvre,実施する,動詞,Il vaut mieux mettre en œuvre une réforme.,改革を実施するほうがよいです。,仕事,,B1
+mettre fin à,〜を終わらせる,動詞,Il est important de mettre fin à un conflit.,対立を終わらせることが大切です。,仕事,,B1
+mettre au point,完成させる,動詞,Il faut mettre au point un nouvel outil.,新しい道具を完成させる必要があります。,仕事,,B1
+mettre en cause,問題にする,動詞,Il vaut mieux mettre en cause une décision.,決定を問題にするほうがよいです。,仕事,,B1
+mettre en doute,疑問視する,動詞,On peut mettre en doute une explication.,説明を疑うことができます。,仕事,,B1
+soutenir,支える、主張する,動詞,On peut soutenir une proposition.,提案を支持することができます。,仕事,,B1
+maintenir,維持する,動詞,Il faut maintenir le contact.,連絡を保つ必要があります。,仕事,,B1
+aménager,整備する,動詞,On peut aménager un espace de travail.,作業空間を整備することができます。,仕事,,B1
+gérer un budget,予算を管理する,動詞,On peut gérer un budget annuel.,年間予算を管理することができます。,仕事,,B1
+répartir,配分する,動詞,Il vaut mieux répartir les tâches.,作業を分担するほうがよいです。,仕事,,B1
+attribuer,割り当てる,動詞,Il faut attribuer un rôle à chacun.,各人に役割を割り当てる必要があります。,仕事,,B1
+confier,任せる,動詞,On peut confier une tâche à un collègue.,同僚に作業を任せることができます。,仕事,,B1
+charger de,〜を任せる,動詞,Elle charge quelqu’un de cette mission.,彼女は誰かにこの任務を任せます。,仕事,,B1
+se charger de,〜を引き受ける,動詞,Il vaut mieux se charger de l’organisation.,運営を引き受けるほうがよいです。,仕事,,B1
+exiger,要求する,動詞,Il est important d’exiger des résultats.,結果を求めることが大切です。,仕事,,B1
+demander de,〜するよう求める,動詞,Il vaut mieux demander de l’aide.,助けを求めるほうがよいです。,仕事,,B1
+autoriser,許可する,動詞,Il est important d’autoriser une visite.,訪問を許可することが大切です。,仕事,,B1
+interdire de,〜することを禁じる,動詞,Il faut interdire de fumer ici.,ここで喫煙することを禁じる必要があります。,仕事,,B1
+respecter,尊重する,動詞,Il faut respecter les règles.,規則を守る必要があります。,仕事,,B1
+signer,署名する,動詞,Il faut signer un contrat.,契約に署名する必要があります。,仕事,,B1
+valider,承認する,動詞,Il est important de valider les résultats.,結果を承認することが大切です。,仕事,,B1
+prévenir de,〜を事前に知らせる,動詞,Il vaut mieux prévenir de son arrivée.,到着を事前に知らせるほうがよいです。,仕事,,B1
+avertir,警告する,動詞,Il vaut mieux avertir les voyageurs du retard.,旅行者に遅延を警告するほうがよいです。,仕事,,B1
+informer,知らせる,動詞,On peut informer les collègues du changement.,同僚に変更を知らせることができます。,仕事,,B1
+renseigner,情報を与える,動詞,Il vaut mieux renseigner un visiteur.,訪問者に案内するほうがよいです。,仕事,,B1
+consulter,相談する、参照する,動詞,Il vaut mieux consulter un spécialiste.,専門家に相談するほうがよいです。,仕事,,B1
+rendre compte de,〜を報告する,動詞,Il faut rendre compte de son travail.,自分の仕事を報告する必要があります。,仕事,,B1
+rendre possible,可能にする,動詞,Il vaut mieux rendre possible une rencontre.,面会を可能にするほうがよいです。,仕事,,B1
+rendre public,公表する,動詞,Il est important de rendre public un rapport.,報告書を公表することが大切です。,仕事,,B1
+répondre à,〜に答える,動詞,Il vaut mieux répondre à un courriel.,メールに返信するほうがよいです。,仕事,,B1
+faire appel à,〜に助けを求める,動詞,Il vaut mieux faire appel à un expert.,専門家に助けを求めるほうがよいです。,仕事,,B1
+faire le point,状況を整理する,動詞,Il est important de faire le point sur la situation.,状況を整理することが大切です。,仕事,,B1
+faire des progrès,上達する,動詞,Il est important de faire des progrès en français.,フランス語が上達することが大切です。,仕事,,B1
+faire une demande,申請する,動詞,Il est important de faire une demande de visa.,査証を申請することが大切です。,仕事,,B1
+passer un entretien,面接を受ける,動詞,Il est important de passer un entretien d’embauche.,採用面接を受けることが大切です。,仕事,,B1
+passer un examen,試験を受ける,動詞,On peut passer un examen écrit.,筆記試験を受けることができます。,仕事,,B1
+remplir un formulaire,用紙に記入する,動詞,Il faut remplir un formulaire en ligne.,オンラインで用紙に記入する必要があります。,仕事,,B1
+déposer une demande,申請を提出する,動詞,Il vaut mieux déposer une demande de remboursement.,返金を申請するほうがよいです。,仕事,,B1
+augmenter,増やす、増える,動詞,Le prix augmente chaque année.,価格は毎年上がります。,日常,,B1
+diminuer,減らす、減る,動詞,Les dépenses diminuent cette année.,今年は支出が減っています。,日常,,B1
+baisser,下げる、下がる,動詞,On peut baisser le volume.,音量を下げることができます。,日常,,B1
+hausser,高くする,動詞,Il faut hausser la voix.,声を荒らげる必要があります。,日常,,B1
+élever,育てる、高める,動詞,Il faut élever des enfants.,子供を育てる必要があります。,日常,,B1
+réduire,減らす,動詞,Il faut réduire les coûts.,費用を減らす必要があります。,日常,,B1
+accroître,増大させる,動詞,Il est important d’accroître la production.,生産を増やすことが大切です。,日常,,B1
+développer,発展させる,動詞,Il est important de développer une compétence.,技能を伸ばすことが大切です。,日常,,B1
+se développer,発展する,動詞,La ville se développe rapidement.,町は急速に発展しています。,日常,,B1
+évoluer,変化する,動詞,Les besoins évoluent avec le temps.,必要とされるものは時とともに変わります。,日常,,B1
+transformer,変形させる,動詞,Il vaut mieux transformer une salle en bibliothèque.,部屋を図書室に改造するほうがよいです。,日常,,B1
+modifier,修正する,動詞,Il est important de modifier un document.,書類を修正することが大切です。,日常,,B1
+adapter,適応させる,動詞,Il est important d’adapter la méthode aux besoins.,必要に合わせて方法を調整することが大切です。,日常,,B1
+remplacer par,〜で置き換える,動詞,Nous allons remplacer cette méthode par une autre.,この方法を別の方法に置き換えます。,日常,,B1
+supprimer,削除する,動詞,Il est important de supprimer une ligne.,一行を削除することが大切です。,日常,,B1
+ajouter à,〜に加える,動詞,Il faut ajouter un mot à la liste.,一覧に単語を一つ加える必要があります。,日常,,B1
+retirer,取り除く,動詞,Il vaut mieux retirer de l’argent.,お金を引き出すほうがよいです。,日常,,B1
+accumuler,蓄積する,動詞,On peut accumuler de l’expérience.,経験を積むことができます。,日常,,B1
+économiser,節約する,動詞,Il vaut mieux économiser de l’argent.,お金を節約するほうがよいです。,日常,,B1
+dépenser,支出する,動詞,Il est important de dépenser trop d’argent.,お金を使いすぎることが大切です。,日常,,B1
+consommer,消費する,動詞,On peut consommer moins d’énergie.,エネルギー消費を減らすことができます。,日常,,B1
+gaspiller,浪費する,動詞,Il vaut mieux gaspiller de l’eau.,水を浪費するほうがよいです。,日常,,B1
+investir,投資する,動詞,Il est important d’investir dans un projet.,計画に投資することが大切です。,日常,,B1
+emprunter à,〜から借りる,動詞,Elle emprunte un livre à son ami.,彼女は友人から本を借ります。,日常,,B1
+rembourser,返済する,動詞,Il vaut mieux rembourser un prêt.,借金を返すほうがよいです。,日常,,B1
+acheter à,〜から買う,動詞,Nous achetons des légumes à un commerçant local.,地元の商店から野菜を買います。,日常,,B1
+vendre à,〜に売る,動詞,Il vend sa voiture à un client.,彼は顧客に車を売ります。,日常,,B1
+échanger,交換する,動詞,On peut échanger des idées.,意見を交換することができます。,日常,,B1
+nourrir,食べさせる,動詞,Il faut nourrir un animal.,動物に餌をやる必要があります。,日常,,B1
+se nourrir de,〜を食べて生きる,動詞,Il vaut mieux se nourrir de légumes.,野菜を食べて暮らすほうがよいです。,日常,,B1
+souffrir de,〜に苦しむ,動詞,Il est important de souffrir de maux de tête.,頭痛に苦しむことが大切です。,日常,,B1
+guérir,治る、治す,動詞,Il guérit peu à peu de sa maladie.,彼は少しずつ病気から回復しています。,日常,,B1
+soigner,治療する,動詞,Il vaut mieux soigner un patient.,患者を治療するほうがよいです。,日常,,B1
+traiter,扱う、治療する,動詞,Il est important de traiter une maladie.,病気を治療することが大切です。,日常,,B1
+respirer,呼吸する,動詞,Il faut respirer profondément.,深く呼吸する必要があります。,日常,,B1
+se remettre de,〜から回復する,動詞,Elle se remet de sa maladie.,彼女は病気から回復しつつあります。,日常,,B1
+se blesser,けがをする,動詞,Elle s’est blessée au genou.,彼女は膝をけがしました。,日常,,B1
+protéger,守る,動詞,On peut protéger la nature.,自然を守ることができます。,日常,,B1
+préserver,保全する,動詞,Il faut préserver l’environnement.,環境を保全する必要があります。,日常,,B1
+empêcher de,〜するのを妨げる,動詞,La pluie peut nous empêcher de sortir.,雨で外出できなくなることがあります。,日常,,B1
+risquer de,〜する恐れがある,動詞,Nous risquons de perdre du temps.,時間を無駄にする恐れがあります。,日常,,B1
+menacer,脅かす,動詞,Il vaut mieux menacer une espèce.,ある種を脅かすほうがよいです。,日常,,B1
+éviter de,〜しないようにする,動詞,Il faut éviter de faire une erreur.,間違いをしないようにする必要があります。,日常,,B1
+résoudre,解決する,動詞,Il vaut mieux résoudre un problème.,問題を解決するほうがよいです。,日常,,B1
+surmonter,克服する,動詞,Il est important de surmonter une difficulté.,困難を克服することが大切です。,日常,,B1
+faire disparaître,消し去る,動詞,Il est important de faire disparaître une erreur.,誤りをなくすことが大切です。,日常,,B1
+apparaître,現れる,動詞,Un problème est apparu soudainement.,突然、問題が生じました。,日常,,B1
+disparaître,消える,動詞,Le bruit a disparu peu à peu.,音は少しずつ消えました。,日常,,B1
+survenir,突然起こる,動詞,Un problème est survenu hier.,昨日、問題が起きました。,日常,,B1
+avoir l’air de,〜のように見える,動詞,Il a l’air de comprendre.,彼は理解しているようです。,日常,,B1
+sembler être,〜であるように思われる,動詞,Il semble être prêt.,彼は準備ができているようです。,日常,,B1
+remarquer,気づく,動詞,Il vaut mieux remarquer un changement.,変化に気づくほうがよいです。,日常,,B1
+observer de près,注意深く観察する,動詞,On peut observer de près les résultats.,結果を注意深く観察することができます。,日常,,B1
+imaginer,想像する,動詞,Il est important d’imaginer une autre solution.,別の解決策を想像することが大切です。,日常,,B1
+réaliser que,〜だと気づく,動詞,Je réalise que le temps manque.,時間が足りないと気づきます。,日常,,B1
+admettre,認める,動詞,Il vaut mieux admettre une erreur.,誤りを認めるほうがよいです。,日常,,B1
+reconnaître que,〜と認める,動詞,Il reconnaît que la tâche est difficile.,彼は作業が難しいと認めます。,日常,,B1
+nier,否定する,動詞,Il est important de nier les faits.,事実を否定することが大切です。,日常,,B1
+convaincre,納得させる,動詞,Il est important de convaincre un collègue.,同僚を納得させることが大切です。,日常,,B1
+persuader,説得する,動詞,Il vaut mieux persuader un ami de venir.,友人に来るよう説得するほうがよいです。,日常,,B1
+influencer,影響を与える,動詞,Il faut influencer une décision.,決定に影響を与える必要があります。,日常,,B1
+encourager,励ます,動詞,Il est important d’encourager les élèves.,生徒を励ますことが大切です。,日常,,B1
+décourager,落胆させる,動詞,Il vaut mieux décourager un débutant.,初心者を落胆させるほうがよいです。,日常,,B1
+féliciter,祝う,動詞,Il vaut mieux féliciter un élève.,生徒を祝うほうがよいです。,日常,,B1
+remercier,感謝する,動詞,Il vaut mieux remercier un collègue.,同僚に感謝するほうがよいです。,日常,,B1
+s’excuser,謝る,動詞,Elle s’excuse pour son retard.,彼女は遅刻を謝っています。,日常,,B1
+pardonner,許す,動詞,Il faut pardonner une erreur.,誤りを許す必要があります。,日常,,B1
+regretter,後悔する,動詞,Il faut regretter sa décision.,自分の決定を後悔する必要があります。,日常,,B1
+apprécier,高く評価する、楽しむ,動詞,On peut apprécier la musique.,音楽を楽しむことができます。,日常,,B1
+estimer que,〜と考える,動詞,Je pense que le projet est utile.,その計画は有益だと考えます。,日常,,B1
+craindre de,〜するのを恐れる,動詞,Il craint de se tromper.,彼は間違えることを恐れています。,日常,,B1
+avoir l’intention de,〜するつもりである,動詞,J’ai l’intention de partir demain.,明日出発するつもりです。,日常,,B1
+avoir du mal à,〜するのに苦労する,動詞,J’ai du mal à comprendre ce texte.,この文章を理解するのに苦労しています。,日常,,B1
+parvenir à,なんとか〜する,動詞,Il est important de parvenir à une solution.,解決策にたどり着くことが大切です。,日常,,B1
+réussir à,〜することに成功する,動詞,On peut réussir à résoudre le problème.,問題を解決することに成功することができます。,日常,,B1
+renoncer à,〜を断念する,動詞,Il est important de renoncer à un projet.,計画を断念することが大切です。,日常,,B1
+hésiter à,〜するのをためらう,動詞,Il est important d’hésiter à poser une question.,質問するのをためらうことが大切です。,日常,,B1
+se résoudre à,意を決して〜する,動詞,Il se résout enfin à partir.,彼はようやく立ち去る決心をします。,日常,,B1
+considérer,考慮する、みなす,動詞,Il est important de considérer plusieurs options.,いくつかの選択肢を考慮することが大切です。,日常,,B1
+envisager,検討する,動詞,Il faut envisager une autre possibilité.,別の可能性を検討する必要があります。,日常,,B1
+préférer à,〜より好む,動詞,Je préfère le train à la voiture.,車より列車が好きです。,日常,,B1
+opter pour,〜を選ぶ,動詞,On peut opter pour la première solution.,最初の解決策を選ぶことができます。,日常,,B1
+se contenter de,〜で満足する,動詞,Il se contente de peu.,彼は少しで満足します。,日常,,B1
+essentiel,不可欠な,形容詞,C’est essentiel.,それは不可欠です,学校,,B1
+fondamental,根本的な,形容詞,Ce projet est fondamental.,この計画は根本的です,学校,,B1
+primordial,最重要の,形容詞,Ce projet est primordial.,この計画は最重要です,学校,,B1
+secondaire,二次的な,形容詞,Ce projet est secondaire.,この計画は二次的です,学校,,B1
+complexe,複雑な,形容詞,Ce texte est complexe.,この文章は複雑です,学校,,B1
+précis,正確な,形容詞,Ce texte est précis.,この文章は正確です,学校,,B1
+vague,曖昧な,形容詞,Ce texte est vague.,この文章は曖昧です,学校,,B1
+exact,正確な,形容詞,Le résultat est exact.,結果は正確です,学校,,B1
+approximatif,概算の,形容詞,Le résultat est approximatif.,結果は概算です,学校,,B1
+évident,明白な,形容詞,C’est évident pour tout le monde.,それは誰にとっても明らかです。,学校,,B1
+certain,確かな,形容詞,Il est certain de sa réponse.,彼は自分の答えに確信を持っています。,学校,,B1
+incertain,不確かな,形容詞,Le résultat est incertain.,結果は不確かです,学校,,B1
+probable,ありそうな,形容詞,C’est probable.,それはありそうです,学校,,B1
+improbable,ありそうにない,形容詞,C’est improbable.,それはありそうにありません,学校,,B1
+éventuel,起こりうる,形容詞,Le risque éventuel doit être étudié.,起こりうる危険を調べる必要があります。,学校,,B1
+réel,現実の,形容詞,Ce problème est réel.,この問題は現実に存在します。,学校,,B1
+imaginaire,想像上の,形容詞,Ce personnage est imaginaire.,この人物は架空です。,学校,,B1
+concret,具体的な,形容詞,Ce projet est concret.,この計画は具体的です,学校,,B1
+abstrait,抽象的な,形容詞,C’est abstrait.,それは抽象的です,学校,,B1
+théorique,理論上の,形容詞,C’est théorique.,それは理論上のものです,学校,,B1
+pratique,実用的な,形容詞,C’est pratique.,それは実用的です,学校,,B1
+logique,論理的な,形容詞,Le résultat est logique.,結果は論理的です,学校,,B1
+cohérent,一貫した,形容詞,Le résultat est cohérent.,結果は一貫しています,学校,,B1
+incohérent,一貫性のない,形容詞,Le résultat est incohérent.,結果は一貫していません,学校,,B1
+contradictoire,矛盾する,形容詞,Le résultat est contradictoire.,結果は矛盾しています,学校,,B1
+pertinent,的確な,形容詞,Le résultat est pertinent.,結果は的確です,学校,,B1
+impertinent,無礼な,形容詞,Il est impertinent.,彼は無礼です,学校,,B1
+convaincant,説得力のある,形容詞,Le résultat est convaincant.,結果は説得力があります,学校,,B1
+objectif,客観的な,形容詞,Ce texte est objectif.,この文章は客観的です,学校,,B1
+subjectif,主観的な,形容詞,Ce texte est subjectif.,この文章は主観的です,学校,,B1
+critique,批判的な,形容詞,Ce texte est critique.,この文章は批判的です,学校,,B1
+analytique,分析的な,形容詞,Ce texte est analytique.,この文章は分析的です,学校,,B1
+scientifique,科学的な,形容詞,Ce texte est scientifique.,この文章は科学的です,学校,,B1
+historique,歴史的な,形容詞,Ce livre est historique.,この本は歴史に関するものです,学校,,B1
+économique,経済の、経済的な,形容詞,Ce texte est économique.,この文章は経済に関するものです,学校,,B1
+social,社会的な,形容詞,Ce projet est social.,この計画は社会的です,学校,,B1
+politique,政治的な,形容詞,Ce texte est politique.,この文章は政治的です,学校,,B1
+culturel,文化的な,形容詞,Ce projet est culturel.,この計画は文化的です,学校,,B1
+traditionnel,伝統的な,形容詞,Ce paysage est traditionnel.,この風景は伝統的です,学校,,B1
+moderne,現代の,形容詞,Ce paysage est moderne.,この風景は現代的です,学校,,B1
+contemporain,同時代の,形容詞,Ce paysage est contemporain.,この風景は同時代のものです,学校,,B1
+universel,普遍的な,形容詞,C’est universel.,それは普遍的です,学校,,B1
+spécifique,特有の,形容詞,Ce projet est spécifique.,この計画は特有のものです,学校,,B1
+individuel,個人の,形容詞,Ce projet est individuel.,この計画は個人のものです,学校,,B1
+collectif,集団の,形容詞,Ce projet est collectif.,この計画は集団のものです,学校,,B1
+indépendant,独立した,形容詞,Il est indépendant.,彼は独立しています,学校,,B1
+autonome,自立した,形容詞,Il est autonome.,彼は自立しています,学校,,B1
+responsable,責任のある,形容詞,Il est responsable.,彼は責任感があります,学校,,B1
+capable,能力がある,形容詞,Il est capable.,彼は能力があります,学校,,B1
+incapable,能力がない,形容詞,Il est incapable.,彼は能力がありません,学校,,B1
+compétent,有能な,形容詞,Il est compétent.,彼は有能です,学校,,B1
+efficace,効果的な,形容詞,Ce système est efficace.,この仕組みは効果的です,学校,,B1
+inefficace,効果のない,形容詞,Ce système est inefficace.,この仕組みは効果がありません,学校,,B1
+fiable,信頼できる,形容詞,Ce système est fiable.,この仕組みは信頼できます,学校,,B1
+durable,長続きする,形容詞,Ce système est durable.,この仕組みは長持ちします。,学校,,B1
+temporaire,一時的な,形容詞,Le changement est temporaire.,その変化は一時的です。,学校,,B1
+permanent,恒久的な,形容詞,Le changement est permanent.,その変化は恒久的です。,学校,,B1
+actuel,現在の,形容詞,Le résultat est actuel.,結果は現在のものです,学校,,B1
+récent,最近の,形容詞,Le résultat est récent.,結果は最近のものです,学校,,B1
+ancien,以前の、古い,形容詞,Ce livre est ancien.,この本は古いものです,学校,,B1
+fréquent,頻繁な,形容詞,Ce problème est fréquent.,この問題はよくあります。,学校,,B1
+régulier,規則的な,形容詞,Le résultat est régulier.,結果は規則的です,学校,,B1
+irrégulier,不規則な,形容詞,Le résultat est irrégulier.,結果は不規則です,学校,,B1
+progressif,段階的な,形容詞,Le résultat est progressif.,結果は段階的です,学校,,B1
+brusque,急な,形容詞,Le changement est brusque.,その変化は急です。,学校,,B1
+immédiat,即座の,形容詞,Le résultat est immédiat.,結果はすぐに出ます。,学校,,B1
+préalable,事前の,形容詞,Un accord préalable est nécessaire.,事前の合意が必要です。,学校,,B1
+ultérieur,その後の,形容詞,Un examen ultérieur sera nécessaire.,後で調査が必要になります。,学校,,B1
+prévisible,予測可能な,形容詞,Le résultat est prévisible.,結果は予測可能です,学校,,B1
+imprévisible,予測不能な,形容詞,Le résultat est imprévisible.,結果は予測できません,学校,,B1
+essentiel à,〜に不可欠な,形容詞,Ce document est essentiel à notre projet.,この書類は私たちの計画に不可欠です。,学校,,B1
+lié à,〜に関連した,形容詞,Ce problème est lié à notre projet.,この問題は私たちの計画に関連しています。,学校,,B1
+indépendant de,〜から独立した,形容詞,Ce système est indépendant de l’autre.,この仕組みはもう一方から独立しています。,学校,,B1
+différent de,〜と異なる,形容詞,Ce résultat est différent du précédent.,この結果は前の結果と異なります。,学校,,B1
+semblable à,〜に似た,形容詞,Ce résultat est semblable au précédent.,この結果は前の結果に似ています。,学校,,B1
+professionnel,職業上の,形容詞,Ce texte est professionnel.,この文章は職業に関するものです,仕事,,B1
+commercial,商業の,形容詞,Ce texte est commercial.,この文章は商業に関するものです,仕事,,B1
+financier,金融の,形容詞,Ce texte est financier.,この文章は金融に関するものです,仕事,,B1
+juridique,法律の,形容詞,Ce texte est juridique.,この文章は法律に関するものです,仕事,,B1
+administratif,行政の,形容詞,Ce texte est administratif.,この文章は行政に関するものです,仕事,,B1
+technique,技術的な,形容詞,Ce texte est technique.,この文章は技術的です,仕事,,B1
+numérique,デジタルの,形容詞,Ce système est numérique.,この仕組みはデジタルです,仕事,,B1
+mondial,世界の,形容詞,Ce projet est mondial.,この計画は世界的です,仕事,,B1
+international,国際的な,形容詞,Ce projet est international.,この計画は国際的です,仕事,,B1
+régional,地方の,形容詞,Ce projet est régional.,この計画は地方のものです,仕事,,B1
+municipal,市町村の,形容詞,Ce projet est municipal.,この計画は市町村のものです,仕事,,B1
+urbain,都市の,形容詞,Ce texte est urbain.,この文章は都市のものです,仕事,,B1
+rural,田舎の,形容詞,Ce texte est rural.,この文章は田舎のものです,仕事,,B1
+accessible,利用しやすい,形容詞,Ce musée est accessible.,この美術館は利用しやすいです,仕事,,B1
+inaccessible,利用しにくい,形容詞,Ce musée est inaccessible.,この美術館は利用できません,仕事,,B1
+abordable,手頃な,形容詞,Ce sac est abordable.,このかばんは手頃な価格です,仕事,,B1
+rentable,採算の取れる,形容詞,Ce projet est rentable.,この計画は採算が取れます,仕事,,B1
+coûteux,費用のかかる,形容詞,Ce projet est coûteux.,この計画は費用がかかります,仕事,,B1
+bénéfique,有益な,形容詞,C’est bénéfique.,それは有益です,仕事,,B1
+nuisible,有害な,形容詞,C’est nuisible.,それは有害です,仕事,,B1
+favorable,好都合な,形容詞,Le résultat est favorable.,結果は好ましいものです。,仕事,,B1
+défavorable,不利な,形容詞,Le résultat est défavorable.,結果は不利です,仕事,,B1
+souhaitable,望ましい,形容詞,C’est souhaitable.,それは望ましいです,仕事,,B1
+indispensable,欠かせない,形容詞,C’est indispensable.,それは欠かせません,仕事,,B1
+obligatoire,義務的な,形容詞,Ce cours est obligatoire.,この授業は必修です。,仕事,,B1
+facultatif,任意の,形容詞,Cet exercice est facultatif.,この練習問題は任意です。,仕事,,B1
+autorisé,許可された,形容詞,Ce service est autorisé.,このサービスは許可されています。,仕事,,B1
+interdit,禁止された,形容詞,Il est interdit de fumer ici.,ここは禁煙です。,仕事,,B1
+conforme à,〜に適合した,形容詞,Ce texte est conforme à la règle.,この文章は規則に適合しています。,仕事,,B1
+contraire à,〜に反する,形容詞,Ce choix est contraire à la règle.,この選択は規則に反しています。,仕事,,B1
+chargé de,〜を担当する,形容詞,Il est chargé de ce projet.,彼はこの計画を担当しています。,仕事,,B1
+responsable de,〜に責任がある,形容詞,Il est responsable de cette équipe.,彼はこのチームに責任があります。,仕事,,B1
+satisfait,満足した,形容詞,Il est satisfait.,彼は満足しています,仕事,,B1
+déçu,失望した,形容詞,Il est déçu.,彼はがっかりしています,仕事,,B1
+préoccupé,心配した,形容詞,Il est préoccupé.,彼は心配しています,仕事,,B1
+conscient,意識している,形容詞,Il est conscient.,彼は意識しています,仕事,,B1
+inconscient,意識のない,形容詞,Il est inconscient.,彼は意識がありません,仕事,,B1
+convaincu,確信した,形容詞,Il est convaincu que nous réussirons.,彼は私たちが成功すると確信しています。,仕事,,B1
+persuadé,確信した,形容詞,Il est persuadé que vous avez raison.,彼はあなたが正しいと確信しています。,仕事,,B1
+déterminé,決意した,形容詞,Il est déterminé.,彼は決意しています,仕事,,B1
+motivé,意欲的な,形容詞,Il est motivé.,彼は意欲的です,仕事,,B1
+attentif,注意深い,形容詞,Il est attentif.,彼は注意深いです,仕事,,B1
+curieux,好奇心の強い,形容詞,Il est curieux.,彼は好奇心が強いです,仕事,,B1
+créatif,創造的な,形容詞,Il est créatif.,彼は創造的です,仕事,,B1
+souple,柔軟な,形容詞,Ce système est souple.,この仕組みは柔軟です,仕事,,B1
+rigide,硬直した,形容詞,Ce système est rigide.,この仕組みは硬直しています,仕事,,B1
+stable,安定した,形容詞,Ce système est stable.,この仕組みは安定しています,仕事,,B1
+instable,不安定な,形容詞,Ce système est instable.,この仕組みは不安定です,仕事,,B1
+constant,一定の,形容詞,Le résultat est constant.,結果は一定です,仕事,,B1
+variable,変わりやすい,形容詞,Le résultat est variable.,結果は変わりやすいです,仕事,,B1
+équilibré,均衡の取れた,形容詞,Le résultat est équilibré.,結果は均衡が取れています,仕事,,B1
+divers,さまざまな,形容詞,Les avis sont divers.,意見はさまざまです。,仕事,,B1
+varié,多様な,形容詞,Le résultat est varié.,結果は変化に富んでいます,仕事,,B1
+semblable,似ている,形容詞,Ce résultat est semblable au précédent.,この結果は前の結果に似ています。,仕事,,B1
+unique,唯一の,形容詞,Le résultat est unique.,結果は唯一のものです,仕事,,B1
+fondé sur,〜に基づく,形容詞,Ce raisonnement est fondé sur des faits.,この推論は事実に基づいています。,仕事,,B1
+adapté à,〜に適した,形容詞,Ce livre est adapté à mon niveau.,この本は私のレベルに合っています。,仕事,,B1
+en revanche,その一方で,表現,"Il est jeune ; en revanche, il a beaucoup d’expérience.",彼は若い一方で、経験は豊富です。,学校,,B1
+par contre,それに対して,表現,"Le prix est bas. Par contre, la qualité est moyenne.",値段は安いですが、品質は並です。,学校,,B1
+au contraire,それどころか,表現,"Il n’est pas fatigué. Au contraire, il est plein d’énergie.",彼は疲れていません。むしろ元気いっぱいです。,学校,,B1
+en outre,さらに,表現,"Le livre est clair et, en outre, facile à lire.",その本は明快で、しかも読みやすいです。,学校,,B1
+de plus,そのうえ,表現,"Il est ponctuel et, de plus, très organisé.",彼は時間に正確で、そのうえ段取りも上手です。,学校,,B1
+par ailleurs,さらに、他方で,表現,"Ce projet est utile. Par ailleurs, il est peu coûteux.",この計画は有益で、さらに費用もあまりかかりません。,学校,,B1
+en effet,実際、というのも,表現,"Il a raison. En effet, les chiffres le confirment.",彼は正しいです。実際、数字がそれを裏づけています。,学校,,B1
+par conséquent,従って,表現,"Il pleut ; par conséquent, nous restons ici.",雨が降っているので、ここにとどまります。,学校,,B1
+c’est pourquoi,だからこそ,表現,"Je suis malade, c’est pourquoi je reste chez moi.",病気なので家にいます。,学校,,B1
+de ce fait,そのため,表現,"Le train est annulé. De ce fait, nous partirons demain.",列車が運休なので、明日出発します。,学校,,B1
+en raison de,〜が理由で,表現,Le vol est annulé en raison du mauvais temps.,悪天候のため、その便は欠航です。,学校,,B1
+en dépit de,〜にもかかわらず,表現,"En dépit de la pluie, nous sommes sortis.",雨にもかかわらず、外出しました。,学校,,B1
+au lieu de,〜の代わりに,表現,"Au lieu de courir, nous avons marché.",走る代わりに歩きました。,学校,,B1
+afin de,〜するために,表現,Je prends des notes afin de mieux retenir les idées.,考えをよく覚えるためにメモを取ります。,学校,,B1
+dans le but de,〜を目的として,表現,Nous nous réunissons dans le but de résoudre le problème.,問題を解決する目的で集まります。,学校,,B1
+de manière à,〜するように,表現,Parlez lentement de manière à être compris.,理解してもらえるよう、ゆっくり話してください。,学校,,B1
+à condition de,〜することを条件に,表現,Vous pouvez entrer à condition de fermer la porte.,ドアを閉めることを条件に入っていいです。,学校,,B1
+à condition que,〜という条件で,表現,Vous pouvez venir à condition que vous soyez à l’heure.,時間どおりに来るなら、来てもかまいません。,学校,,B1
+bien que,〜だけれども,表現,"Bien qu’il soit tard, elle travaille encore.",遅い時間ですが、彼女はまだ働いています。,学校,,B1
+même si,たとえ〜でも,表現,"Même si tu es fatigué, écoute cette idée.",疲れていても、この考えを聞いてください。,学校,,B1
+tandis que,〜する一方で,表現,Elle lit tandis que je prépare le dîner.,私が夕食を準備する間、彼女は本を読みます。,学校,,B1
+alors que,〜する一方で,表現,Il pleut à Paris alors qu’il fait beau ici.,パリでは雨ですが、ここは晴れています。,学校,,B1
+lorsque,〜するとき,表現,Appelez-moi lorsque vous arriverez.,到着したら電話してください。,学校,,B1
+dès que,〜するとすぐに,表現,Je vous écrirai dès que possible.,できるだけ早くお便りします。,学校,,B1
+tant que,〜する限り,表現,Reste ici tant que tu en as besoin.,必要な間はここにいてください。,学校,,B1
+au fur et à mesure,次第に,表現,Il apprend au fur et à mesure.,彼は進めながら学んでいきます。,学校,,B1
+depuis que,〜して以来,表現,"Depuis qu’il travaille ici, il est heureux.",ここで働き始めてから、彼は幸せです。,学校,,B1
+pourvu que,〜でありさえすれば,表現,"Pourvu qu’il fasse beau, nous sortirons.",晴れさえすれば、外出します。,学校,,B1
+à moins que,〜でない限り,表現,"Nous partirons demain, à moins qu’il ne pleuve.",雨が降らなければ明日出発します。,学校,,B1
+sauf si,〜の場合を除いて,表現,"Je viendrai, sauf si je suis malade.",病気でない限り、来ます。,学校,,B1
+en cas de,〜の場合には,表現,"En cas de problème, appelez ce numéro.",問題があれば、この番号に電話してください。,学校,,B1
+au sujet de,〜について,表現,J’ai une question au sujet du cours.,授業について質問があります。,学校,,B1
+à propos de,〜に関して,表現,Je voudrais parler à propos de ce projet.,この計画について話したいです。,学校,,B1
+en ce qui concerne,〜に関して,表現,"En ce qui concerne le budget, tout est prêt.",予算に関しては、すべて準備できています。,学校,,B1
+quant à,〜については,表現,"Quant à Marie, elle viendra demain.",マリーについては、明日来ます。,学校,,B1
+du point de vue de,〜の観点から,表現,"Du point de vue de la santé, c’est important.",健康の観点から、それは重要です。,学校,,B1
+à cet égard,この点で,表現,"À cet égard, je suis d’accord avec vous.",この点では、あなたに同意します。,学校,,B1
+dans ce domaine,この分野で,表現,Elle a beaucoup d’expérience dans ce domaine.,彼女はこの分野で豊富な経験があります。,学校,,B1
+dans la mesure où,〜する限りにおいて,表現,C’est utile dans la mesure où cela nous aide à comprendre.,理解の助けになる限りにおいて、それは有用です。,学校,,B1
+en fonction de,〜に応じて,表現,Le prix varie en fonction de la saison.,料金は季節によって変わります。,学校,,B1
+au sein de,〜の内部で,表現,Il travaille au sein de cette équipe.,彼はこのチームの中で働いています。,学校,,B1
+à l’égard de,〜に対して,表現,Il est toujours poli à l’égard de ses collègues.,彼は同僚にいつも礼儀正しいです。,学校,,B1
+de la part de,〜からの,表現,J’ai reçu un message de la part de Paul.,ポールから伝言を受け取りました。,学校,,B1
+au-delà de,〜を越えて,表現,Le village se trouve au-delà de la montagne.,村は山の向こうにあります。,学校,,B1
+en dessous de,〜より下に,表現,La température est en dessous de zéro.,気温は零度未満です。,学校,,B1
+en plus de,〜に加えて,表現,"En plus du français, elle parle anglais.",フランス語に加えて英語も話します。,学校,,B1
+en comparaison de,〜と比べて,表現,Le trajet est court en comparaison de celui d’hier.,昨日の行程に比べて短いです。,学校,,B1
+contrairement à,〜と反対に,表現,"Contrairement à son frère, il est calme.",兄（弟）と違って、彼は穏やかです。,学校,,B1
+à la différence de,〜と違って,表現,"À la différence de Paul, elle aime voyager.",ポールと違い、彼女は旅行が好きです。,学校,,B1
+par rapport à,〜と比べて,表現,Le prix a baissé par rapport à l’an dernier.,昨年に比べて価格が下がりました。,学校,,B1
+d’après,〜によれば,表現,"D’après Marie, le cours commence à neuf heures.",マリーによると授業は9時に始まります。,学校,,B1
+compte tenu de,〜を考慮すると,表現,"Compte tenu du temps, rentrons maintenant.",時間を考えて、今帰りましょう。,学校,,B1
+à l’avance,前もって,表現,"Merci d’avance, et réservez à l’avance si possible.",前もってお礼を申し上げます。できれば早めに予約してください。,学校,,B1
+au préalable,事前に,表現,Il faut s’inscrire au préalable.,事前に登録する必要があります。,学校,,B1
+jusqu’ici,これまで,表現,"Jusqu’ici, tout se passe bien.",これまですべて順調です。,学校,,B1
+à présent,現在は,表現,"À présent, nous pouvons commencer.",今なら始められます。,学校,,B1
+tôt ou tard,遅かれ早かれ,表現,Il le découvrira tôt ou tard.,彼は遅かれ早かれそれを知るでしょう。,学校,,B1
+de temps à autre,時折,表現,Il vient nous voir de temps à autre.,彼は時折会いに来ます。,学校,,B1
+de plus en plus,ますます,表現,Il parle de plus en plus vite.,彼はますます速く話します。,学校,,B1
+de moins en moins,ますます〜しなく,表現,Elle vient de moins en moins souvent.,彼女は来る頻度がますます減っています。,学校,,B1
+la plupart de,〜の大部分,表現,La plupart des élèves sont présents.,ほとんどの生徒が出席しています。,学校,,B1
+un grand nombre de,多数の〜,表現,Un grand nombre de personnes attendent ici.,大勢の人がここで待っています。,学校,,B1
+une partie de,〜の一部,表現,Une partie du groupe est déjà partie.,グループの一部はもう出発しました。,学校,,B1
+en partie,部分的に,表現,Je suis d’accord en partie.,一部は賛成です。,学校,,B1
+en totalité,全体で,表現,Le texte est disponible en totalité en ligne.,文章全体をオンラインで読めます。,学校,,B1
+au moins,少なくとも,表現,Cela prendra au moins une heure.,少なくとも1時間かかります。,学校,,B1
+au plus,多くても,表現,Cela coûtera cent euros au plus.,費用は多くても100ユーロでしょう。,学校,,B1
+tout au plus,せいぜい,表現,Il a tout au plus dix minutes de retard.,遅刻はせいぜい10分です。,学校,,B1
+au maximum,最大で,表現,Nous serons dix au maximum.,多くても10人です。,学校,,B1
+au minimum,最小で,表現,Il faut dormir sept heures au minimum.,最低7時間は眠る必要があります。,学校,,B1
+sans doute,おそらく,表現,Il viendra sans doute demain.,彼はおそらく明日来るでしょう。,学校,,B1
+peu à peu,少しずつ,表現,Elle comprend peu à peu.,彼女は少しずつ理解していきます。,学校,,B1
+tout de même,それでも,表現,Merci tout de même pour votre aide.,それでも助けてくださり、ありがとうございます。,学校,,B1
+à vrai dire,実を言うと,表現,"À vrai dire, je suis inquiet.",実を言うと、心配です。,学校,,B1
+en d’autres termes,言い換えれば,表現,"En d’autres termes, nous devons attendre.",言い換えれば、待つ必要があります。,学校,,B1
+autrement dit,つまり,表現,"Autrement dit, le plan a changé.",つまり、計画が変わったのです。,学校,,B1
+par exemple,例えば,表現,"On peut, par exemple, lire un article.",例えば、記事を読むことができます。,学校,,B1
+en particulier,特に,表現,"J’aime les langues, le français en particulier.",言語が好きで、特にフランス語が好きです。,学校,,B1
+dans l’ensemble,全体として,表現,"Dans l’ensemble, le résultat est bon.",全体として結果は良好です。,学校,,B1
+en principe,原則として,表現,"En principe, le cours commence à neuf heures.",原則として授業は9時に始まります。,学校,,B1
+en réalité,実際には,表現,"En réalité, il habite à Lyon.",実際には、彼はリヨンに住んでいます。,学校,,B1
+au fond,根本的には,表現,"Au fond, il a raison.",つまるところ、彼は正しいです。,学校,,B1
+à première vue,一見すると,表現,"À première vue, le texte est simple.",一見すると、その文章は簡単です。,学校,,B1
+de toute façon,いずれにせよ,表現,"De toute façon, nous devons partir.",いずれにせよ、出発しなければなりません。,学校,,B1
+en définitive,結局,表現,"En définitive, nous avons choisi de rester.",結局、私たちは残ることにしました。,学校,,B1
+à la fois,同時に,表現,Elle est à la fois professeure et traductrice.,彼女は教師であり、同時に翻訳者でもあります。,学校,,B1
+l’enseignement supérieur,高等教育,名詞・男性,Nous avons discuté de l’enseignement supérieur.,高等教育について話し合いました。,学校,,B1
+l’établissement,施設、教育機関,名詞・男性,Ce livre parle de l’établissement.,この本は施設について述べています。,学校,,B1
+l’élève modèle,模範生,名詞・男性,Je voudrais en savoir plus sur l’élève modèle.,模範生についてもっと知りたいです。,学校,,B1
+l’élève externe,通学生,名詞・男性,Nous avons parlé de l’élève externe hier.,昨日、通学生について話しました。,学校,,B1
+l’étudiant,大学生,名詞・男性,Je parle à l’étudiant.,大学生と話します。,学校,,B1
+l’enseignant,教員,名詞・男性,Je parle à l’enseignant.,教員と話します。,学校,,B1
+l’apprenant,学習者,名詞・男性,Je parle à l’apprenant.,学習者と話します。,学校,,B1
+le chercheur,研究者,名詞・男性,Je parle au chercheur.,研究者と話します。,学校,,B1
+le laboratoire,研究所,名詞・男性,Je voudrais en savoir plus sur le laboratoire.,研究所についてもっと知りたいです。,学校,,B1
+le résultat scolaire,成績,名詞・男性,Ce livre parle du résultat scolaire.,この本は成績について述べています。,学校,,B1
+le bulletin scolaire,通知表,名詞・男性,J’ai lu un article sur le bulletin scolaire.,通知表についての記事を読みました。,学校,,B1
+le certificat,証明書,名詞・男性,Il faut mieux comprendre le certificat.,証明書をもっとよく理解する必要があります。,学校,,B1
+le programme,計画、課程,名詞・男性,Nous avons discuté du programme.,計画について話し合いました。,学校,,B1
+le manuel,教科書,名詞・男性,Nous parlons du manuel en classe.,授業で教科書について話します。,学校,,B1
+le support pédagogique,教材,名詞・男性,Elle s’intéresse au support pédagogique.,彼女は教材に関心があります。,学校,,B1
+le degré de difficulté,難易度,名詞・男性,Ce livre parle du degré de difficulté.,この本は難易度について述べています。,学校,,B1
+le niveau,水準,名詞・男性,Je voudrais en savoir plus sur le niveau.,水準についてもっと知りたいです。,学校,,B1
+le système,制度、体系,名詞・男性,Ce livre parle du système.,この本は制度について述べています。,学校,,B1
+le principe,原則,名詞・男性,Il faut mieux comprendre le principe.,原則をもっとよく理解する必要があります。,学校,,B1
+le concept,概念,名詞・男性,Il faut mieux comprendre le concept.,概念をもっとよく理解する必要があります。,学校,,B1
+le critère,基準,名詞・男性,Ce livre parle du critère.,この本は基準について述べています。,学校,,B1
+l’aspect,側面,名詞・男性,J’ai lu un article sur l’aspect.,側面についての記事を読みました。,学校,,B1
+le contexte historique,歴史的背景,名詞・男性,Ce livre parle du contexte historique.,この本は歴史的背景について述べています。,学校,,B1
+l’élément,要素,名詞・男性,Il faut mieux comprendre l’élément.,要素をもっとよく理解する必要があります。,学校,,B1
+l’ensemble,全体,名詞・男性,Je voudrais en savoir plus sur l’ensemble.,全体についてもっと知りたいです。,学校,,B1
+le rapport,関係、報告書,名詞・男性,Ce livre parle du rapport.,この本は関係について述べています。,学校,,B1
+le lien causal,因果関係,名詞・男性,Je voudrais en savoir plus sur le lien causal.,因果関係についてもっと知りたいです。,学校,,B1
+le facteur,要因,名詞・男性,J’ai lu un article sur le facteur.,要因についての記事を読みました。,学校,,B1
+l’indice,手がかり,名詞・男性,Je voudrais en savoir plus sur l’indice.,手がかりについてもっと知りたいです。,学校,,B1
+le modèle,模型、模範,名詞・男性,Nous avons parlé du modèle hier.,昨日、模型について話しました。,学校,,B1
+le cas,場合,名詞・男性,Il faut mieux comprendre le cas.,場合をもっとよく理解する必要があります。,学校,,B1
+le type,型,名詞・男性,Elle s’intéresse au type.,彼女は型に関心があります。,学校,,B1
+le genre,種類,名詞・男性,Ce livre parle du genre.,この本は種類について述べています。,学校,,B1
+le point commun,共通点,名詞・男性,Elle s’intéresse au point commun.,彼女は共通点に関心があります。,学校,,B1
+le contraste,対照,名詞・男性,Je voudrais en savoir plus sur le contraste.,対照についてもっと知りたいです。,学校,,B1
+l’équivalent,同等のもの,名詞・男性,Elle s’intéresse à l’équivalent.,彼女は同等のものに関心があります。,学校,,B1
+le sens figuré,比喩的意味,名詞・男性,Nous avons parlé du sens figuré hier.,昨日、比喩的意味について話しました。,学校,,B1
+le temps verbal,時制,名詞・男性,Ce livre parle du temps verbal.,この本は時制について述べています。,学校,,B1
+le verbe,動詞,名詞・男性,Nous parlons du verbe en classe.,授業で動詞について話します。,学校,,B1
+l’adjectif,形容詞,名詞・男性,Nous parlons de l’adjectif en classe.,授業で形容詞について話します。,学校,,B1
+l’adverbe,副詞,名詞・男性,Nous parlons de l’adverbe en classe.,授業で副詞について話します。,学校,,B1
+le nom commun,普通名詞,名詞・男性,Il faut mieux comprendre le nom commun.,普通名詞をもっとよく理解する必要があります。,学校,,B1
+le pronom,代名詞,名詞・男性,Nous parlons du pronom en classe.,授業で代名詞について話します。,学校,,B1
+le préfixe,接頭辞,名詞・男性,Nous parlons du préfixe en classe.,授業で接頭辞について話します。,学校,,B1
+le suffixe,接尾辞,名詞・男性,Nous parlons du suffixe en classe.,授業で接尾辞について話します。,学校,,B1
+la syllabe,音節,名詞・女性,Nous parlons de la syllabe en classe.,授業で音節について話します。,学校,,B1
+le son vocalique,母音,名詞・男性,Je voudrais en savoir plus sur le son vocalique.,母音についてもっと知りたいです。,学校,,B1
+l’accent tonique,強勢,名詞・男性,Elle s’intéresse à l’accent tonique.,彼女は強勢に関心があります。,学校,,B1
+le niveau de langue,言葉遣いの水準,名詞・男性,Ce livre parle du niveau de langue.,この本は言葉遣いの水準について述べています。,学校,,B1
+l’entrevue,面談,名詞・女性,J’ai lu un article sur l’entrevue.,面談についての記事を読みました。,仕事,,B1
+l’offre,申し出、求人,名詞・女性,J’ai lu un article sur l’offre.,申し出についての記事を読みました。,仕事,,B1
+la candidature,応募,名詞・女性,Je voudrais en savoir plus sur la candidature.,応募についてもっと知りたいです。,仕事,,B1
+la lettre de motivation,志望理由書,名詞・女性,Je voudrais en savoir plus sur la lettre de motivation.,志望理由書についてもっと知りたいです。,仕事,,B1
+l’expérience professionnelle,職務経験,名詞・女性,Il faut mieux comprendre l’expérience professionnelle.,職務経験をもっとよく理解する必要があります。,仕事,,B1
+l’aptitude professionnelle,職業能力,名詞・女性,Nous avons parlé de l’aptitude professionnelle hier.,昨日、職業能力について話しました。,仕事,,B1
+la compétence numérique,デジタル技能,名詞・女性,Nous avons parlé de la compétence numérique hier.,昨日、デジタル技能について話しました。,仕事,,B1
+la fiche de poste,職務記述書,名詞・女性,Nous avons discuté de la fiche de poste.,職務記述書について話し合いました。,仕事,,B1
+la description,記述,名詞・女性,Nous avons discuté de la description.,記述について話し合いました。,仕事,,B1
+la prestation,提供サービス,名詞・女性,Elle s’intéresse à la prestation.,彼女は提供サービスに関心があります。,仕事,,B1
+l’entreprise publique,公企業,名詞・女性,Il faut mieux comprendre l’entreprise publique.,公企業をもっとよく理解する必要があります。,仕事,,B1
+la direction générale,経営陣,名詞・女性,J’ai lu un article sur la direction générale.,経営陣についての記事を読みました。,仕事,,B1
+la hiérarchie,階層,名詞・女性,Elle s’intéresse à la hiérarchie.,彼女は階層に関心があります。,仕事,,B1
+la collaboration internationale,国際協力,名詞・女性,Elle s’intéresse à la collaboration internationale.,彼女は国際協力に関心があります。,仕事,,B1
+l’échéance contractuelle,契約上の期限,名詞・女性,Ce livre parle de l’échéance contractuelle.,この本は契約上の期限について述べています。,仕事,,B1
+la répartition,配分,名詞・女性,Il faut mieux comprendre la répartition.,配分をもっとよく理解する必要があります。,仕事,,B1
+la ressource humaine,人的資源,名詞・女性,Elle s’intéresse à la ressource humaine.,彼女は人的資源に関心があります。,仕事,,B1
+la productivité,生産性,名詞・女性,Nous avons discuté de la productivité.,生産性について話し合いました。,仕事,,B1
+la rentabilité,収益性,名詞・女性,Ce livre parle de la rentabilité.,この本は収益性について述べています。,仕事,,B1
+la dépense publique,公的支出,名詞・女性,Il faut mieux comprendre la dépense publique.,公的支出をもっとよく理解する必要があります。,仕事,,B1
+la subvention,補助金,名詞・女性,Nous avons parlé de la subvention hier.,昨日、補助金について話しました。,仕事,,B1
+la contribution,貢献、拠出,名詞・女性,Elle s’intéresse à la contribution.,彼女は貢献に関心があります。,仕事,,B1
+la facturation,請求処理,名詞・女性,Je voudrais en savoir plus sur la facturation.,請求処理についてもっと知りたいです。,仕事,,B1
+la livraison,配送,名詞・女性,Il faut mieux comprendre la livraison.,配送をもっとよく理解する必要があります。,仕事,,B1
+la demande de renseignements,問い合わせ,名詞・女性,J’ai lu un article sur la demande de renseignements.,問い合わせについての記事を読みました。,仕事,,B1
+la réclamation,苦情、申し立て,名詞・女性,Il faut mieux comprendre la réclamation.,苦情をもっとよく理解する必要があります。,仕事,,B1
+la synthèse,総合、要約,名詞・女性,Ce livre parle de la synthèse.,この本は総合について述べています。,仕事,,B1
+la rédaction,執筆、編集,名詞・女性,Ce livre parle de la rédaction.,この本は執筆について述べています。,仕事,,B1
+la diffusion,普及、配信,名詞・女性,Il faut mieux comprendre la diffusion.,普及をもっとよく理解する必要があります。,仕事,,B1
+la mise à jour,更新,名詞・女性,Elle s’intéresse à la mise à jour.,彼女は更新に関心があります。,仕事,,B1
+la mise en œuvre,実施,名詞・女性,Je voudrais en savoir plus sur la mise en œuvre.,実施についてもっと知りたいです。,仕事,,B1
+la prise en charge,引き受け,名詞・女性,Nous avons parlé de la prise en charge hier.,昨日、引き受けについて話しました。,仕事,,B1
+la prise de décision,意思決定,名詞・女性,Ce livre parle de la prise de décision.,この本は意思決定について述べています。,仕事,,B1
+la prise de parole,発言,名詞・女性,Ce livre parle de la prise de parole.,この本は発言について述べています。,仕事,,B1
+la réduction des coûts,費用削減,名詞・女性,Nous avons discuté de la réduction des coûts.,費用削減について話し合いました。,仕事,,B1
+la gestion du temps,時間管理,名詞・女性,Nous avons parlé de la gestion du temps hier.,昨日、時間管理について話しました。,仕事,,B1
+appliquer,適用する,動詞,Il vaut mieux appliquer une règle.,規則を適用するほうがよいです。,学校,,B1
+assimiler,習得する、同化する,動詞,Il faut assimiler une notion.,概念を習得する必要があります。,学校,,B1
+retenir,覚えておく,動詞,Il vaut mieux retenir une information.,情報を覚えておくほうがよいです。,学校,,B1
+acquérir,獲得する,動詞,Il est important d’acquérir une compétence.,技能を身につけることが大切です。,学校,,B1
+approfondir ses connaissances,知識を深める,動詞,Il est important d’approfondir ses connaissances en français.,フランス語の知識を深めることが大切です。,学校,,B1
+maîtriser,習得する、制御する,動詞,On peut maîtriser une technique.,技術を習得することができます。,学校,,B1
+perfectionner,さらに上達させる,動詞,On peut perfectionner sa prononciation.,発音をさらに磨くことができます。,学校,,B1
+réviser,復習する,動詞,Il vaut mieux réviser une leçon.,授業の復習をするほうがよいです。,学校,,B1
+s’entraîner,練習する,動詞,Il vaut mieux s’entraîner chaque jour.,毎日練習するほうがよいです。,学校,,B1
+se former,学んで技能を身につける,動詞,Il est important de se former à un nouveau métier.,新しい職業の訓練を受けることが大切です。,学校,,B1
+éclaircir,明らかにする,動詞,Il est important d’éclaircir un point obscur.,不明な点を明らかにすることが大切です。,学校,,B1
+clarifier,明確にする,動詞,On peut clarifier une idée.,考えを明確にすることができます。,学校,,B1
+préciser que,〜と明確に述べる,動詞,Il faut préciser que la réunion est annulée.,会議が中止だと明確に伝える必要があります。,学校,,B1
+souligner que,〜と強調する,動詞,Il est important de souligner que le délai est court.,期限が短いことを強調することが大切です。,学校,,B1
+citer,引用する,動詞,Il vaut mieux citer un passage.,一節を引用するほうがよいです。,学校,,B1
+comparer à,〜と比較する,動詞,On peut comparer à un modèle.,模型と比較することができます。,学校,,B1
+se distinguer de,〜と異なる,動詞,Il se distingue de ses concurrents.,彼は競争相手とは違います。,学校,,B1
+se composer de,〜で構成される,動詞,Ce cours se compose de trois parties.,この授業は三つの部分から成ります。,学校,,B1
+reposer sur,〜に基づく,動詞,Cette théorie repose sur des preuves.,この理論は証拠に基づいています。,学校,,B1
+consister à,〜することからなる,動詞,Le travail consiste à résoudre un problème.,その仕事は問題を解決することです。,学校,,B1
+découler de,〜から生じる,動詞,Ce problème découle de cette décision.,この問題はその決定から生じます。,学校,,B1
+résulter de,〜に起因する,動詞,Le retard résulte de plusieurs facteurs.,遅れは複数の要因に起因します。,学校,,B1
+entraîner,引き起こす,動詞,On peut entraîner des changements.,変化を引き起こすことができます。,学校,,B1
+provoquer,引き起こす,動詞,Il est important de provoquer une réaction.,反応を引き起こすことが大切です。,学校,,B1
+favoriser,促進する,動詞,Il faut favoriser la coopération.,協力を促進する必要があります。,学校,,B1
+concerner,関係する,動詞,Cette règle concerne les étudiants.,この規則は学生に関係します。,学校,,B1
+correspondre à,〜に対応する,動詞,Ce résultat correspond à la description.,この結果は記述に一致します。,学校,,B1
+s’agir de,〜が問題である,動詞,Il s’agit de la sécurité.,安全に関する問題です。,学校,,B1
+tenir lieu de,〜の代わりとなる,動詞,Ce document tient lieu de preuve.,この書類が証拠の代わりになります。,学校,,B1
+faire valoir,主張する,動詞,Il est important de faire valoir ses droits.,自分の権利を主張することが大切です。,学校,,B1
+remarquer que,〜と気づく,動詞,On peut remarquer que la porte est ouverte.,ドアが開いていると気づくことができます。,学校,,B1
+constater que,〜と確認する,動詞,Il faut constater que les chiffres ont changé.,数字が変わったことを確認する必要があります。,学校,,B1
+déduire,推論する,動詞,Il faut déduire une conclusion des faits.,事実から結論を導く必要があります。,学校,,B1
+envisager de,〜を検討する,動詞,Il est important d’envisager de changer de méthode.,方法を変えることを検討することが大切です。,学校,,B1
+se poser une question,疑問を抱く,動詞,Il vaut mieux se poser une question sur ce sujet.,この主題について疑問を抱くほうがよいです。,学校,,B1
+mettre l’accent sur,〜を重視する,動詞,On peut mettre l’accent sur la qualité.,品質を重視することができます。,学校,,B1
+prendre pour exemple,例に取る,動詞,Il vaut mieux prendre pour exemple une expérience.,ある経験を例に取るほうがよいです。,学校,,B1
+faire ressortir,際立たせる,動詞,Il est important de faire ressortir une différence.,違いを際立たせることが大切です。,学校,,B1
+saisir,つかむ、理解する,動詞,Il faut saisir une occasion.,機会をつかむ必要があります。,日常,,B1
+se dérouler,進行する,動詞,Il est important de se dérouler sans difficulté.,問題なく進むことが大切です。,日常,,B1
+dérouler,広げる,動詞,Il faut dérouler un tapis.,じゅうたんを広げる必要があります。,日常,,B1
+se passer de,〜なしで済ませる,動詞,Il faut se passer de voiture.,車なしで済ませる必要があります。,日常,,B1
+subir,被る,動詞,Il vaut mieux subir un changement.,変化を受けるほうがよいです。,日常,,B1
+supporter,耐える,動詞,Il faut supporter le bruit.,騒音に耐える必要があります。,日常,,B1
+assister à,〜に出席する,動詞,Il faut assister à une conférence.,講演に出席する必要があります。,日常,,B1
+assister quelqu’un,人を助ける,動詞,Il est important d’assister quelqu’un dans son travail.,誰かの仕事を手伝うことが大切です。,日常,,B1
+éprouver,感じる、経験する,動詞,On peut éprouver de la joie.,喜びを感じることができます。,日常,,B1
+ressentir,感じる,動詞,Il vaut mieux ressentir une douleur.,痛みを感じるほうがよいです。,日常,,B1
+souffrir,苦しむ,動詞,Il souffre du dos.,彼は背中の痛みに苦しんでいます。,日常,,B1
+se réjouir de,〜を喜ぶ,動詞,Elle se réjouit de cette nouvelle.,彼女はこの知らせを喜んでいます。,日常,,B1
+être surpris de,〜に驚く,動詞,Je suis surpris de son absence.,彼が欠席していることに驚いています。,日常,,B1
+se rendre chez,〜の家へ赴く,動詞,Il vaut mieux se rendre chez le médecin.,医師のところへ行くほうがよいです。,日常,,B1
+fréquenter,通う、付き合う,動詞,On peut fréquenter une bibliothèque.,図書館に通うことができます。,日常,,B1
+s’intégrer à,〜に溶け込む,動詞,Elle s’intègre à l’équipe.,彼女はチームに溶け込んでいます。,日常,,B1
+s’exprimer sur,〜について意見を述べる,動詞,Il vaut mieux s’exprimer sur un sujet.,ある話題について意見を述べるほうがよいです。,日常,,B1
+évoquer,話題に出す,動詞,Il est important d’évoquer un souvenir.,思い出を語ることが大切です。,日常,,B1
+annoncer,知らせる,動詞,Il est important d’annoncer une nouvelle.,知らせを伝えることが大切です。,日常,,B1
+apprendre que,〜と知る,動詞,On peut apprendre que le cours est annulé.,授業が中止だと知ることができます。,日常,,B1
+apprendre à,〜することを学ぶ,動詞,On peut apprendre à conduire.,運転を習うことができます。,日常,,B1
+se rappeler,思い出す,動詞,On peut se rappeler son enfance.,子供時代を思い出すことができます。,日常,,B1
+se mettre d’accord,合意する,動詞,Nous nous sommes mis d’accord sur le prix.,私たちは価格について合意しました。,日常,,B1
+se comporter,振る舞う,動詞,On peut se comporter correctement.,適切に振る舞うことができます。,日常,,B1
+se débrouiller,何とかやっていく,動詞,Elle se débrouille bien en français.,彼女はフランス語でうまくやりとりできます。,日常,,B1
+se décider à,決心して〜する,動詞,Il se décide enfin à partir.,彼はようやく出発する決心をします。,日常,,B1
+se servir,自分で取る,動詞,Servez-vous du café.,どうぞコーヒーをお取りください。,日常,,B1
+se retrouver,再会する、ある状況になる,動詞,Il est important de se retrouver à la gare.,駅で落ち合うことが大切です。,日常,,B1
+retrouver,再び見つける,動詞,Il faut retrouver ses clés.,鍵を再び見つける必要があります。,日常,,B1
+se rapprocher de,〜に近づく,動詞,Nous nous rapprochons de la vérité.,私たちは真実に近づいています。,日常,,B1
+s’éloigner de,〜から離れる,動詞,Le train s’éloigne de la ville.,列車は街から遠ざかります。,日常,,B1
+se rendre compte que,〜だと気づく,動詞,Elle se rend compte que le temps passe vite.,彼女は時間が過ぎるのが速いと気づきます。,日常,,B1
+se fixer,自分に定める,動詞,Elle se fixe un objectif.,彼女は目標を定めます。,日常,,B1
+se faire plaisir,楽しむ,動詞,Je me fais plaisir avec un bon repas.,おいしい食事で楽しみます。,日常,,B1
+se faire du souci,心配する,動詞,Ne te fais pas de souci.,心配しないで。,日常,,B1
+avoir lieu de,〜する理由がある,動詞,Nous avons lieu de nous inquiéter.,心配する理由があります。,日常,,B1
+tenir bon,持ちこたえる,動詞,Il est important de tenir bon.,持ちこたえることが大切です。,日常,,B1
+faire confiance à,〜を信頼する,動詞,Il est important de faire confiance à un ami.,友人を信頼することが大切です。,日常,,B1
+faire partie de,〜の一部である,動詞,Il faut faire partie de l’équipe.,チームの一員である必要があります。,日常,,B1
+faire semblant de,〜するふりをする,動詞,Il faut faire semblant de dormir.,眠ったふりをする必要があります。,日常,,B1
+avoir tendance à,〜する傾向がある,動詞,Il a tendance à oublier ses clés.,彼は鍵を忘れがちです。,日常,,B1
+être en train de,〜しているところだ,動詞,Je suis en train de lire.,今、読んでいるところです。,日常,,B1
+être sur le point de,まさに〜するところだ,動詞,Nous sommes sur le point de partir.,まさに出発するところです。,日常,,B1
